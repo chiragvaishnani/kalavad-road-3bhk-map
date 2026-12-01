@@ -1,0 +1,1917 @@
+{
+ "read_on": "2026-12-01",
+ "projects": [
+  {
+   "name": "Sky Diamond",
+   "lat": 22.264377,
+   "lon": 70.757195,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/sky-diamond/311333/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA04537/311218",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Raga Malkosh Residency",
+   "lat": 22.26796,
+   "lon": 70.755631,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/raga-malkosh-residency/311542/project",
+   "status": "Ready to Move",
+   "rera": "",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/raga-malkosh-residency-large.jpg"
+   ],
+   "floor_plans": []
+  },
+  {
+   "name": "Sanidhya Heaven",
+   "lat": 22.269602,
+   "lon": 70.75122,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/sanidhya-heaven/310705/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA12683/161123",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Tulshi Green",
+   "lat": 22.266385,
+   "lon": 70.759456,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/tulshi-green/311176/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA06031/130919",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Madhav Silver Avenue",
+   "lat": 22.258621,
+   "lon": 70.759576,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/madhav-silver-avenue/311645/project",
+   "status": "Ready to Move Ready to Move Since Nov 2024",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA02794/020618",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": 10,
+   "bhk": [],
+   "units": [],
+   "psf": 4600,
+   "psf_from": "locality average",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Neha Orbit Heights",
+   "lat": 22.267694,
+   "lon": 70.754142,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/neha-orbit-heights/311564/project",
+   "status": "Ready to Move Ready to Move Since Dec 2018",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA02297/A1R/010319",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": 26,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/neha-orbit-heights-large.jpg"
+   ],
+   "floor_plans": []
+  },
+  {
+   "name": "Shilpan Vega",
+   "lat": 22.269569,
+   "lon": 70.750527,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/shilpan-vega/310605/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/RajkotMunicipalCorporation/RAA13249/050424/311229",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "G K Gol Coin",
+   "lat": 22.257361,
+   "lon": 70.758611,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/g-k-gol-coin/310565/project",
+   "status": "Ready to Move Ready to Move Since Oct 2021",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA00355/061017",
+   "price": "",
+   "config": "3 BHK Villa",
+   "size": "1080",
+   "units_total": 36,
+   "bhk": [
+    3
+   ],
+   "units": [
+    {
+     "type": "3 BHK",
+     "sqft": 1080.0,
+     "price": "On Request"
+    }
+   ],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Shiv Vraj Corner",
+   "lat": 22.26417,
+   "lon": 70.76199,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/shiv-vraj-corner/311056/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/MAA10790/171022",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Aqua Blue",
+   "lat": 22.266195,
+   "lon": 70.755325,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/aqua-blue/311425/project",
+   "status": "New Launch",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA04797/060219",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "RMC Smart Ghar",
+   "lat": 22.265042,
+   "lon": 70.757093,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/rmc-smart-ghar/311288/project",
+   "status": "Ready to Move Ready to Move Since May 2022",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/MAA03340/310818",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": 4600,
+   "psf_from": "locality average",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Shreenathji Rainbow City II",
+   "lat": 22.266105,
+   "lon": 70.755935,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/shreenathji-rainbow-city-ii/9381/project",
+   "status": "Ready to Move",
+   "rera": "",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Ladani Decora Habitat",
+   "lat": 22.2775,
+   "lon": 70.720569,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/ladani-decora-habitat/9371/project",
+   "status": "Ready to Move",
+   "rera": "",
+   "price": "",
+   "config": "4, 5 BHK Flats",
+   "size": "6035 to 12000",
+   "units_total": null,
+   "bhk": [
+    4,
+    5
+   ],
+   "units": [
+    {
+     "type": "4 BHK",
+     "sqft": 6035.0,
+     "price": "On Request"
+    },
+    {
+     "type": "5 BHK",
+     "sqft": 12000.0,
+     "price": "On Request"
+    }
+   ],
+   "psf": null,
+   "psf_from": "",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/ladani-decora-habitat-project-apartment-exteriors1-8550.jpg",
+    "https://static.squareyards.com/resources/images/rajkot/project-image/ladani-decora-habitat-project-project-large-image1.jpg"
+   ],
+   "floor_plans": []
+  },
+  {
+   "name": "Nest Cosmos Pride",
+   "lat": 22.265427,
+   "lon": 70.756777,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/nest-cosmos-pride/311476/project",
+   "status": "Ready to Move Ready to Move Since Sep 2018",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA02637/100518",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": 4600,
+   "psf_from": "locality average",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Aarya Ambience Cozy Courtyard",
+   "lat": 22.265745,
+   "lon": 70.760036,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/aarya-ambience-cozy-courtyard/310654/project",
+   "status": "Ready to Move Ready to Move Since Dec 2025",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA02296/070418",
+   "price": "",
+   "config": "3 BHK Flats",
+   "size": "1250",
+   "units_total": null,
+   "bhk": [
+    3
+   ],
+   "units": [
+    {
+     "type": "3 BHK",
+     "sqft": 1250.0,
+     "price": "on request"
+    }
+   ],
+   "psf": 4600,
+   "psf_from": "locality average",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/aarya-ambience-cozy-courtyard-large.jpg"
+   ],
+   "floor_plans": []
+  },
+  {
+   "name": "Ladani Kingdom Royale",
+   "lat": 22.265095,
+   "lon": 70.751302,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/ladani-kingdom-royale/9377/project",
+   "status": "Ready to Move",
+   "rera": "",
+   "price": "",
+   "config": "4, 5 BHK Flats",
+   "size": "4656 to 7149",
+   "units_total": 26,
+   "bhk": [
+    4,
+    5
+   ],
+   "units": [
+    {
+     "type": "4 BHK",
+     "sqft": 4656.0,
+     "price": "On Request"
+    },
+    {
+     "type": "5 BHK",
+     "sqft": 7149.0,
+     "price": "On Request"
+    }
+   ],
+   "psf": null,
+   "psf_from": "",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/ladani-kingdom-royale-project-project-large-image1-9073.jpg"
+   ],
+   "floor_plans": []
+  },
+  {
+   "name": "Aqua Apartments",
+   "lat": 22.261752,
+   "lon": 70.747318,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/aqua-apartments/311312/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA02718/230518",
+   "price": "",
+   "config": "4 BHK Flats",
+   "size": "2751",
+   "units_total": 104,
+   "bhk": [
+    4
+   ],
+   "units": [
+    {
+     "type": "4 BHK",
+     "sqft": 2751.0,
+     "price": "On Request"
+    }
+   ],
+   "psf": 4600,
+   "psf_from": "locality average",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/aqua-apartments-large.jpg"
+   ],
+   "floor_plans": []
+  },
+  {
+   "name": "White Heaven",
+   "lat": 22.264437,
+   "lon": 70.754475,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/white-heaven/311932/project",
+   "status": "Ready to Move Ready to Move Since Dec 2020",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA00547/271017",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": 48,
+   "bhk": [],
+   "units": [],
+   "psf": 4600,
+   "psf_from": "locality average",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Patidar The Blue Moon",
+   "lat": 22.264671,
+   "lon": 70.754701,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/patidar-the-blue-moon/311200/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA06197/191019",
+   "price": "",
+   "config": "3 BHK Flats",
+   "size": "1096",
+   "units_total": 52,
+   "bhk": [
+    3
+   ],
+   "units": [],
+   "psf": 4600,
+   "psf_from": "locality average",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/patidar-the-blue-moon-large.jpg"
+   ],
+   "floor_plans": []
+  },
+  {
+   "name": "Shivalik Luxuria",
+   "lat": 22.26752,
+   "lon": 70.749879,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/shivalik-luxuria/9387/project",
+   "status": "Ready to Move",
+   "rera": "",
+   "price": "₹1.51 Cr - 5.39 Cr",
+   "config": "5 BHK Villa",
+   "size": "2268 to 8100",
+   "units_total": null,
+   "bhk": [
+    5
+   ],
+   "units": [
+    {
+     "type": "5 BHK",
+     "sqft": 2268.0,
+     "price": "1.51 Cr"
+    },
+    {
+     "type": "5 BHK",
+     "sqft": 8100.0,
+     "price": "5.39 Cr"
+    }
+   ],
+   "psf": 6657,
+   "psf_from": "project",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Windsor Gardens",
+   "lat": 22.266782,
+   "lon": 70.752679,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/windsor-gardens/311428/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/MAA04948/A2M/051122",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": 56,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/windsor-gardens-large.jpg"
+   ],
+   "floor_plans": []
+  },
+  {
+   "name": "The Shaligram",
+   "lat": 22.264087,
+   "lon": 70.756446,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/the-shaligram/311365/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA03129/100718",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": 36,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/the-shaligram-large.jpg"
+   ],
+   "floor_plans": []
+  },
+  {
+   "name": "The Grand Palace",
+   "lat": 22.254993,
+   "lon": 70.755201,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/the-grand-palace/311360/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA03116/070718",
+   "price": "",
+   "config": "4 BHK Flats",
+   "size": "2534 to 3430",
+   "units_total": 120,
+   "bhk": [
+    4
+   ],
+   "units": [
+    {
+     "type": "4 BHK",
+     "sqft": 2534.0,
+     "price": "On Request"
+    },
+    {
+     "type": "4 BHK",
+     "sqft": 3430.0,
+     "price": "On Request"
+    }
+   ],
+   "psf": 4600,
+   "psf_from": "locality average",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/the-grand-palace-large.jpg"
+   ],
+   "floor_plans": []
+  },
+  {
+   "name": "Desai Saket Heights",
+   "lat": 22.264172,
+   "lon": 70.755904,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/desai-saket-heights/310592/project",
+   "status": "Ready to Move Ready to Move Since Sep 2022",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA02403/190418",
+   "price": "",
+   "config": "3 BHK Flats",
+   "size": "994",
+   "units_total": 90,
+   "bhk": [
+    3
+   ],
+   "units": [
+    {
+     "type": "3 BHK",
+     "sqft": 994.0,
+     "price": "On Request"
+    }
+   ],
+   "psf": 4600,
+   "psf_from": "locality average",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/desai-saket-heights-large.jpg"
+   ],
+   "floor_plans": []
+  },
+  {
+   "name": "Acropolis Alpine Woods",
+   "lat": 22.26151,
+   "lon": 70.753706,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/acropolis-alpine-woods/311448/project",
+   "status": "Ready to Move Ready to Move Since Nov 2020",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA04048/EX1/150719",
+   "price": "",
+   "config": "3 BHK Flats",
+   "size": "1131",
+   "units_total": 10,
+   "bhk": [
+    3
+   ],
+   "units": [
+    {
+     "type": "3 BHK",
+     "sqft": 1131.0,
+     "price": "On Request"
+    }
+   ],
+   "psf": 4600,
+   "psf_from": "locality average",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/acropolis-alpine-woods-large.jpg"
+   ],
+   "floor_plans": []
+  },
+  {
+   "name": "JPD Aura",
+   "lat": 22.270143,
+   "lon": 70.755149,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/jpd-aura/311672/project",
+   "status": "Ready to Move Ready to Move Since Jun 2021",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA04464/EX1/160120",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Sarvottam Villa",
+   "lat": 22.263453,
+   "lon": 70.761294,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/sarvottam-villa/310972/project",
+   "status": "New Launch",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA08718/030721",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "VK Prarambh",
+   "lat": 22.266478,
+   "lon": 70.759641,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/vk-prarambh/311095/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA07346/190820",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Golden Arc",
+   "lat": 22.264436,
+   "lon": 70.754651,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/golden-arc/311449/project",
+   "status": "Ready to Move Ready to Move Since Jun 2021",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA04553/EX1/210120",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": 4600,
+   "psf_from": "locality average",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Rughani Golden City",
+   "lat": 22.266511,
+   "lon": 70.742115,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/rughani-golden-city/311143/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/MAA09960/230322",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Pushti The Icon",
+   "lat": 22.26029,
+   "lon": 70.74764,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/pushti-the-icon/311066/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA07071/300520",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Ladani Victoria Garden",
+   "lat": 22.25983,
+   "lon": 70.746948,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/ladani-victoria-garden/311492/project",
+   "status": "Ready to Move",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA03820/EX1/240522",
+   "price": "",
+   "config": "3 BHK Flats",
+   "size": "1361 to 1385",
+   "units_total": 96,
+   "bhk": [
+    3
+   ],
+   "units": [
+    {
+     "type": "3 BHK",
+     "sqft": 1361.0,
+     "price": "On Request"
+    },
+    {
+     "type": "3 BHK",
+     "sqft": 1385.0,
+     "price": "On Request"
+    }
+   ],
+   "psf": 4600,
+   "psf_from": "locality average",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/ladani-victoria-garden-large.jpg"
+   ],
+   "floor_plans": []
+  },
+  {
+   "name": "Parijat",
+   "lat": 22.268763,
+   "lon": 70.754171,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/parijat/311374/project",
+   "status": "Ready to Move Ready to Move Since Jun 2019",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA02894/130618",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/parijat-large.jpg",
+    "https://static.squareyards.com/resources/images/rajkot/project-image/parijat-vinayak-flats-large.jpg"
+   ],
+   "floor_plans": []
+  },
+  {
+   "name": "Shyamal Shashwat",
+   "lat": 22.268775,
+   "lon": 70.751042,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/shyamal-shashwat/310754/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA11727/060523",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Savya Shilpan Diva And Mega",
+   "lat": 22.257004,
+   "lon": 70.756772,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/savya-shilpan-diva-and-mega/310829/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA11269/010323",
+   "price": "",
+   "config": "3 BHK Flats",
+   "size": "1053",
+   "units_total": 320,
+   "bhk": [
+    3
+   ],
+   "units": [
+    {
+     "type": "3 BHK",
+     "sqft": 1053.0,
+     "price": "On Request"
+    }
+   ],
+   "psf": 4600,
+   "psf_from": "locality average",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/savya-shilpan-diva-and-mega-large.jpg"
+   ],
+   "floor_plans": []
+  },
+  {
+   "name": "The Green Moon",
+   "lat": 22.262208,
+   "lon": 70.758252,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/the-green-moon/311091/project",
+   "status": "New Launch",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA07317/140820",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Shubhjivan Serenity Garden",
+   "lat": 22.272081,
+   "lon": 70.739444,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/shubhjivan-serenity-garden/311611/project",
+   "status": "Ready to Move Ready to Move Since Feb 2020",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA01999/EX1/030419",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": 230,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/shubhjivan-serenity-garden-large.jpg"
+   ],
+   "floor_plans": []
+  },
+  {
+   "name": "Urban The Florenza",
+   "lat": 22.264377,
+   "lon": 70.757195,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/urban-the-florenza/311435/project",
+   "status": "New Launch",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA04534/311218",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/urban-the-florenza-large.jpg"
+   ],
+   "floor_plans": []
+  },
+  {
+   "name": "Urban The Vibe",
+   "lat": 22.27506,
+   "lon": 70.74686,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/urban-the-vibe/310589/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/RajkotMunicipalCorporation/RAA13228/010424/311228",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Raghunath The Presidential",
+   "lat": 22.273558,
+   "lon": 70.749082,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/raghunath-the-presidential/310579/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/RajkotMunicipalCorporation/RAA13393/250424/311229",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Shreeji2010 The Crown",
+   "lat": 22.26476,
+   "lon": 70.75748,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/shreeji2010-the-crown/310901/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA08278/310321",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": 24,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/shreeji2010-the-crown-large.jpg"
+   ],
+   "floor_plans": []
+  },
+  {
+   "name": "Platinum The Temple",
+   "lat": 22.26671,
+   "lon": 70.755011,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/platinum-the-temple/311518/project",
+   "status": "Ready to Move Ready to Move Since Mar 2018",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA02309/100418",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": 48,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Ravi Garden",
+   "lat": 22.264506,
+   "lon": 70.756728,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/ravi-garden/311477/project",
+   "status": "Ready to Move Ready to Move Since Dec 2019",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA03702/151018",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": 4600,
+   "psf_from": "locality average",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Sarvottam Green",
+   "lat": 22.261328,
+   "lon": 70.76113,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/sarvottam-green/310971/project",
+   "status": "New Launch",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA08726/050721",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Twin Urbana Gardens",
+   "lat": 22.266472,
+   "lon": 70.751643,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/twin-urbana-gardens/311031/project",
+   "status": "New Launch",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA10901/121122",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Kadamb Height",
+   "lat": 22.264464,
+   "lon": 70.751481,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/kadamb-height/9376/project",
+   "status": "Ready to Move",
+   "rera": "",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [
+    3
+   ],
+   "units": [
+    {
+     "type": "3 BHK",
+     "sqft": 950.0,
+     "price": "55.00 Lac"
+    }
+   ],
+   "psf": 4600,
+   "psf_from": "locality average",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Elixir",
+   "lat": 22.26806,
+   "lon": 70.752415,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/elixir/310725/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA11939/120623",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Shreeji Chaitanya",
+   "lat": 22.26385,
+   "lon": 70.76106,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/shreeji-chaitanya/310978/project",
+   "status": "Ready to Move Ready to Move Since Jun 2026",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA08699/010721",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": 4600,
+   "psf_from": "locality average",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Orbit Gardens",
+   "lat": 22.2598,
+   "lon": 70.75659,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/orbit-gardens/310944/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA09809/110222",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Meet Kasturi Ananta",
+   "lat": 22.269252,
+   "lon": 70.753402,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/meet-kasturi-ananta/310827/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/RajkotMunicipalCorporation/RN91AA09991/230622",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Cubicon Altosa Livory",
+   "lat": 22.269051,
+   "lon": 70.750921,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/cubicon-altosa-livory/310766/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/RajkotMunicipalCorporation/RN117AA10017/150722",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Shree Greenfield Gardens",
+   "lat": 22.276099,
+   "lon": 70.752498,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/shree-greenfield-gardens/311231/project",
+   "status": "New Launch",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA06225/231019",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Ladani Decora Highland",
+   "lat": 22.273363,
+   "lon": 70.721929,
+   "locality": "Mota Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/ladani-decora-highland/9372/project",
+   "status": "Under Construction",
+   "rera": "",
+   "price": "₹ 2.25 Cr",
+   "config": "4, 5 BHK Flats",
+   "size": "3807 to 7614",
+   "units_total": null,
+   "bhk": [
+    4,
+    5
+   ],
+   "units": [
+    {
+     "type": "4 BHK",
+     "sqft": 3807.0,
+     "price": "2.25 Cr"
+    },
+    {
+     "type": "5 BHK",
+     "sqft": 7614.0,
+     "price": "4.49 Cr"
+    }
+   ],
+   "psf": 5900,
+   "psf_from": "project",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Dhruv Silicon Valley",
+   "lat": 22.267597,
+   "lon": 70.764288,
+   "locality": "Nana Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/dhruv-silicon-valley/311097/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA07295/060820",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Shubham Green",
+   "lat": 22.272908,
+   "lon": 70.7632,
+   "locality": "Nana Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/shubham-green/311023/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA07581/211020",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Icon Elegance",
+   "lat": 22.27105,
+   "lon": 70.75707,
+   "locality": "Nana Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/icon-elegance/311165/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA06844/050320",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Ashray Silver Flats",
+   "lat": 22.273596,
+   "lon": 70.762873,
+   "locality": "Nana Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/ashray-silver-flats/310682/project",
+   "status": "Ready to Move",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA04149/281118",
+   "price": "",
+   "config": "2 BHK Flats",
+   "size": "550",
+   "units_total": null,
+   "bhk": [
+    2
+   ],
+   "units": [
+    {
+     "type": "2 BHK",
+     "sqft": 550.0,
+     "price": "On Request"
+    }
+   ],
+   "psf": 4850,
+   "psf_from": "locality average",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Honest Sentosa Hill",
+   "lat": 22.271295,
+   "lon": 70.762803,
+   "locality": "Nana Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/honest-sentosa-hill/311098/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA07256/210720",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Alpha Manglam",
+   "lat": 22.273101,
+   "lon": 70.76279,
+   "locality": "Nana Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/alpha-manglam/310805/project",
+   "status": "New Launch",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA09498/181221",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Dharti Navtan",
+   "lat": 22.275227,
+   "lon": 70.755652,
+   "locality": "Nana Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/dharti-navtan/311183/project",
+   "status": "New Launch",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA06019/110919",
+   "price": "",
+   "config": "2 BHK Flats",
+   "size": "692",
+   "units_total": null,
+   "bhk": [
+    2
+   ],
+   "units": [
+    {
+     "type": "2 BHK",
+     "sqft": 692.0,
+     "price": "On Request"
+    }
+   ],
+   "psf": null,
+   "psf_from": "",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/dharti-navtan-large.jpg"
+   ],
+   "floor_plans": []
+  },
+  {
+   "name": "Laxmi Snehdeep Pride",
+   "lat": 22.273694,
+   "lon": 70.763336,
+   "locality": "Nana Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/laxmi-snehdeep-pride/311171/project",
+   "status": "New Launch",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA05704/120719",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Swastik Panchtatva 3",
+   "lat": 22.272958,
+   "lon": 70.763284,
+   "locality": "Nana Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/swastik-panchtatva-3/310812/project",
+   "status": "New Launch",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA09595/281221",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Suvarna Bhoomi",
+   "lat": 22.267139,
+   "lon": 70.757306,
+   "locality": "Nana Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/suvarna-bhoomi/311513/project",
+   "status": "New Launch",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/MAA05205/040419",
+   "price": "",
+   "config": "3 BHK Flats",
+   "size": "1100 to 1275",
+   "units_total": null,
+   "bhk": [
+    3
+   ],
+   "units": [
+    {
+     "type": "3 BHK",
+     "sqft": 1100.0,
+     "price": "On Request"
+    },
+    {
+     "type": "3 BHK",
+     "sqft": 1275.0,
+     "price": "On Request"
+    }
+   ],
+   "psf": null,
+   "psf_from": "",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/suvarna-bhoomi-large.jpg"
+   ],
+   "floor_plans": []
+  },
+  {
+   "name": "Priya Alaska",
+   "lat": 22.272169,
+   "lon": 70.761875,
+   "locality": "Nana Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/priya-alaska/311915/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA06143/051019",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Ladani Pradhyuman Green City",
+   "lat": 22.27741,
+   "lon": 70.762582,
+   "locality": "Nana Mava",
+   "url": "https://www.squareyards.com/rajkot-residential-property/ladani-pradhyuman-green-city/9379/project",
+   "status": "Ready to Move",
+   "rera": "",
+   "price": "₹97.81 Lac - 1.98 Cr",
+   "config": "3, 5 BHK Flats",
+   "size": "1701 to 3442",
+   "units_total": null,
+   "bhk": [
+    3,
+    5
+   ],
+   "units": [
+    {
+     "type": "3 BHK",
+     "sqft": 1701.0,
+     "price": "97.81 Lac"
+    },
+    {
+     "type": "3 BHK",
+     "sqft": 1721.0,
+     "price": "98.96 Lac"
+    },
+    {
+     "type": "5 BHK",
+     "sqft": 3402.0,
+     "price": "1.96 Cr"
+    },
+    {
+     "type": "5 BHK",
+     "sqft": 3442.0,
+     "price": "1.98 Cr"
+    }
+   ],
+   "psf": 5750,
+   "psf_from": "project",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Sanidhya Safar Residency",
+   "lat": 22.27817,
+   "lon": 70.75273,
+   "locality": "Kalavad Road",
+   "url": "https://www.squareyards.com/rajkot-residential-property/sanidhya-safar-residency/310897/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA08389/270421",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "IRA Apartments",
+   "lat": 22.27745,
+   "lon": 70.75296,
+   "locality": "Kalavad Road",
+   "url": "https://www.squareyards.com/rajkot-residential-property/ira-apartments/311017/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA07898/120121",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Pradhyuman Royal Heights",
+   "lat": 22.278672,
+   "lon": 70.759062,
+   "locality": "Kalavad Road",
+   "url": "https://www.squareyards.com/rajkot-residential-property/pradhyuman-royal-heights/310552/project",
+   "status": "Ready to Move Ready to Move Since May 2026",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA01548/EX1/191218",
+   "price": "",
+   "config": "3 BHK Flats",
+   "size": "1350",
+   "units_total": 250,
+   "bhk": [
+    3
+   ],
+   "units": [
+    {
+     "type": "3 BHK",
+     "sqft": 1350.0,
+     "price": ""
+    }
+   ],
+   "psf": 4750,
+   "psf_from": "locality average",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/pradhyuman-royal-heights-large.jpg"
+   ],
+   "floor_plans": []
+  },
+  {
+   "name": "Sanidhya Shubham Heritage",
+   "lat": 22.27791,
+   "lon": 70.75348,
+   "locality": "Kalavad Road",
+   "url": "https://www.squareyards.com/rajkot-residential-property/sanidhya-shubham-heritage/311377/project",
+   "status": "Ready to Move Ready to Move Since Aug 2020",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA08618/EX2/261023",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Venus Gold",
+   "lat": 22.278106,
+   "lon": 70.752486,
+   "locality": "Kalavad Road",
+   "url": "https://www.squareyards.com/rajkot-residential-property/venus-gold/311550/project",
+   "status": "Ready to Move",
+   "rera": "",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/venus-gold-large.jpg"
+   ],
+   "floor_plans": []
+  },
+  {
+   "name": "Heer Flats",
+   "lat": 22.275784,
+   "lon": 70.746972,
+   "locality": "Kalavad Road",
+   "url": "https://www.squareyards.com/rajkot-residential-property/heer-flats/311162/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA06916/180320",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Heer Enclave",
+   "lat": 22.2781,
+   "lon": 70.75298,
+   "locality": "Kalavad Road",
+   "url": "https://www.squareyards.com/rajkot-residential-property/heer-enclave/310966/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA08068/170221",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Mahavir Platinum",
+   "lat": 22.271132,
+   "lon": 70.740312,
+   "locality": "Kalavad Road",
+   "url": "https://www.squareyards.com/rajkot-residential-property/mahavir-platinum/311319/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA06529/301219",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Meet Kasturi Aviary",
+   "lat": 22.278688,
+   "lon": 70.752861,
+   "locality": "Kalavad Road",
+   "url": "https://www.squareyards.com/rajkot-residential-property/meet-kasturi-aviary/310859/project",
+   "status": "Ready to Move",
+   "rera": "",
+   "price": "",
+   "config": "3 BHK Flats",
+   "size": "1060",
+   "units_total": null,
+   "bhk": [
+    3
+   ],
+   "units": [
+    {
+     "type": "3 BHK",
+     "sqft": 1060.0,
+     "price": "On Request"
+    }
+   ],
+   "psf": 4750,
+   "psf_from": "locality average",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/meet-kasturi-aviary-large.jpg"
+   ],
+   "floor_plans": []
+  },
+  {
+   "name": "Decora West Hills",
+   "lat": 22.270706,
+   "lon": 70.726481,
+   "locality": "Kalavad Road",
+   "url": "https://www.squareyards.com/rajkot-residential-property/decora-west-hills/311353/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA00844/EX1/050821",
+   "price": "",
+   "config": "4, 5 BHK Flats",
+   "size": "2299 to 5235",
+   "units_total": null,
+   "bhk": [
+    4,
+    5
+   ],
+   "units": [
+    {
+     "type": "4 BHK",
+     "sqft": 2299.0,
+     "price": "On request"
+    },
+    {
+     "type": "4 BHK",
+     "sqft": 2741.0,
+     "price": "On request"
+    },
+    {
+     "type": "4 BHK",
+     "sqft": 3809.0,
+     "price": "On request"
+    },
+    {
+     "type": "5 BHK",
+     "sqft": 4633.0,
+     "price": "On request"
+    },
+    {
+     "type": "5 BHK",
+     "sqft": 5235.0,
+     "price": "On request"
+    }
+   ],
+   "psf": 4750,
+   "psf_from": "locality average",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/decora-west-hills-large.jpg"
+   ],
+   "floor_plans": []
+  },
+  {
+   "name": "Shantiniketan Auram Elevate 2",
+   "lat": 22.271644,
+   "lon": 70.723636,
+   "locality": "Kalavad Road",
+   "url": "https://www.squareyards.com/rajkot-residential-property/shantiniketan-auram-elevate-2/310937/project",
+   "status": "New Launch",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA08935/240821",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": 4750,
+   "psf_from": "locality average",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Selenium City Haripar",
+   "lat": 22.276279,
+   "lon": 70.721752,
+   "locality": "Kalavad Road",
+   "url": "https://www.squareyards.com/rajkot-residential-property/selenium-city-haripar/310588/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/MAA11281/A1M/240424/311227",
+   "price": "",
+   "config": "4 BHK Flats",
+   "size": "905 to 1690",
+   "units_total": 45,
+   "bhk": [
+    4
+   ],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/selenium-city-haripar-project-apartment-exteriors1-4667-opt-edf669f2-7441-4fae-afbb-138a34b904c4.jpg",
+    "https://static.squareyards.com/resources/images/rajkot/project-image/selenium-city-haripar-project-location-image1-8904-opt-0883180e-b326-42f4-bd13-ae0ae8a36b3e.jpg",
+    "https://static.squareyards.com/resources/images/rajkot/project-image/selenium-city-haripar-project-project-large-image1-6026-opt-23d13c63-7dec-487f-a012-d067e9821e56.jpg",
+    "https://static.squareyards.com/resources/images/rajkot/unit-image/selenium-city-haripar-apartment-4-bhk-1690sqft-20263927143909.jpg",
+    "https://static.squareyards.com/resources/images/rajkot/unit-image/selenium-city-haripar-apartment-4-bhk-905sqft-20263927143900.jpg"
+   ],
+   "floor_plans": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/selenium-city-haripar-project-floor-plans1-6513-opt-e0649dac-3dfd-4bcb-88d3-fcd811d9a183.jpg",
+    "https://static.squareyards.com/resources/images/rajkot/project-image/selenium-city-haripar-project-floor-plans6-4464-opt-41a42c03-f613-4eac-8ee5-377ad4551166.jpg",
+    "https://static.squareyards.com/resources/images/rajkot/project-image/selenium-city-haripar-project-floor-plans7-7085-opt-28b17874-bb4a-4daf-b630-999a79adb64c.jpg",
+    "https://static.squareyards.com/resources/images/rajkot/project-image/selenium-city-haripar-project-floor-plans8-3220-opt-3de252a2-cf83-4926-bd2b-293e9e74f309.jpg"
+   ]
+  },
+  {
+   "name": "Ladani Atlantia Gardens",
+   "lat": 22.265883,
+   "lon": 70.751161,
+   "locality": "Kalavad Road",
+   "url": "https://www.squareyards.com/rajkot-residential-property/ladani-atlantia-gardens/9370/project",
+   "status": "Ready to Move",
+   "rera": "",
+   "price": "₹1.57 Cr - 1.67 Cr",
+   "config": "",
+   "size": "",
+   "units_total": 126,
+   "bhk": [
+    4
+   ],
+   "units": [
+    {
+     "type": "4 BHK",
+     "sqft": 3640.0,
+     "price": "1.57 Cr"
+    },
+    {
+     "type": "4 BHK",
+     "sqft": 3883.0,
+     "price": "1.67 Cr"
+    }
+   ],
+   "psf": 4300,
+   "psf_from": "project",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Ladani Decora Hills",
+   "lat": 22.268848,
+   "lon": 70.725583,
+   "locality": "Kalavad Road",
+   "url": "https://www.squareyards.com/rajkot-residential-property/ladani-decora-hills/9373/project",
+   "status": "Ready to Move",
+   "rera": "",
+   "price": "₹ 3.09 Cr",
+   "config": "4 BHK Flats",
+   "size": "5153",
+   "units_total": null,
+   "bhk": [
+    4
+   ],
+   "units": [
+    {
+     "type": "4 BHK",
+     "sqft": 5153.0,
+     "price": "3.09 Cr"
+    }
+   ],
+   "psf": 6000,
+   "psf_from": "project",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/ladani-decora-hills-project-project-large-image1-7325.jpg"
+   ],
+   "floor_plans": []
+  },
+  {
+   "name": "Woodspace 9th Avenue",
+   "lat": 22.274461,
+   "lon": 70.735308,
+   "locality": "Kalavad Road",
+   "url": "https://www.squareyards.com/rajkot-residential-property/woodspace-9th-avenue/310742/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/MAA12113/070723",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Timeline Copper Corner",
+   "lat": 22.274923,
+   "lon": 70.735265,
+   "locality": "Kalavad Road",
+   "url": "https://www.squareyards.com/rajkot-residential-property/timeline-copper-corner/310749/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/MAA11759/120523",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [],
+   "floor_plans": []
+  },
+  {
+   "name": "Decora Sky Hills",
+   "lat": 22.271622,
+   "lon": 70.727747,
+   "locality": "Kalavad Road",
+   "url": "https://www.squareyards.com/rajkot-residential-property/decora-sky-hills/311316/project",
+   "status": "New Launch",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/MAA01694/190218",
+   "price": "",
+   "config": "",
+   "size": "",
+   "units_total": null,
+   "bhk": [],
+   "units": [],
+   "psf": null,
+   "psf_from": "",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/decora-sky-hills-large.jpg"
+   ],
+   "floor_plans": []
+  },
+  {
+   "name": "Pradhyuman Aspire",
+   "lat": 22.263523,
+   "lon": 70.756948,
+   "locality": "Mavdi",
+   "url": "https://www.squareyards.com/rajkot-residential-property/pradhyuman-aspire/311352/project",
+   "status": "Under Construction",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA04006/131118",
+   "price": "",
+   "config": "4 BHK Flats",
+   "size": "1950",
+   "units_total": 78,
+   "bhk": [
+    4
+   ],
+   "units": [
+    {
+     "type": "4 BHK",
+     "sqft": 1950.0,
+     "price": "On Request"
+    }
+   ],
+   "psf": 5550,
+   "psf_from": "locality average",
+   "photos": [
+    "https://static.squareyards.com/resources/images/rajkot/project-image/pradhyuman-aspire-large.jpg"
+   ],
+   "floor_plans": []
+  }
+ ]
+}

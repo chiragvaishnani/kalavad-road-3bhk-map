@@ -1,0 +1,7 @@
+__pycache__/
+data/cache/
+_site/
+index.html
+ranking.csv
+ranking.md
+data/properties.json

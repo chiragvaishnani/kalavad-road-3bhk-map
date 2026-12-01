@@ -1,0 +1,3792 @@
+{
+ "read_on": "2026-12-01",
+ "source": "https://gujrera.gujarat.gov.in",
+ "projects": [
+  {
+   "rera_id": 811,
+   "name": "Shreeji Heights",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA02019/EX1/261219",
+   "lat": 22.26839,
+   "lon": 70.74241,
+   "near_km": 0.36,
+   "type": "Residential/Group Housing",
+   "description": "5BHK RESIDENTIALS APPARTMENT WITH 12 STOREY",
+   "address": "SHREEJI HEIGHTS, B/H RANGOLI PARK, OPP COSMOPLEX CINEMAKALAWAD ROAD",
+   "start": "11-05-2016",
+   "end": "20-04-2021",
+   "rera_status": "Ongoing",
+   "bhk": [
+    5
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "5bhk",
+     "count": 24,
+     "booked": null,
+     "carpet_sqm": 251.16
+    }
+   ],
+   "carpet_sqm_min": 251.16,
+   "carpet_sqm_max": 251.16,
+   "units_total": 26,
+   "cost_min": 6300000.0,
+   "cost_max": 6300000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/SN8QF5ZGCQB4LC69DPTFR1TCUE5T13GE2TCPY6QBUWA6PI6V21",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/XOI9SB1SF5UYF45NARRYSIJC8DAYR3479J6XFQVCMK1QZBWLC6",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/B5KQZIROFAEJPZ9U6ZAHP6YMP18TDVW1W8CLVPGOE20LAQJQ9L",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/5R3WNRI700G4NEOFISWXBLRZLZ88PNQZHHEFNCBGLHBG5L8QIY"
+  },
+  {
+   "rera_id": 23804,
+   "name": "Shyamal Zion",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/RAA14328/251024/311229",
+   "lat": 22.269283,
+   "lon": 70.748901,
+   "near_km": 0.4,
+   "type": "Residential/Group Housing",
+   "description": "RESIDENTIAL FLATS",
+   "address": "SHYAMAL ZION, NEAR KATARIA CIRCLE, NEW 150 FEET RING ROAD, MOTA MAVA, RAJKOT",
+   "start": "08-07-2024",
+   "end": "30-04-2030",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 268 sq m",
+   "inventory": [
+    {
+     "type": "Flat",
+     "count": 70,
+     "booked": 0,
+     "carpet_sqm": 18755.1
+    }
+   ],
+   "carpet_sqm_min": 267.61,
+   "carpet_sqm_max": 273.21,
+   "units_total": 70,
+   "cost_min": 9000000.0,
+   "cost_max": 9900000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/36APhhWhM6f1h8haG8qV3PVqXuqzmEkE0lwYhNKgx6zJI83RHPgb49ZDZMvLdpoiLdBDiCYnLdeyor3RK9p",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/4kAPhcWf06B0h97aC6qRSPqUXgrzrbki0lPPhYIgkuzyI8haHdrW5GXfHMLgdbniCdBJBcIhA4e0d860GYrVT4ZXX2q6",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/3SPPtgWg86gGhL7aCyqD2PkaX0LzlskW0lPQhEIgk6z1k81fHzrW5GXfnMRZd4givCBSgcppAHy0ed6fHY0UTFyXm2q6",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/PkCPBcWfy6yGhL7aCyqDnPdqXu9zNdk8Pl8YhKXgj4zDi8Y0HeqWARXaHMLZd4niCCBSzcBpAHy0eq6HKYhUTFZXXMq4"
+  },
+  {
+   "rera_id": 11579,
+   "name": "The Crown",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA08278/EX1/261225/311226",
+   "lat": 22.268199,
+   "lon": 70.741785,
+   "near_km": 0.42,
+   "type": "Residential/Group Housing",
+   "description": "24 Residential Flat",
+   "address": "Mota Mava Revenue Survey no. 80 P 1/P2 T P Schem No. 16Plot No 36/2/2,  Opp Cosmo Cinema, Kalavad Road",
+   "start": "25-01-2021",
+   "end": "30-04-2027",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 337 sq m",
+   "inventory": [
+    {
+     "type": "Residential flats",
+     "count": 24,
+     "booked": null,
+     "carpet_sqm": 8088.0
+    }
+   ],
+   "carpet_sqm_min": 337.0,
+   "carpet_sqm_max": 337.0,
+   "units_total": 24,
+   "cost_min": 9000000.0,
+   "cost_max": 11600000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/MKOKAAHAW26ILC6TKKUW5OEL6PQX28CW7U5WVZH4J1KTB37FZP",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/IHSCQFLND5P0SSU8AB41UKAOC2H6W9V1TF1SZJBN2VTGAPXGY5",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/6RI893UD64OE4ISUACV9X5DFXEB7A1D2RWY6OLLF3DTBMQSC56",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/FPOBYISQR1PHD4QFG3IEZY6GZCFMY7LDKFMXT2BWW4VS8JRSRD"
+  },
+  {
+   "rera_id": 8762,
+   "name": "Tulsi Green",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA06031/130919",
+   "lat": 22.266447,
+   "lon": 70.745306,
+   "near_km": 0.43,
+   "type": "Residential/Group Housing",
+   "description": "RESIDENTIAL FLATS",
+   "address": "NEW 150 FEET RING ROAD, MOTA MAVA, RAJKOT",
+   "start": "03-06-2019",
+   "end": "30-06-2023",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 151 sq m",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 52,
+     "booked": null,
+     "carpet_sqm": 7832.24
+    }
+   ],
+   "carpet_sqm_min": 134.93,
+   "carpet_sqm_max": 166.31,
+   "units_total": 52,
+   "cost_min": 3000000.0,
+   "cost_max": 8100000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/MPXBZUP2465VX4R5OP1FNYL22YPIM9K8CQFA5AYGIRZUXKZZJO",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/TQKPALJGCCBU6WIR8HX34KVR5GLX41R01TAC8D05SOLXVIO6TZ",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/VONW95U94OXB89B70EMVFNXPNYEFJENBAK3JFWBUGXAEN4LOGY",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/XYVUTHQ2AZZ1BWQPP37M8XFQKG4ZARV1QZ21SXWC1IVB68T2YP"
+  },
+  {
+   "rera_id": 11153,
+   "name": "Construction Of Affordable House Mig Under Pmay Yojana At Tp9,Fp 20A",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/MAA08149/040321",
+   "lat": 22.271212,
+   "lon": 70.729582,
+   "near_km": 0.43,
+   "type": "Mixed Development",
+   "description": "CONCTRUCTION OF COMPOSITE STRUCTURE UNDER PMAY",
+   "address": "TP9,FP 20A at MunjakaNear Hari Darshan Hall, Kalawad Road,Rajkot",
+   "start": "30-10-2020",
+   "end": "30-09-2022",
+   "rera_status": "New",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "estimated from average carpet 63 sq m",
+   "inventory": [
+    {
+     "type": "Flats and Shops",
+     "count": 204,
+     "booked": null,
+     "carpet_sqm": 12803.74
+    }
+   ],
+   "carpet_sqm_min": 16.07,
+   "carpet_sqm_max": 62.1,
+   "units_total": 204,
+   "cost_min": 600000.0,
+   "cost_max": 1800000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/A7UEVIRDME19H8IF9AN2TH6GFB3LPJ9ECNKS53O0HCL3MRG9CS",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/3CT5JTP32LACG76W2W09NDRM6O6AY65VOOUPUKEXVFQOG6HGB4",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/M1HEPQ85ZY65LHFP5MEJW3EIS9IAPVLVGGBTYYQ9XH49R1Q4A0",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/LNOH9QF568KTPWZK27UOU8KQSDIZ3ATDR82SZN92EZT3Q6PLTA"
+  },
+  {
+   "rera_id": 22548,
+   "name": "Prashanti Twin",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/MAA13507/140524/311228",
+   "lat": 22.273301,
+   "lon": 70.735765,
+   "near_km": 0.44,
+   "type": "Mixed Development",
+   "description": "2 BHK FLATS, SHOPS AND SHOWROOMS",
+   "address": "NR ISCON TEMPLE, KANKOT CHAWKADIKALAWAD ROAD, MUNJAKA, RAJKOT",
+   "start": "13-02-2024",
+   "end": "30-04-2029",
+   "rera_status": "New",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Shop",
+     "count": 45,
+     "booked": 0,
+     "carpet_sqm": 1958.96
+    },
+    {
+     "type": "Flat",
+     "count": 88,
+     "booked": 0,
+     "carpet_sqm": 4116.64
+    }
+   ],
+   "carpet_sqm_min": 12.56,
+   "carpet_sqm_max": 236.9,
+   "units_total": 133,
+   "cost_min": 947000.0,
+   "cost_max": 9942000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/3mBPiCWm96hHhM6aK7qU3PVaX00zRdk8PlCPhCXgL6zGo81HH9obnGZQmMRGdEkiBlBUtCtgLGhycL3a29q",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/PSaPADWnL6eGhLhaGyqD2PkUXgLzlOkDPl8YhZIga7zIS8ACHygWJ9X8IMqAd5givCBShc3nA6y0er6a2YoLTSyXmXqg",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/P2CPBDWn86gHhM2a1YqbSPq8XaLzlskWalDJhbWgy5zHo81fHzpbRXZanMbzd3liMlBUtCtgLGyybd3ID9h",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/PSCPBbWMA6A1h86aKxqa4PyXXZ0zREkE0lwkhYXgL5zHo81CHysbsXZaHM0yd6nipBBRgCJfLHBydq3LH9s"
+  },
+  {
+   "rera_id": 21163,
+   "name": "The Vibe",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/RAA13228/010424/311228",
+   "lat": 22.268465,
+   "lon": 70.748895,
+   "near_km": 0.44,
+   "type": "Residential/Group Housing",
+   "description": "RESIDENTIAL FLATS",
+   "address": "THE VIBE, OPP. AQUA CORAL, NEAR KATARIA CROSS ROAD, NEW 150 FEET RING ROAD, RAJKOT",
+   "start": "02-03-2023",
+   "end": "30-04-2029",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 241 sq m",
+   "inventory": [
+    {
+     "type": "Flat",
+     "count": 36,
+     "booked": 0,
+     "carpet_sqm": 8682.36
+    }
+   ],
+   "carpet_sqm_min": 233.02,
+   "carpet_sqm_max": 379.84,
+   "units_total": 36,
+   "cost_min": 8000000.0,
+   "cost_max": 13500000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/44DPCCWm96h0h92a18qVSPqUXg8zMdk8plaZhLWgLwzGk82GHYsbsyZsnMbTdbjiWdBDgCJpLwyyb83DC9o",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/3kPPthWh96hHhM3a2uq0sPHrXtrzrpkmFlPJhcjgl7zyh87GHYsbsyZsHM0yd6jiWdBDzCugLGyybm3fC9o",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/4SBPicWfz6zDhm6aK6qRsPH8XaqzmskWplaDhhtg87zyo81RHPgb4PZUYMwyd6oiLlBUtCtnLdAyk83DK9p",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/36BPibWMy6yyhd6aK6qR4Py8XaqzmskWMlQJhDWgy6zyh8YaHdrW5PXq9MwgdbjiuCBSBcIgAvA0cL6RDYpWTgoXoaqJ"
+  },
+  {
+   "rera_id": 18863,
+   "name": "Elixir",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA11939/120623",
+   "lat": 22.272744,
+   "lon": 70.7489,
+   "near_km": 0.47,
+   "type": "Residential/Group Housing",
+   "description": "Residential Project",
+   "address": "ELIXIR, OPP. RANGOLI PARK, BESIDE GRACE COLLEGE OF COMMERCE, GROUND FLOOR, KALAWAD MARG, MOTA MAVA, RAJKOT-360005",
+   "start": "06-12-2022",
+   "end": "30-04-2028",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 254 sq m",
+   "inventory": [
+    {
+     "type": "Flat",
+     "count": 56,
+     "booked": null,
+     "carpet_sqm": 14207.72
+    }
+   ],
+   "carpet_sqm_min": 246.15,
+   "carpet_sqm_max": 351.98,
+   "units_total": 56,
+   "cost_min": 10000000.0,
+   "cost_max": 15000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/VUM8FSIK4YUYG4JS1AG2Z43ORJNJL1RGPUXH1REPANOQJINLBP",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/JXR3UJCH05BY9CDPCXEFSYRJS70CANL1U6UE48IXUD6XR2S0P9",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/4JSVRCI2G6F1MBXQV8OKVH2TZO5RK8HBCMR38M2JS5A5K7T5UU",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/XQX22Q5Y484S06IFRVWPUKYQIR59A86QA404X8XVUAKWTF1KD4"
+  },
+  {
+   "rera_id": 8510,
+   "name": "Ruda Pmay Tp 17 Fp 80 Ews 2",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA05897/160819",
+   "lat": 22.274721,
+   "lon": 70.732477,
+   "near_km": 0.55,
+   "type": "Residential/Group Housing",
+   "description": "Construction of Affordable Houses for Economical Weaker Class under PMAY Housing Scheme at Munjka TP 17 FP 80 Total 350 Units",
+   "address": "TP 17 FP 80 MUNJKAKALAWAD ROAD, BH RUDA NAGAR 3, RAJKOT",
+   "start": "01-06-2019",
+   "end": "30-11-2022",
+   "rera_status": "New",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "estimated from average carpet 40 sq m",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 350,
+     "booked": null,
+     "carpet_sqm": 13849.5
+    }
+   ],
+   "carpet_sqm_min": 39.57,
+   "carpet_sqm_max": 39.57,
+   "units_total": 350,
+   "cost_min": 550000.0,
+   "cost_max": 550000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/YW0XCTAM8BSW3KB68YXOH8KHJV9Q5CTC0FJLCX9MEJWSEESKZG",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/71GBGS34XR6LYAN93NK3EZVAP08N9YB362IY6MU1RBWT565CAF",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/IFH1268M7K3WLQFAII4FW0AZXUAHOP5I5P34TBQZYYK72E6UDP",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/ZO1BJXCAT7JUZXSU31NCDRVRZLL4YWWPOUZNR3SOHI6VWN5NCX"
+  },
+  {
+   "rera_id": 2456,
+   "name": "White Heaven",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA00547/271017",
+   "lat": 22.265552,
+   "lon": 70.743969,
+   "near_km": 0.55,
+   "type": "Residential/Group Housing",
+   "description": "48 Residential Flat it is group project consiting of basic amenities at mota mova rajkot.",
+   "address": "White heaven 60 Feet Roadopp Sunshine college kalawad road mota mova",
+   "start": "30-10-2015",
+   "end": "31-12-2020",
+   "rera_status": "Ongoing",
+   "bhk": [
+    1
+   ],
+   "bhk_how": "estimated from average carpet 4 sq m",
+   "inventory": [
+    {
+     "type": "Residential flat",
+     "count": 48,
+     "booked": null,
+     "carpet_sqm": 197.05
+    }
+   ],
+   "carpet_sqm_min": 4729.2,
+   "carpet_sqm_max": 4729.2,
+   "units_total": 2,
+   "cost_min": 100800000.0,
+   "cost_max": 100800000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/DOYJNWX34KW3AUZTHTKTKF463D7TZDHVZDCP9H18MR40F3KY7N",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/TNKPH1MFFYXLR8L0QVXWEWY9EIWOUPWNRYPR2PKWO8UOV92W1C",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/A0VTFXQN5DQWHJO2WU325S0S416LE405TNNSJ2UVS6R6IX69FY",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/V9P3X8DG0G3YEC67GFGG9UN48SYE83LDUQEMCSXXJ95X5KTZ42"
+  },
+  {
+   "rera_id": 8772,
+   "name": "Shantiniketan Aurum Elevate",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA06001/050919",
+   "lat": 22.272695,
+   "lon": 70.728998,
+   "near_km": 0.56,
+   "type": "Residential/Group Housing",
+   "description": "LUXURIOUS RESIDENTIAL FLATS",
+   "address": "OPP. AVASAR PARTY PLOT, NEAR ISCON TEMPLE,KALAWAD ROAD, RAJKOT",
+   "start": "17-10-2017",
+   "end": "30-06-2021",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 346 sq m",
+   "inventory": [
+    {
+     "type": "RESIDENTIAL",
+     "count": 13,
+     "booked": null,
+     "carpet_sqm": 4493.45
+    }
+   ],
+   "carpet_sqm_min": 345.65,
+   "carpet_sqm_max": 345.65,
+   "units_total": 13,
+   "cost_min": 10000000.0,
+   "cost_max": 11000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/AVWHBNQV8KZZOXXMA9AIJLBWPJGLOZR4OXFGW1OAC0RJF40GLB",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/2II9IOT0M8IX7FV5VN3TIZT3JHYC2ICF2KG7TF79QCE2XFVHG0",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/5NE8XRCDA3XT9FKPXLIBJQQUTNQ609WHBI3VG06D4JCV922TO6",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/ZA906CGTVVUV06YFHKJAJSA4S73VS7FPG9XJBJ8NWSC1AWSG73"
+  },
+  {
+   "rera_id": 8495,
+   "name": "Ruda Pmay Tp 9 Fp 33A Ews 2",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA05898/160819",
+   "lat": 22.273833,
+   "lon": 70.72998,
+   "near_km": 0.57,
+   "type": "Residential/Group Housing",
+   "description": "Construction of Affordable Housing for Economical Weaker Class Under PMAY Housing Scheme at Motamava TP 9 FP 33A",
+   "address": "MOTAMAVA TP 9 FP 33AKALAWAD ROAD RAJKOT",
+   "start": "01-06-2019",
+   "end": "30-11-2022",
+   "rera_status": "New",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "estimated from average carpet 40 sq m",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 280,
+     "booked": null,
+     "carpet_sqm": 11079.6
+    }
+   ],
+   "carpet_sqm_min": 39.57,
+   "carpet_sqm_max": 39.57,
+   "units_total": 280,
+   "cost_min": 550000.0,
+   "cost_max": 550000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/DO42124HCU1RXVSBN5WPO3GL5BE8KOUDT391X0QLLI2JWW28K8",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/4PFQVBNEZHVZ9X82JD4NTI2JQBZDBLKY1KIV7CLM0UO83T5KZJ",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/KCQ1E7SB8IEIO5K1HHUH7ZBOPY0U5AUN58KR4F6OKCT9829TE2",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/998CE7M6435NM6V0SO38Y6CZN2Z9Y64ATEMMY6EW5S7CY8M0CP"
+  },
+  {
+   "rera_id": 31798,
+   "name": "Shubhjivan Park",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/RAA17279/180826/311228",
+   "lat": 22.273359,
+   "lon": 70.737777,
+   "near_km": 0.58,
+   "type": "Residential/Group Housing",
+   "description": "RESIDENTIAL BUNGALOWS",
+   "address": "SHUBHJIVAN PARK, BEHIND SERENITY GARDEN,BHAGIRATH  GRANITE CORNER, KALAWAD ROAD, RAJKOT",
+   "start": "02-01-2026",
+   "end": "31-12-2028",
+   "rera_status": "New",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "estimated from average carpet 83 sq m",
+   "inventory": [
+    {
+     "type": "Bungalow",
+     "count": 23,
+     "booked": 0,
+     "carpet_sqm": 1910.61
+    }
+   ],
+   "carpet_sqm_min": 69.78,
+   "carpet_sqm_max": 100.44,
+   "units_total": 23,
+   "cost_min": 4012000.0,
+   "cost_max": 5641000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/33zPghWh96hDhm2a18qVRPpzX39zNEkEBlyBhCugx5zJh8AGHYpbRXZaYMwGdEliMtBQgCJMLI0yhm3fC9o",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/4SAPhEWo86g0h9raVYqb3PVqXu8zMKkZplPJhDugL5zt08YGHYsWxHXDnMRyd3fi0ABUzcBmAeg0aq6HGYr0TiyXmXqg",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/PQPPtcWfy6y1h83a2Yqb4Py8XabziOkDFlwBhCugxuzgI8CRHPab37ZAFMuyd6fivMBK4CIoLc0yh83DK9p",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/PQAPhhWhz6z0h91aHxqaTPGaX0LzljkY0lBKhgjgmczDk880He0W3HXDnMRGdOkiaiBPtcjpAHy0e8601Y9RT9XXn2q6"
+  },
+  {
+   "rera_id": 24067,
+   "name": "The Palatial Gardens Tower C",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/RAA14850/A1R/120226/310728",
+   "lat": 22.265017,
+   "lon": 70.745144,
+   "near_km": 0.59,
+   "type": "Mixed Development",
+   "description": "Experience the Symphony of Living with Nature",
+   "address": "Revenue Survey No.125 Paiki 4 Plot No. 1 and 2 Opp. Sunshine College, New 150 Ft Ring Road, Mota Mava, Rajkot",
+   "start": "21-08-2023",
+   "end": "30-11-2028",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 259 sq m",
+   "inventory": [
+    {
+     "type": "Flat",
+     "count": 24,
+     "booked": 1,
+     "carpet_sqm": 6224.64
+    },
+    {
+     "type": "Shop",
+     "count": 7,
+     "booked": 0,
+     "carpet_sqm": 734.73
+    }
+   ],
+   "carpet_sqm_min": 74.84,
+   "carpet_sqm_max": 259.36,
+   "units_total": 31,
+   "cost_min": 7800000.0,
+   "cost_max": 16500000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/P4CPBcWfy6yyhd6aKyqDJPjqXuLzldk8olBPhCtg07z0I860HerbT9ZDFMuZd5jiWBBRBCCpLwgyI939G99",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/P2DPCCWmx60Dhm7aCuq03PVUXg0zRjkY0lPPhZugA7zDSrwa2baWJXXrXMxAdpjiWlzrthYhAfzyS36KV9oWsPXXS",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/3lPPtDWn86g0h93a2YqbRPpaX09zNdk8plBDhFXgywzEorA9K6obSyXfIM9LdjkiodPktCZnAwg0dq6K",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/3SPPtEWoy6yDhm1aHYqb3PVUXg0zRbkiplBYhbKgx7zDkrBR2y9W3HXqHMHAdpeiCDzZghKgAHAyIr6RH9tWsPVX2"
+  },
+  {
+   "rera_id": 2077,
+   "name": "Serenity Garden",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA01999/EX1/030419",
+   "lat": 22.27258,
+   "lon": 70.739819,
+   "near_km": 0.6,
+   "type": "Residential/Group Housing",
+   "description": "4 BHK flats with all amenities",
+   "address": "serenity garden b/h cosmoplex cinema kalawad road",
+   "start": "15-05-2016",
+   "end": "28-02-2020",
+   "rera_status": "Ongoing",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "230",
+     "count": 190,
+     "booked": null,
+     "carpet_sqm": 179.05
+    }
+   ],
+   "carpet_sqm_min": 130.77,
+   "carpet_sqm_max": 204.71,
+   "units_total": 230,
+   "cost_min": 2800000.0,
+   "cost_max": 5500000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/ZRJO6YDF0OYQ5DJJ466M7VHUIS0WP3R19DKOVR61QJSQDBHIWM",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/96VHBDSJO4UOAV5AL3MXM199X3MN7FQWU78F8XV5FPA6O8ZHNW",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/PS60FI8KE72LO62JTMUZ46JEXL32M9DS70UFSM766CYZ65QYAQ",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/YKOX5EVUWOHW8I6PNOEPS56FKCJW928GUPJBYQJEKI0Z4CW2AD"
+  },
+  {
+   "rera_id": 9028,
+   "name": "Decora World",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/MAA06246/EX1/280824/290625",
+   "lat": 22.271686,
+   "lon": 70.727756,
+   "near_km": 0.62,
+   "type": "Mixed Development",
+   "description": "4-BHK & 5 BHK LUXURIOUS APPARTMENT RESIDENTIAL FLATS & SHOPS",
+   "address": "OPP. DECORA WEST HILLS,DECORA ROAD, KALAWAD ROAD , RAJKOT",
+   "start": "19-07-2019",
+   "end": "29-06-2025",
+   "rera_status": "New",
+   "bhk": [
+    4,
+    5
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "FLATS+SHOPS+OFFICE+SUPER MARKET+ RESTAURENT",
+     "count": 301,
+     "booked": null,
+     "carpet_sqm": 68964.47
+    }
+   ],
+   "carpet_sqm_min": 28.5,
+   "carpet_sqm_max": 935.09,
+   "units_total": 301,
+   "cost_min": 1000000.0,
+   "cost_max": 40500000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/4JWMC40MS41MQ0E4IWIANKT9A6EL5PSBU6I1VPEACDAHZ8IT7A",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/KPA17WCEF64DV3B2DQRTPMEJN7HZ0OZW2T6E0GOAGFE123A51P",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/R94B0AJCYPE49C9IJRLOBOLXUPU0W95JMAD3K2UCJABF5HNITK",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/HZISAR4K184I4EMFO625RMMU95XAIS7C9BFZCW0LJ3G19YDCVI"
+  },
+  {
+   "rera_id": 14676,
+   "name": "Kasturi Ananta",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/RN91AA09991/230622",
+   "lat": 22.274261,
+   "lon": 70.749747,
+   "near_km": 0.64,
+   "type": "Residential/Group Housing",
+   "description": "Luxurious residential project with amenities  at mota mava rajkot",
+   "address": "FInal Plot no 47/1,47/2 ,48 R.s no 29/1/1/P2,29/1/2/P2,29/2/P2 TPS no 10 (motamava) Kalawad Main road Rajkot 360005",
+   "start": "07-05-2022",
+   "end": "30-04-2028",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 155 sq m",
+   "inventory": [
+    {
+     "type": "Flat",
+     "count": 96,
+     "booked": 0,
+     "carpet_sqm": 14916.98
+    }
+   ],
+   "carpet_sqm_min": 148.02,
+   "carpet_sqm_max": 169.67,
+   "units_total": 96,
+   "cost_min": 5968000.0,
+   "cost_max": 9639000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/PQPPtcWfy6yjh33a26qRTPGUXgrzrskWalDPhcXgy4zy08A9Hb9bJGZQmMRyd6jiWABkBCCmLffyi939D9h",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/3kBPibWMx600h91aH7qURPpzX3rzrdk8olBPhEKgxdzKS83aHd9W4HXDnMRHdZgiviBPhc3pAHB0od6fKYhVT4ZXX1q3",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/3mDPChWhz6z1h86aKzqL3PVUXgqzmikXFlPYhLKgxvzDo8hCHyrW5GXfnMRAd5jiutBKhc3mAey0e96C2YobTMZXXgqG",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/4SaPAgWgL6e0h9haGxqaSPqXXZLzlEkEPlCBhbWgLuzEo8hCHyqWAXXEYMxZd4givdBJickmAeg0am6IWYuUTFoXoMq4"
+  },
+  {
+   "rera_id": 31439,
+   "name": "Shyamal Shrushti",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/RAA17184/270726/311231",
+   "lat": 22.268033,
+   "lon": 70.750822,
+   "near_km": 0.64,
+   "type": "Residential/Group Housing",
+   "description": "3 & 4 BHK",
+   "address": "SHYAMAL SHRUSHTI, KALAWAD ROAD,MOTA MAVA, RAJKOT",
+   "start": "07-05-2026",
+   "end": "31-12-2031",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Flat",
+     "count": 164,
+     "booked": 0,
+     "carpet_sqm": 25669.92
+    }
+   ],
+   "carpet_sqm_min": 113.65,
+   "carpet_sqm_max": 184.47,
+   "units_total": 164,
+   "cost_min": 4800000.0,
+   "cost_max": 7950000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/3QCPBcWfA6Ajh3raVYqbsPHaX09zNbkiplBPhgkgZwzy08YaHdrbTyZsHM0Zd5eiCMBKzCumLfeyoM30K9p",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/3kAPhgWgL6ejh3haGxqasPHaX0LzlbkiLlzYhGIgxwz0h8ADHarW5yX6FMaLd1niClBktcjfAwe0dr6aWYubTMyXmYqI",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/P6CPBCWmM6f0h91aH9qW3PVAX2Hz7OkDplPQhCugM4zE08hRHP0W3XXEFMaLd1oi2tBKAcZnA600Q96CHY0bTMZXXXqg",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/32aPAEWoA6AGhLqaD6qR3PV8XaLzlbkiplBDhbWgxwzyk88DHarbTRZEZMvZd5eiClBUhCKgLGAykr3RV9Y"
+  },
+  {
+   "rera_id": 7443,
+   "name": "The Florenza",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA04534/EX1/281024/310525",
+   "lat": 22.264594,
+   "lon": 70.745199,
+   "near_km": 0.64,
+   "type": "Residential/Group Housing",
+   "description": "RESIDENTILA FLATS",
+   "address": "THE FLORENZA OPP SUNSHINE SCHOOLNEW 150 FEET RING ROAD MOTA MAVA",
+   "start": "15-11-2018",
+   "end": "31-05-2025",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 228 sq m",
+   "inventory": [
+    {
+     "type": "RESIDENTIAL",
+     "count": 52,
+     "booked": null,
+     "carpet_sqm": 11837.8
+    }
+   ],
+   "carpet_sqm_min": 227.63,
+   "carpet_sqm_max": 227.67,
+   "units_total": 52,
+   "cost_min": 6710000.0,
+   "cost_max": 6710000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/3FHL90XLO6BZGIB52L75LBNFCEZTMY81IBDNGN2BIBWSG7JXPE",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/I8D3CZDKXTCXCXHB6DPCRK692GFZSVBUT53WRJ0VUC7KGW16S9",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/AAW35D6ZNIS1I15WEP7Y3X512XRM3D3Y6L686X11O4KAQCPPSV",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/ZYT5J5OGL85CB156Y8B8ZJKYZH482HDN2ONDFN1SEZW70M0FUX"
+  },
+  {
+   "rera_id": 7798,
+   "name": "Malabar Hills",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA05121/220319",
+   "lat": 22.269256,
+   "lon": 70.727347,
+   "near_km": 0.64,
+   "type": "Residential/Group Housing",
+   "description": "4 BHK FLATS",
+   "address": "MALABAR HILLS, NR.ISCON TEMPLE,KALAWAD ROAD, RAJKOT",
+   "start": "06-12-2017",
+   "end": "30-06-2022",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 104,
+     "booked": 0,
+     "carpet_sqm": 18608.2
+    }
+   ],
+   "carpet_sqm_min": 156.59,
+   "carpet_sqm_max": 201.26,
+   "units_total": 104,
+   "cost_min": 3500000.0,
+   "cost_max": 4725000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/R70AQNYDWIN78PY990741GSKJH1YJ10IYCOGKLL85C8FBRT1VN",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/FUSW13VU4XMYLQH0D3S4Z7LZEPZT4PJCYAMMRRR4JB5QIL21TN",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/WN2GJ9P7YQ3EMGDC3P9NKBNIMC22041XSKHBDG7K3U8EWRSE5H",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/FXXDQDLQR8GJ9N9ZGCIJ6YH301727PFZN4FPJIP07ILD4C1J47"
+  },
+  {
+   "rera_id": 31386,
+   "name": "Serene44",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/RAA17083/080726/311231",
+   "lat": 22.273672,
+   "lon": 70.727783,
+   "near_km": 0.72,
+   "type": "Residential/Group Housing",
+   "description": "RESIDENTIAL FLATS",
+   "address": "SERENE44, BEHINDISCON TEMPLE, GALAXY CHOWK,SHUBH PARK, MUNJKA, KALAWAD ROAD, RAJKOT",
+   "start": "08-11-2025",
+   "end": "31-12-2031",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 568 sq m",
+   "inventory": [
+    {
+     "type": "Flat",
+     "count": 44,
+     "booked": 0,
+     "carpet_sqm": 25001.84
+    }
+   ],
+   "carpet_sqm_min": 525.64,
+   "carpet_sqm_max": 585.48,
+   "units_total": 44,
+   "cost_min": 14200000.0,
+   "cost_max": 14200000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/P6PPtgWgz6z1h82a1uq0SPqUXgazdEkEBlyKhcWgywzLo8w0He0b2GZQXMayd6nipABkACWMLIAykq3LH9s",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/3kyP4cWf86gEhrhaGyqD2PkUXgbziskWBlyPhgXgLczIo8w0HerbTXZaZMvLdpeiCdBDgCJgLGyybd3IH9s",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/4myP4cWfy6yyhd7aC7qU3PVUXgHz7EkE0lBPhcKgA4zjh86fHz0W3UXrZMgGdOeipDBDAcZqAGA0c96CGYrVT4oXo2q6",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/PQAPhcWf96hjh37aC9qWsPHXXZ9zNKkZFlaQhCWga5zJo8hCHyqWAUXr9Mwzd6liPiBPtcjpAHz0fq6HHY00TiyXm1q3"
+  },
+  {
+   "rera_id": 10804,
+   "name": "36 Avenue",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA07764/141220",
+   "lat": 22.273815,
+   "lon": 70.751308,
+   "near_km": 0.74,
+   "type": "Residential/Group Housing",
+   "description": "4 BHK LUXURIOUS FLATS",
+   "address": "OPP. RANGOLI PARK, KALAWAD ROAD, RAJKOT",
+   "start": "10-08-2020",
+   "end": "31-12-2025",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "4 BHK RESIDENTIAL FLATS",
+     "count": 0,
+     "booked": null,
+     "carpet_sqm": 0.0
+    }
+   ],
+   "carpet_sqm_min": 191.58,
+   "carpet_sqm_max": 191.58,
+   "units_total": 36,
+   "cost_min": 4800000.0,
+   "cost_max": 6000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/HYAXA5970459XZDLIPTLXC0SL8O7UKVKE1W9IR7V6JGO3WD2QJ",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/35LCHBPO92ZEKFOKZY4ZG2688HQPKUPX6MALLXZC7M8VD0NCI8",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/BEQIKKXVUZF5OXDECOW8SQXP6I7QYTGQUGE0HPF1ORATLXLFWF",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/FURWC38EHZV9V36Z6F0OD166E3HK9R6CF8DSBJ9MXVG8U9PIFO"
+  },
+  {
+   "rera_id": 1275,
+   "name": "Decora West Hill",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA00844/EX1/050821",
+   "lat": 22.270722,
+   "lon": 70.726356,
+   "near_km": 0.74,
+   "type": "Residential/Group Housing",
+   "description": "4 BHK - 5BHK APARMENT",
+   "address": "DECORA ROAD NEAR ISCON TEMPLEOFF - KALAWAD ROAD, RAJKOT",
+   "start": "03-10-2016",
+   "end": "30-06-2022",
+   "rera_status": "Ongoing",
+   "bhk": [
+    4,
+    5
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "4 BHK TOWER A-B",
+     "count": 48,
+     "booked": null,
+     "carpet_sqm": 215.13
+    }
+   ],
+   "carpet_sqm_min": 213.56,
+   "carpet_sqm_max": 486.4,
+   "units_total": 162,
+   "cost_min": 6840000.0,
+   "cost_max": 19800000.0,
+   "photo": null,
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/DOL59YARM0GT7U86X0KMB750R1GNYBWY05LGVX24RNLCMGG7TT",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/LPTUSO99RNKL9H6I14DDZ818UN565JJ35ULOVWG39BKY0QJPT2",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/9BRFGUQGVGI6WLOSLB8O6B50C6OS7LJ3WZPWKX4WKEJ6BNZL31"
+  },
+  {
+   "rera_id": 24211,
+   "name": "Monte Carlo By Decora",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/RAA14289/211024/311229",
+   "lat": 22.271872,
+   "lon": 70.726619,
+   "near_km": 0.74,
+   "type": "Residential/Group Housing",
+   "description": "LUXURIOUS FLATS",
+   "address": "MONTE CARLO BY DECORA, DECORA ROAD,NEAR ISCON TEMPLE,OFF KALAWAD ROAD, RAJKOT",
+   "start": "10-07-2024",
+   "end": "30-04-2030",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 570 sq m",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 32,
+     "booked": 0,
+     "carpet_sqm": 18224.51
+    }
+   ],
+   "carpet_sqm_min": 458.07,
+   "carpet_sqm_max": 677.16,
+   "units_total": 32,
+   "cost_min": 21500000.0,
+   "cost_max": 31000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/3QCPBDWn96hyhd1aHuq0JPjQXMbzidk8BlzKhhWgZuz1S810He0b2UZXFMuAd4oiLDBJhCKhLkfyi939K9p",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/4kzPgCWm96hihqraVyqD4PyXXZazddk8plBYhLXgMczjS829HboWCPXqHMLGdOkialBkzcBgAvy0e96CDYpDT7kXqXqg",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/4QPPtEWoA6AyhdXaWzqLRPp8XarzrjkYMlABhgJglczKh829Hbab3yZsFMuHdseiCBBRACWmLffyiL3a29q",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/3QyP4FWpL6eihq2a19qW3PVaX09zNjkYplaYhNWgZczKk87fHzsbsUZXFMugd2eiCiBBtCtgLGhycr3R19r"
+  },
+  {
+   "rera_id": 9827,
+   "name": "The Hills",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA06862/A1R/190623",
+   "lat": 22.269199,
+   "lon": 70.726399,
+   "near_km": 0.74,
+   "type": "Residential/Group Housing",
+   "description": "4 BHK RESIDENTIAL FLATS",
+   "address": "SURVEY NO-82 PAIKI N.A. PLOT NO 21-22JADAV PARK, AVADH ROAD,OPP.DECORA HILLS, KALAWAD ROAD,",
+   "start": "09-11-2019",
+   "end": "30-06-2024",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 10,
+     "booked": 6,
+     "carpet_sqm": 2281.8
+    }
+   ],
+   "carpet_sqm_min": 228.18,
+   "carpet_sqm_max": 228.18,
+   "units_total": 10,
+   "cost_min": 4800000.0,
+   "cost_max": 10000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/KJ792REI6DNJLRIY6ANYUEBNCCD7GJXQ6TU4TFM8X431RD6D12",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/HTNMLXNUQ3DO06F44ZXG8Y0JIPI9A1PR6JQXP9FMCM7WQ0X77F",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/EVHPZH8XO2CHBTZ33P98QL14IB8RRA4R8GG4MIGTNCIBWKU8JD",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/A8VMCU8TB1WQ602XOIWRTCKNHGTOMLIXDRE3QST3GEHGW2D54Q"
+  },
+  {
+   "rera_id": 963,
+   "name": "Tapovan Residency",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA00184/EX1/270120",
+   "lat": 22.264443,
+   "lon": 70.749141,
+   "near_km": 0.77,
+   "type": "Residential/Group Housing",
+   "description": "LOW RISE RESIDENTIAL BUILDING,\r\n30 FLATS,",
+   "address": "RS NO. 132/1 P 2, PLOT NO.11 TO 14 & 24 TO 26AT MOTA MAVA, NEAR ARJUN PARTY PLOT",
+   "start": "23-02-2017",
+   "end": "30-06-2021",
+   "rera_status": "Ongoing",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "estimated from average carpet 60 sq m",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 30,
+     "booked": 0,
+     "carpet_sqm": 1807.31
+    }
+   ],
+   "carpet_sqm_min": 56.8,
+   "carpet_sqm_max": 64.75,
+   "units_total": 30,
+   "cost_min": 1400000.0,
+   "cost_max": 1500000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/SXRMTKT8N6UKSBCST4XZIP8P4467AF1M5611XUECDHMNVTRCFY",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/0Z7DQKXX21JVGQCS7A585RUKUA2IGJ2VLJWVV6R4GXCW07FEJZ",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/1RM2OW80EXU5QNRUXECKOH3JE68E892O6O495OZ4QTW35KK165",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/M7U4CB0GKNVKPHP10NVIKEC9DBQURDIKSN3Q5JGHV8A2JFN3Y8"
+  },
+  {
+   "rera_id": 19366,
+   "name": "Ravi Revanta",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA12703/161123",
+   "lat": 22.272981,
+   "lon": 70.726533,
+   "near_km": 0.8,
+   "type": "Residential/Group Housing",
+   "description": "LUXURIOUS FLATS",
+   "address": "RAVI REVANTA, OPP. DEORA VOGUE,DECORA ROAD, KALAWAD ROAD, RAJKOT",
+   "start": "09-06-2021",
+   "end": "30-04-2029",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 541 sq m",
+   "inventory": [
+    {
+     "type": "FLATS",
+     "count": 18,
+     "booked": null,
+     "carpet_sqm": 9737.26
+    }
+   ],
+   "carpet_sqm_min": 457.9,
+   "carpet_sqm_max": 844.75,
+   "units_total": 18,
+   "cost_min": 9550000.0,
+   "cost_max": 17500000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/PWIXH6EZD5069X1CNZG2ZWU38I7W7NYX6KR84G8S7D4G147LH3",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/1IAXBFNP3BRSWQ6ZC3Y8N6WAEKFSJMSX0IC8UG84UUDUN7M98O",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/2QBUBDVXGYZ9TER94NWU6R0V8EMDJDR1S1DD6IKZ6YZPCAK8MQ",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/KT903V0ZZTPQXU5D8OTQFGKD7YZFDNA4DSFXNPLX919E7H3M3S"
+  },
+  {
+   "rera_id": 19475,
+   "name": "Sanidhya Heaven",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA12683/161123",
+   "lat": 22.274597,
+   "lon": 70.751486,
+   "near_km": 0.81,
+   "type": "Residential/Group Housing",
+   "description": "4 BHK FLAT",
+   "address": "GREEN PARK, MOTA MAVAKALAWAD ROAD, RAJKOT",
+   "start": "20-07-2023",
+   "end": "30-04-2029",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "RESIDENTIAL FLATS",
+     "count": 26,
+     "booked": null,
+     "carpet_sqm": 4899.18
+    }
+   ],
+   "carpet_sqm_min": 188.43,
+   "carpet_sqm_max": 188.43,
+   "units_total": 26,
+   "cost_min": 7500000.0,
+   "cost_max": 7500000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/50W7S1BBC2Y80EUG9C2GRT6PAFHNVOAMO58X4STGHFRM2U3QER",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/RQ9NJKARTQXR0923TJVSGFAOMILPB87GNXD58Q1PG30MBSIL8M",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/548YU82EOE8H8UT4YMFHRGQURXG14M78ZRXOEJO1N3CAOQMY84",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/7EHDD8EQCLPI29OX4T3E9I4XM8CH6KIAOQG76713KZ7KD4J0UO"
+  },
+  {
+   "rera_id": 6753,
+   "name": "Madhav Mahal",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA04742/240119",
+   "lat": 22.268142,
+   "lon": 70.725738,
+   "near_km": 0.82,
+   "type": "Residential/Group Housing",
+   "description": "4 & 5 BHK Residential Appartment",
+   "address": "Madhav Mahal, Plot No. 7, Survey No. 82, Vajdi Virda, Kalavad Road and Avadh Road Corner,",
+   "start": "11-04-2018",
+   "end": "31-01-2022",
+   "rera_status": "New",
+   "bhk": [
+    5
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Residential Flats",
+     "count": 24,
+     "booked": null,
+     "carpet_sqm": 5435.86
+    }
+   ],
+   "carpet_sqm_min": 190.86,
+   "carpet_sqm_max": 383.41,
+   "units_total": 24,
+   "cost_min": 6325000.0,
+   "cost_max": 17062500.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/4UCKDPLSWTN9JJ8B5L6MME8N1GZCJ8ENQLCUUU7SKJU8QCRFMZ",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/79MFYWL92KM6WV9HR27MPHG1JL7KUOC5GRF06S92P1GAFR592X",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/ZSORCE7TL5IL5YA0YDINUFN00F1JS69G6YNRFFANXK65UGLA2W",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/LVV5HWZBSOP6JRW45RWGAZF3ETEPXGBKKRC8S68WNCH26D68IG"
+  },
+  {
+   "rera_id": 17048,
+   "name": "Gol Opulence",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA12876/070224/311228",
+   "lat": 22.271251,
+   "lon": 70.725045,
+   "near_km": 0.88,
+   "type": "Residential/Group Housing",
+   "description": "4 BHK CONDOMINIUMS",
+   "address": "AVADH MAIN ROAD, OPP. RAVI HAVEN,BEFORE CLASSIC PARTY PLOT, KALAWAD ROAD, RAJKOT",
+   "start": "07-07-2023",
+   "end": "30-04-2029",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Flat",
+     "count": 20,
+     "booked": 0,
+     "carpet_sqm": 5652.4
+    }
+   ],
+   "carpet_sqm_min": 282.4,
+   "carpet_sqm_max": 282.84,
+   "units_total": 20,
+   "cost_min": 11500000.0,
+   "cost_max": 11500000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/4SwPzDWn86gEhr6aKuq0TPG8XarzrbkiBlzBhcugy7zIa8hRHPaW2yX6FMaZd4fi0DBDCcXhA4h0k96CVY5DT7jXp0q2",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/4mwPzgWgy6y0h9qaDzqL2PkAX28zMdk8LlQPhhugyczMo8wfHz0W3GXfmMbZd4liPiBPzcBhA4e0dL6RCYqDT71XZaqJ",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/P2DPCEWoz6zyhd2a1YqbJPjaX0qzmjkYMlAKhCKg85zGi8CfHz0W37X9HMLZd4eipiBPCcXpAHz0f860HY0bTMVXFMq4",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/3laPAEWoz6z1h82a16qRsPHQXMHz7jkYBlzYhOugy7zIR8X9HbqWAPXqFMayd3kiaBB9hc3fAwA0cm6I2YoDT7WX9YqI"
+  },
+  {
+   "rera_id": 7542,
+   "name": "Aqua Blue",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA04797/060219",
+   "lat": 22.263009,
+   "lon": 70.748462,
+   "near_km": 0.88,
+   "type": "Residential/Group Housing",
+   "description": "It is Residential High Rise project having 4 BHK Flats",
+   "address": "Aqua Blue, Behind Arjun Party  Plot, Motamava, New 150 ft Ring Road,",
+   "start": "13-04-2018",
+   "end": "30-06-2023",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 88,
+     "booked": null,
+     "carpet_sqm": 12023.44
+    }
+   ],
+   "carpet_sqm_min": 136.63,
+   "carpet_sqm_max": 136.63,
+   "units_total": 88,
+   "cost_min": 2800000.0,
+   "cost_max": 2800000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/VSVRTGAGYEA9NZJB4KS0XFPNRP1BP2UOGQUJQY0X0N4RPCGYOZ",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/DQ2444KW9TW045157Z9OA6BGAEOD4BE9S3KSSWXD19UWPHCJU2",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/QSM6U83D46CSLURMCHXEKGGFDYKN2KVNWB2ZPDXEBNP1D1WIXD",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/NV1YPICKJ7L6CIR1OGRZNXLWSP4FBYOUY3A5PVIVCD1INCG9VJ"
+  },
+  {
+   "rera_id": 25053,
+   "name": "Oceanic Palm",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Urban Development Authority/RAA14786/060225/311227",
+   "lat": 22.271168,
+   "lon": 70.724583,
+   "near_km": 0.93,
+   "type": "Residential/Group Housing",
+   "description": "4 BHK LUXURIOUS LIVING",
+   "address": "Revenue Survey No. 83/P, Sub Plot NO. 1/13 and (1/14+1/15)-2Avadh Main Road, Kalawad Road",
+   "start": "31-08-2024",
+   "end": "30-04-2028",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Flat",
+     "count": 24,
+     "booked": 0,
+     "carpet_sqm": 5073.6
+    }
+   ],
+   "carpet_sqm_min": 209.69,
+   "carpet_sqm_max": 213.11,
+   "units_total": 24,
+   "cost_min": 12000000.0,
+   "cost_max": 12000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/PmCPBFWp06BHhM2a1xqa2PkQXMLzlbki0lwJhYjgYwzDS8BGHYrbT9ZDXMaLdpniplBUzCuoLczyRd3I19r",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/4SDPCGWq86g0h9haG8qV3PVXXZ8zMdk8BlyBhYJgMvz1a8ARHPsWxHXDYMxzd6niCiBPCcXmAey0er6a1Y9VT4jXp1q3",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/43aPAbWMy6yDhmqaDuq0SPqUXgbzijkYMlQYhMJgMczgS8h0HeaW2PXqXMuyd3jiulBkzcBqAGf00M6DCYq0TiyXm1q3",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/P2zPgDWn86gHhM1aHyqD4PyAX2rzrKkZLlAKhEtgxwzEo83GHYsWx9X8YMxyd3niCiBPBcIgAvz0f860GYrVT4XXnMq4"
+  },
+  {
+   "rera_id": 8984,
+   "name": "Greenfield Gardens",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA06225/A1R/290920",
+   "lat": 22.275598,
+   "lon": 70.752365,
+   "near_km": 0.95,
+   "type": "Residential/Group Housing",
+   "description": "2 high rise towers of 3bhk residential flats 112 flats in total with clubhouse (phase 1)",
+   "address": "Greenfield Gardens, Nr Saritavihar SocMota Mava, Kalawad Rd",
+   "start": "01-10-2019",
+   "end": "30-06-2026",
+   "rera_status": "New",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 78,
+     "booked": 1,
+     "carpet_sqm": 18030.18
+    }
+   ],
+   "carpet_sqm_min": 197.48,
+   "carpet_sqm_max": 250.73,
+   "units_total": 78,
+   "cost_min": 8500000.0,
+   "cost_max": 11000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/RMNBN6A956DIBTY2EZXKRHS0NGJCVTY70AW26JBE34U8B1MVER",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/76R5OFWL6K0P6SNVB7U0YIHY0F41A1EN4G23KIFRKYYE2AV8JI",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/5U6VE6DJS4TDN16TF5IA2HPYRD39H7XOJCXH8HEZEPDLSM69FG",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/KNSEQHLKZGU81B307CTW0XIR2DMS2L98PTO8C0M8DZGTI67XSG"
+  },
+  {
+   "rera_id": 587,
+   "name": "Aqua",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA02718/230518",
+   "lat": 22.261735,
+   "lon": 70.747251,
+   "near_km": 0.98,
+   "type": "Residential/Group Housing",
+   "description": "4BHK RESIDENTIAL PROJECT",
+   "address": "Nr. savan status, Bh arjun party plotnew 150 feet ring road, mota mova",
+   "start": "01-04-2017",
+   "end": "02-01-2023",
+   "rera_status": "Ongoing",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "NIL",
+     "count": 104,
+     "booked": null,
+     "carpet_sqm": 222.0
+    }
+   ],
+   "carpet_sqm_min": 224.97,
+   "carpet_sqm_max": 224.97,
+   "units_total": 104,
+   "cost_min": 4900000.0,
+   "cost_max": 5500000.0,
+   "photo": null,
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/XRMIHHQGH3K63RH9K6XB473DDNY1BJXH7QY9B19PXQX6MDGK1H",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/21KJKMW8V9SN7WWA689LFIP99BY1JPPURYXFHVDS3UT0W2NW7D",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/P9T3GP95W9AZBIYRDH3M9DYP6LL5E7TNSKMW8S4LF2F1342HPM"
+  },
+  {
+   "rera_id": 27227,
+   "name": "Clifton",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Urban Development Authority/RAA15558/210725/311228",
+   "lat": 22.268168,
+   "lon": 70.723846,
+   "near_km": 1.01,
+   "type": "Residential/Group Housing",
+   "description": "4 BHK FLATS",
+   "address": "CLIFTON, KETAN PARK, AVADH ROADKALAWAD ROAD, RAJKOT",
+   "start": "29-03-2025",
+   "end": "30-04-2029",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Flat",
+     "count": 28,
+     "booked": 0,
+     "carpet_sqm": 5769.54
+    }
+   ],
+   "carpet_sqm_min": 205.57,
+   "carpet_sqm_max": 206.54,
+   "units_total": 28,
+   "cost_min": 7500000.0,
+   "cost_max": 7500000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/P2DPCCWm96h1h8XaW8qVJPjqXu8zMskWalDPhKugx5z108wRHPsbsGZQZMvTdbkiBlBUtCtnLdyybm3fK9p",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/P5APhFWpz6zyhd7aCuq0SPqAX28zMikX0lPQhgKgL6zDk8h0HesWxyX6HMLzd6givdBJBcIMA7A0c96CWYuDT7jXpXqg",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/PQaPADWn96hHhM1aHzqL2PkQXM0zRikXBlzJhOIgM7zyI81GHY0b2GZQYMwHdsoiLtBQiCYhLkgyId3IG99",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/3lwPzEWox601h82a1YqbTPGaX09zNKkZalDKhZKgAczjS86DHaqbSHZ8YMwgd2eiCdBDiCYmLf0yhr3R29q"
+  },
+  {
+   "rera_id": 28903,
+   "name": "Shree Gulmohor Residency",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Urban Development Authority/RAA16088/A1R/090926/300627",
+   "lat": 22.269514,
+   "lon": 70.723578,
+   "near_km": 1.02,
+   "type": "Residential/Group Housing",
+   "description": "RESIDENTIAL BUNGALOW",
+   "address": "SHREE GULMOHOR RESIDENCY, PRASHANT PARK, OPP. DRIVE-IN CINEMA.NEAR AVADH ROAD, KALAWAD ROAD, RAJKOT",
+   "start": "25-06-2025",
+   "end": "30-10-2027",
+   "rera_status": "New",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "estimated from average carpet 76 sq m",
+   "inventory": [
+    {
+     "type": "Bungalow",
+     "count": 28,
+     "booked": 7,
+     "carpet_sqm": 2135.71
+    }
+   ],
+   "carpet_sqm_min": 61.75,
+   "carpet_sqm_max": 105.9,
+   "units_total": 28,
+   "cost_min": 2200000.0,
+   "cost_max": 4300000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/36aPAgWg06BEhrqaD6qRSPqAX2LzlskWBlzYhbugyvzKk87fHz0b2PZUZMvyd6kiBBBRCC2hLkeyoL3aC9o",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/P4BPiFWpL6eihq7aC8qVJPjrXtqzmpkmolwBhEXgk6zJkrBRKx9bTHXEZMbGd4giLBPShCCfA6A00q6K",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/PkCPBDWn96hDhm6aK7qUTPGzX3qzmjkYplPBhEugZwzK0r6CKY9bTRX8FMxAdEeiulPJCCJgA5y0gM6a",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/4SCPBDWny6yjh33a2YqbsPHaX0rzrpkmFlaPhbKgl6zJIrrR2y0W49XUnMgLd4oiLizR4hXMAshya36KW9hasX1XH"
+  },
+  {
+   "rera_id": 8508,
+   "name": "Ruda Pmay Tp 9 Fp 9A (Ews 1 & 2 & Commercial)",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/MAA05896/160819",
+   "lat": 22.261063,
+   "lon": 70.730173,
+   "near_km": 1.04,
+   "type": "Mixed Development",
+   "description": "Construction of Affordable Houses for Economical Weaker Class under PMAY Housing Scheme at Motamava TP 9 FP 9A",
+   "address": "TP 9 FP 9A MOTAMAVAKALAWAD ROAD, RAJKOT",
+   "start": "01-06-2019",
+   "end": "30-11-2022",
+   "rera_status": "New",
+   "bhk": [
+    1
+   ],
+   "bhk_how": "estimated from average carpet 33 sq m",
+   "inventory": [
+    {
+     "type": "Residential EWS 1",
+     "count": 288,
+     "booked": null,
+     "carpet_sqm": 8052.48
+    },
+    {
+     "type": "Residential EWS 2",
+     "count": 200,
+     "booked": null,
+     "carpet_sqm": 7988.0
+    },
+    {
+     "type": "Shops",
+     "count": 15,
+     "booked": null,
+     "carpet_sqm": 278.69
+    }
+   ],
+   "carpet_sqm_min": 14.55,
+   "carpet_sqm_max": 39.94,
+   "units_total": 503,
+   "cost_min": 300000.0,
+   "cost_max": 850000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/P5ZBMXLQI745IA2AFHMSOGEMMUTIXAQRVT78MZEAIHJMGVNLX0",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/Q7PKYGZMYQV13TT6N36EPKZGB7AYAAE6MQZJCJWX850TXRAK8G",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/ULK7E2O3580OKB3L6BESP6E4FWZXUTK7OMRB8FJ53ESQNJVIF5",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/TK6M6TOIUBRS509GQYB26F637S7YIXYLU26M5B74IY977L074K"
+  },
+  {
+   "rera_id": 3590,
+   "name": "The Temple",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA02309/100418",
+   "lat": 22.262508,
+   "lon": 70.750951,
+   "near_km": 1.06,
+   "type": "Residential/Group Housing",
+   "description": "4 BHK RESIDENTIAL FLATS",
+   "address": "MOTA MAVA SURVEY NO 134/P/2, TP NO 23, FP NO 13150 FEET RING ROAD NEW, MOTA MAVA, RAJKOT",
+   "start": "12-02-2016",
+   "end": "31-12-2019",
+   "rera_status": "Ongoing",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "RESIDENTIAL FLATS",
+     "count": 48,
+     "booked": null,
+     "carpet_sqm": 9504.0
+    }
+   ],
+   "carpet_sqm_min": 198.0,
+   "carpet_sqm_max": 198.0,
+   "units_total": 48,
+   "cost_min": 5600000.0,
+   "cost_max": 5600000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/8FDE2C731O0TMHLHJ1ZXZAALI9X92TKXY7MFI3XA88CEBXS1AI",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/K76TUHKM19L6VGYLHQDGVQZKCV3RU6YHB4EGLKQ4H0OZJ5NJFQ",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/0I7CJQY9Q2PBE73PKUWJDLK4Q2EQR9E0VRC3PD628LGAAWKOJP",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/0PWREKICGHSFPUNF8B7WFEMGS2Q71C2G7FZ9YBDCOZPSPFJPUM"
+  },
+  {
+   "rera_id": 2209,
+   "name": "Rudraksh Heritage",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA01892/EX1/050620",
+   "lat": 22.266138,
+   "lon": 70.75447,
+   "near_km": 1.07,
+   "type": "Residential/Group Housing",
+   "description": "4 BHK HIGH RISE BUILDING",
+   "address": "B/H RANGOLI RESTAURENTSR 144/P MOTA MAVA, KALAWAD ROAD, RAJKOT",
+   "start": "01-04-2016",
+   "end": "30-09-2021",
+   "rera_status": "Ongoing",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 36,
+     "booked": 0,
+     "carpet_sqm": 8538.84
+    }
+   ],
+   "carpet_sqm_min": 235.37,
+   "carpet_sqm_max": 238.1,
+   "units_total": 36,
+   "cost_min": 6000000.0,
+   "cost_max": 6200000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/QAWX5WRMRU9L7LO5OAL6M4YA1Y55HQND8UY7O5AH2GBLXDEPLO",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/32H5LIPHHGZ1SR5165FS92H4EC9RWXUZH91IVCRY78EANT79KE",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/4NTJMCSCWL8PBYYQ4YQVUND5Z20BB6TVGDSX1UYFCQZNDL6WEL",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/YQQIU79PLX24W7A55D3409I1X295EKK5580F1X74YXAN3R7IEY"
+  },
+  {
+   "rera_id": 8455,
+   "name": "Ruda Tp 17 Fp 89 Pmay Ews 1",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA05916/200819",
+   "lat": 22.273715,
+   "lon": 70.723868,
+   "near_km": 1.08,
+   "type": "Residential/Group Housing",
+   "description": "Construction of Affordable House for Economical Weaker Class under PMAY Housing Scheme at Munjka TP 17 FP 89 EWS 1 Total 80 Units",
+   "address": "TP 17 FINAL PLOT NO 89 MUNJKAAVADH CLUB ROAD, KALAWAD ROAD, MUNJKA, RAJKOT",
+   "start": "01-06-2019",
+   "end": "30-11-2022",
+   "rera_status": "New",
+   "bhk": [
+    1
+   ],
+   "bhk_how": "estimated from average carpet 28 sq m",
+   "inventory": [
+    {
+     "type": "Residential Flats",
+     "count": 80,
+     "booked": null,
+     "carpet_sqm": 2236.16
+    }
+   ],
+   "carpet_sqm_min": 27.84,
+   "carpet_sqm_max": 28.1,
+   "units_total": 80,
+   "cost_min": 300000.0,
+   "cost_max": 300000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/T902CKLRYAMDIKARBQ3OKYL0RQNAEYX6VIXEDTR92EP4Q2X6PG",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/H1FEZEGVG2Q5DV94T9CI0ZRIQ2K217YI6KQS4ZEIQO1QN41G5M",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/W7ZIX046PSHL6NYXWAHD86EJC2Y2MR09ZJA9J2Q5XFL3SZICOK",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/MHMD2PPS2RVLYQODIEIYNF4UBOZZEQJL39F15A7UH837K2CV4C"
+  },
+  {
+   "rera_id": 828,
+   "name": "Savan Status",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA00533/261017",
+   "lat": 22.261768,
+   "lon": 70.750242,
+   "near_km": 1.09,
+   "type": "Residential/Group Housing",
+   "description": "4 HIGH RISE BUILDINGS,\r\nTOTAL 192 FLATS, WITH COMMON AMENITIES   & CLUB HOUSE",
+   "address": "REVENUE SURVEY NO.  134 P 1, BH RANGOLI PARKAT MOTA MAVA",
+   "start": "06-02-2014",
+   "end": "31-12-2017",
+   "rera_status": "Ongoing",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "estimated from average carpet 93 sq m",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 191,
+     "booked": 0,
+     "carpet_sqm": 17809.65
+    }
+   ],
+   "carpet_sqm_min": 82.61,
+   "carpet_sqm_max": 191.83,
+   "units_total": 191,
+   "cost_min": 1400000.0,
+   "cost_max": 4200000.0,
+   "photo": null,
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/Y2GGM4EOQA8VPS60T7V0SEIDV8KGUIYCWJ99XA4XWYKZ4OQ2V7",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/ECIYSHK9ZQOQ8OY9RNUQVUYYV37JR2WG0GHI5OHTH0SVL0O6BQ",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/7MCQSCR22W43HWC6RLI96AC6LB6ZFLKQNRG5OZRKIVNU8101N3"
+  },
+  {
+   "rera_id": 17953,
+   "name": "Urbana Gardens",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA10901/121122",
+   "lat": 22.260576,
+   "lon": 70.746979,
+   "near_km": 1.1,
+   "type": "Residential/Group Housing",
+   "description": "RESIDENTIAL FLATS",
+   "address": "B/H ARJUN PARTY PLOT, NR. VICTORIA GARDENSNEW 150 FEET RING ROAD, MOTA MAVA",
+   "start": "02-08-2022",
+   "end": "31-12-2026",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 210 sq m",
+   "inventory": [
+    {
+     "type": "RESIDENTIAL FLATS",
+     "count": 48,
+     "booked": null,
+     "carpet_sqm": 10057.28
+    }
+   ],
+   "carpet_sqm_min": 195.63,
+   "carpet_sqm_max": 360.69,
+   "units_total": 48,
+   "cost_min": 10000000.0,
+   "cost_max": 29000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/10JO6HRV218Y42UU74LQ2RUYTJ9S3HMQIAJQAZH62UXBABE4VE",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/BF7B0OQACUPZCE9MTZZZPS1P3FU0LKC3Z763WCFQLOCHQW2S2S",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/88TC02OD9ZZNQ0UAP9IANR2SOBKI6JRI9TBMZCHMC3WOEY20V3",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/A2S8KNTLSUETKY1R5ZPE8LOIFFAII15ON5CDU7NBXGUDQTNYPW"
+  },
+  {
+   "rera_id": 3670,
+   "name": "Aura",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA04464/EX1/160120",
+   "lat": 22.260659,
+   "lon": 70.748621,
+   "near_km": 1.13,
+   "type": "Residential/Group Housing",
+   "description": "4 BHK RESIDETIAL FLAT",
+   "address": "MOTA MAVA SUREVY NO 132/6, TP(MOTA MAVA) 23, FP NO 24/1 PLOT NO. 1,NEW 150 FEET RING ROAD, MOTA MAVA, RAJKOT",
+   "start": "10-02-2016",
+   "end": "30-06-2021",
+   "rera_status": "Ongoing",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "4 BHK RESIDENTIAL FLAT",
+     "count": 52,
+     "booked": null,
+     "carpet_sqm": 11305.52
+    }
+   ],
+   "carpet_sqm_min": 217.41,
+   "carpet_sqm_max": 217.41,
+   "units_total": 52,
+   "cost_min": 4300000.0,
+   "cost_max": 4300000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/AVYE39AF0EEPR30Y5C6EJI5XPHNVI4N73FS5XZMNCPX79F42HA",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/87ULKGI7DIFDIG1M6WL2WPLUTZNA22SSL8H5M42UG7FXY6W8HB",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/Y4VY68B60GATE0LU7UU8H9031XAQA23DM1YY0ECZWHYJ9OFAOB",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/O5JM23BNBS2J95P9MFPU5DFR4UDL18ZESWQERZI5M0JAU1H0NC"
+  },
+  {
+   "rera_id": 4567,
+   "name": "Parijat",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA02894/EX1/061120",
+   "lat": 22.260665,
+   "lon": 70.748647,
+   "near_km": 1.13,
+   "type": "Residential/Group Housing",
+   "description": "RESIDENTIAL FLATS",
+   "address": "PLOT NO 2, RS NO 132/5 AND 6OP NO 16+24/2 VILLAGE MOTA MAVA",
+   "start": "02-05-2016",
+   "end": "30-09-2021",
+   "rera_status": "Ongoing",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 216 sq m",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 52,
+     "booked": 0,
+     "carpet_sqm": 11206.52
+    }
+   ],
+   "carpet_sqm_min": 215.51,
+   "carpet_sqm_max": 215.51,
+   "units_total": 52,
+   "cost_min": 4995000.0,
+   "cost_max": 5082142.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/TKY9HLD4Y96T3RNIAJ393X2NLVVUA5B45U5G4U81ZJ3PVM3BG5",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/DV2CCZHP3YXSXTVTE9HZO1UBNEOJKMGK28WQWTOBD0I3W3W9MB",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/VOD6NBFRX239B0S1Y9CQN0HE04HXBUZ85UFES4CCSUN9YVOIIP",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/71SXWP8EF368XO8RIAGF04EYA6RC9G8WW2FGCQW4LRV918MACO"
+  },
+  {
+   "rera_id": 10203,
+   "name": "Karnavati Heights",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA07160/180620",
+   "lat": 22.263717,
+   "lon": 70.753909,
+   "near_km": 1.16,
+   "type": "Residential/Group Housing",
+   "description": "RESIDENTIAL FLATS",
+   "address": "OPP WEDDING PLACE PARTY PLOT AND GOLDEN ARC60 FEET ROAD, MOTA MAVA",
+   "start": "04-02-2020",
+   "end": "30-06-2025",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 167 sq m",
+   "inventory": [
+    {
+     "type": "RESIDENTIAL FLATS",
+     "count": 28,
+     "booked": null,
+     "carpet_sqm": 4682.72
+    }
+   ],
+   "carpet_sqm_min": 167.24,
+   "carpet_sqm_max": 167.24,
+   "units_total": 28,
+   "cost_min": 4500000.0,
+   "cost_max": 4800000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/3JO348HN7LGZYTR9RCCQJA7U5XCOTSPSJLP8KZTV88G4HFWCID",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/C32HNKYFXHVOIEG9N86XN4AGFNBMQ8ZY8K1CRR0RVU7VPV0DPI",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/Q0B9DK9HC9O276U7JBEIX4AXNS0G1VWGOXUNJXHYHD7XNUORC0",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/7Z2RKY253TQOULO0V7H5K11Z0K5PA76AH6D1SRLYC7C573FA9H"
+  },
+  {
+   "rera_id": 9155,
+   "name": "The Blue Moon",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA06197/191019",
+   "lat": 22.265059,
+   "lon": 70.754859,
+   "near_km": 1.16,
+   "type": "Residential/Group Housing",
+   "description": "LUXURIOUS RESIDENTIAL FLATS",
+   "address": "MOTA MAVA, REVENUE SURVEY NO-14 P/2,PLOT NO-3, RAJKOT",
+   "start": "07-05-2019",
+   "end": "30-06-2023",
+   "rera_status": "New",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "estimated from average carpet 102 sq m",
+   "inventory": [
+    {
+     "type": "RESIDENTIAL",
+     "count": 52,
+     "booked": null,
+     "carpet_sqm": 5297.24
+    }
+   ],
+   "carpet_sqm_min": 101.87,
+   "carpet_sqm_max": 101.87,
+   "units_total": 52,
+   "cost_min": 3000000.0,
+   "cost_max": 3300000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/GJ7C3YB809JSROFTNQ4ZKE5T9U1JKSE4DZSR8MDJ4GV5ILLQGC",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/0KQ2QVH35HAY2BO9POCI4UUE3XTOJ63MEO2WB4VEPIXG00YHBM",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/ZPAVJAOE4Y4M5OVQPMQG8F9V5BAEQWMLLO8P347SKFC98Q3M13",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/G9V7CCD161EFR6GEHDEKSQ37WQTKRXZA3LW5JEJART01F1MXK7"
+  },
+  {
+   "rera_id": 22770,
+   "name": "Fortune Viyona",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/RAA13681/140624/311226",
+   "lat": 22.265309,
+   "lon": 70.755325,
+   "near_km": 1.19,
+   "type": "Residential/Group Housing",
+   "description": "4BHK RESIDENTIAL FLATS",
+   "address": "OPP. BLUE MOON, MOTA MAVA ROADMOTA MAVA",
+   "start": "21-11-2023",
+   "end": "31-12-2026",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Flat",
+     "count": 24,
+     "booked": 0,
+     "carpet_sqm": 4211.52
+    }
+   ],
+   "carpet_sqm_min": 175.18,
+   "carpet_sqm_max": 178.78,
+   "units_total": 24,
+   "cost_min": 7000000.0,
+   "cost_max": 7000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/4QwPzbWMA6Ajh3qaDyqD3PVQXMqzmEkEalDBhgkgY6zDR86GHYab3XZanMbLdpliMdBDzCufLHgyIm3f19r",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/P5DPCFWpx60Ehr6aKxqasPHUXgHz7OkDMlAJhbIgMczJk81DHa9bJ7ZAFMugd2gi0MBKACWoLcgyIq3LV9Y",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/35aPAgWgz6zEhr7aCuq0RPpUXgrzrKkZLlQKhhIgMwzyS870Hesbs9ZDHM0GdEnipBBRBCCnLdAykr3RV9Y",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/45zPghWh86gihqqaDYqbRPprXt8zMdk8LlQQhcIgM5zIh8q0He0b2UZXnMbZd5eiCtBQgCJgLGfyiq3LV9Y"
+  },
+  {
+   "rera_id": 21546,
+   "name": "Green Meadows",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/RAA13550/EX1/050626/300626",
+   "lat": 22.281124,
+   "lon": 70.746023,
+   "near_km": 1.2,
+   "type": "Residential/Group Housing",
+   "description": "RESIDENTIAL FLAT",
+   "address": "City Astral, Near Saurashtra University, Raiya Revenue Survey No. 19 Rajkot Municipal Corporation Ward No. 10, T.P Scheme - 16(Raiya)",
+   "start": "29-06-2022",
+   "end": "30-10-2026",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 155 sq m",
+   "inventory": [
+    {
+     "type": "Flat",
+     "count": 10,
+     "booked": 0,
+     "carpet_sqm": 1551.7
+    }
+   ],
+   "carpet_sqm_min": 143.0,
+   "carpet_sqm_max": 167.34,
+   "units_total": 10,
+   "cost_min": 6000000.0,
+   "cost_max": 7000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/3mPPtEWo96hihq6aKyqDSPqrXt0zRskW0lwDhhKgmvzE08wHH9ab3PZUXMaTdbdiFMBKBCCfLHAyk93919r",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/3mCPBgWgz6zEhrqaDzqLnPdXXZrzrKkZFlwPhcXgxuzDI82CHyqWAUXrZMgyd3niCiBP4cCnA6A0c96CVY5UTFVXF3q5",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/P4aPAhWhx60ihq3a2yqD4PyrXtrzrpkm0lwYhMjgavzER870He0b29ZD9MxTdbliMMBKtCtfLHeyo83D29q",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/P5zPgFWpM6fHhM7aCuq0SPqUXgLzlOkDFlPZhLKgmczM08w9HbqbSyZsmMRZd5liMABkhCKnLdgyIq3LC9o"
+  },
+  {
+   "rera_id": 18788,
+   "name": "Shyamal Shashwat",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA11727/060523",
+   "lat": 22.260951,
+   "lon": 70.751108,
+   "near_km": 1.21,
+   "type": "Residential/Group Housing",
+   "description": "4 BHK FLATS + ELEVATED LIFESTYLE",
+   "address": "NEAR FORTUNE EXOTICA, 2ND RING ROAD, MOTA MAVA, RAJKOT",
+   "start": "02-03-2023",
+   "end": "30-04-2030",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "RESIDENTIAL FLATS",
+     "count": 216,
+     "booked": null,
+     "carpet_sqm": 44040.96
+    }
+   ],
+   "carpet_sqm_min": 188.3,
+   "carpet_sqm_max": 220.21,
+   "units_total": 216,
+   "cost_min": 6500000.0,
+   "cost_max": 7500000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/FKBKMD6RSY9NEACQQ2DJ673R7H2PPZD2V68Z56EHPG0QLSTKXP",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/5FZ0LH5MS3932MEAG4CDMJEZWBYMYOSG5AS1ZOLT1I0D47K2RL",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/M6G1PWN3AWXGS181O1B6SB3AFFRJNAOQ52W5XF28F366R25FO7",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/3QDNX6SHI2CZL3G774NY7RRYHG8SDFFLTV839OQIOZE3A0A6ZB"
+  },
+  {
+   "rera_id": 20221,
+   "name": "Diamond Hills",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/RAA12984/200224/311226",
+   "lat": 22.259507,
+   "lon": 70.74719,
+   "near_km": 1.22,
+   "type": "Residential/Group Housing",
+   "description": "LUXURIOUS FLATS",
+   "address": "2nd 150 Ft Ring Road, B/H Arjun Party Plot, Opp. Urbana Garden, Rajkot.",
+   "start": "21-11-2023",
+   "end": "30-04-2027",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 216 sq m",
+   "inventory": [
+    {
+     "type": "Flat",
+     "count": 56,
+     "booked": 0,
+     "carpet_sqm": 12069.44
+    }
+   ],
+   "carpet_sqm_min": 215.14,
+   "carpet_sqm_max": 219.73,
+   "units_total": 56,
+   "cost_min": 7000000.0,
+   "cost_max": 7000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/PmPPtEWoM6fGhLhaGzqLTPG8Xa0zRikXMlAKhEjgYwzHi86DHarbTPZUmMRGdEjiWlBUtCtMLIzyRM30D9h",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/44wPzbWML6eyhd2a1xqa3PVAX2Lzlpkm0lwJhctgzczio87fHzgb4HZ8ZMvyd6liMCBVhCKMLIyybm3fD9h",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/45yP4DWnx60ihq6aKxqaTPGaX08zMskWplaYhMjgYvzGh81GHYsbsRZEnMbZd5jiWtBQtCthLkAykq3L19r",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/P4yP4gWg96hEhr7aC7qU2PkrXtazdEkEMlAYhMIg86z108XCHy9bJHZ8ZMvZd5oiLdBDCC2oLcyybd3IG99"
+  },
+  {
+   "rera_id": 9904,
+   "name": "The Icon",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA07071/300520",
+   "lat": 22.259725,
+   "lon": 70.748745,
+   "near_km": 1.24,
+   "type": "Residential/Group Housing",
+   "description": "WE ARE THE ICON OF YOUR IMAGINATION",
+   "address": "THE ICON, NEAR VICTORIYA GARDANNEW 150 FEET RING ROAD, RAJKOT",
+   "start": "15-10-2019",
+   "end": "30-06-2026",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 133 sq m",
+   "inventory": [
+    {
+     "type": "26",
+     "count": 26,
+     "booked": null,
+     "carpet_sqm": 3565.08
+    }
+   ],
+   "carpet_sqm_min": 131.74,
+   "carpet_sqm_max": 133.45,
+   "units_total": 26,
+   "cost_min": 3150000.0,
+   "cost_max": 3800000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/XWXGDPSA3O68AUH2OM2SEXWW41V9811QIF3WX6EE7XXSZNR8KG",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/TIISKAIG78E14X1YJMDS1KMU4EQSUYWTZ6KO7ZJYIOMYKVXQNV",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/7XI45GW1CU2ZXP7X4DWN9YBXJFA8MIWCBYP9CME91JNKXE6S7U",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/YJVWGHLO58X4FEY8UKXWTGUMT5Y6UYAQI2X7W7U92WRIY37IWB"
+  },
+  {
+   "rera_id": 30679,
+   "name": "Harmony Pride",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/RAA16745/230426/310330",
+   "lat": 22.262617,
+   "lon": 70.754066,
+   "near_km": 1.26,
+   "type": "Residential/Group Housing",
+   "description": "Ultra Luxurious Flats",
+   "address": "NEAR UDAN SCHOOL, NEW 150 FEET RING ROADMOTA MAVA",
+   "start": "11-02-2026",
+   "end": "31-03-2030",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 350 sq m",
+   "inventory": [
+    {
+     "type": "Flat",
+     "count": 38,
+     "booked": 0,
+     "carpet_sqm": 13315.82
+    }
+   ],
+   "carpet_sqm_min": 345.0,
+   "carpet_sqm_max": 444.34,
+   "units_total": 38,
+   "cost_min": 12500000.0,
+   "cost_max": 15000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/P3wPzGWqM6fjh33a2yqDJPjrXtrzrbkiFlPKhKugYuzgi8haHd9bJUZXnMbLdpjiWCBVzCunLdzyRd3IG99",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/32yP4CWmM6fyhd1aH7qUSPqzX30zRjkYFlaKhcKgxczLk8wDHa0W3XXEmMbyd3fi0DBDhc3pAHy0ed6fCYqUTFWX90q2",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/46wPzGWq96hHhM1aH7qURPp8Xa0zRikXolBZhYWgZ5zJS8qfHzqbSXZanMbzd3eiCiBBBCCnLdeyo939H9s",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/PlwPzCWmM6fyhdXaWyqDTPGAX2rzrikX0lwJhNIgkwzLS8qGHYsbs9ZDmMRAd4kiBdBDACWmLfAykM30V9Y"
+  },
+  {
+   "rera_id": 6617,
+   "name": "Victoria Gardens",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA03820/EX1/240522",
+   "lat": 22.25914,
+   "lon": 70.746936,
+   "near_km": 1.26,
+   "type": "Residential/Group Housing",
+   "description": "residential apartment",
+   "address": "Victoria Gardens, B/H Arjun Party Plot, Nr. Savan Status, 150Ft. New Second Ring Rd., Mota Mava, Kalawad Rd., Rajkot.rajkot",
+   "start": "27-06-2018",
+   "end": "30-06-2022",
+   "rera_status": "New",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "estimated from average carpet 109 sq m",
+   "inventory": [
+    {
+     "type": "residential apartments",
+     "count": 104,
+     "booked": null,
+     "carpet_sqm": 11347.16
+    },
+    {
+     "type": "residential apartments",
+     "count": 104,
+     "booked": 0,
+     "carpet_sqm": 11347.16
+    }
+   ],
+   "carpet_sqm_min": 106.88,
+   "carpet_sqm_max": 110.7,
+   "units_total": 104,
+   "cost_min": 4200000.0,
+   "cost_max": 4600000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/1RG2BS14EH33HT43V33AJKDK4076A9FYYRPZUGZFHU0GFFHQKU",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/09Z1J2UROF5JLX4ED9ULI7Y6T3SCR7A2XPDZB7G797KUCAB9GX",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/OYVV9L0R2U4XUFP2BA13HABHBVQNWZELPKM16WYWK7U69HJ8OD",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/P79C84M2GW8DSUZ68VDWDRY4TO8CK5PFDR01PBL6FQB6VZQ11E"
+  },
+  {
+   "rera_id": 9910,
+   "name": "Sanskar Elegance",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA07049/280520",
+   "lat": 22.281528,
+   "lon": 70.735161,
+   "near_km": 1.3,
+   "type": "Residential/Group Housing",
+   "description": "3 & 4 BHK LIFESTYLE FLATS",
+   "address": "NEW 150 FEET RING ROAD, BEHIND COSMOPLEX CINEMA,MUNJKA, RAJKOT",
+   "start": "23-07-2019",
+   "end": "30-06-2025",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "RESIDENCIAL FLATS",
+     "count": 140,
+     "booked": null,
+     "carpet_sqm": 13691.62
+    }
+   ],
+   "carpet_sqm_min": 89.015,
+   "carpet_sqm_max": 210.055,
+   "units_total": 140,
+   "cost_min": 2400000.0,
+   "cost_max": 5700000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/454SGJEAXTES6AZXCNNJJRP5XU1D9SEEN787RHT0EI0Z1YQB2W",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/998BPDKZABLHJPO7NUAGOAIFG8NUS6G19OFVXVLBZO7VEPIT5B",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/KTBNHAOQ94DJRN0SJ5WSG5Y5WGFAZRKTWSE5O6Y2UKOVFIWAII",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/0TAUPSXXKJOL25Z1SAID79XT7TI2VQODQ7ZAUQGUZNE9OB7IRL"
+  },
+  {
+   "rera_id": 9887,
+   "name": "Icon Elegance",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA06844/050320",
+   "lat": 22.27214,
+   "lon": 70.757779,
+   "near_km": 1.31,
+   "type": "Residential/Group Housing",
+   "description": "3 BHK LUXURIOUS FLATS",
+   "address": "EVEREST PARK B&C, B/H MCDONALDS, KALAWAD ROAD, RAJKOT",
+   "start": "09-08-2019",
+   "end": "30-06-2024",
+   "rera_status": "New",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "RESIDENTIAL FLATS",
+     "count": 10,
+     "booked": null,
+     "carpet_sqm": 806.3
+    }
+   ],
+   "carpet_sqm_min": 84.62,
+   "carpet_sqm_max": 84.62,
+   "units_total": 10,
+   "cost_min": 2200000.0,
+   "cost_max": 2500000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/6CNN2EWSTVOGA5AEMCFC9CLZM33CI6357E6PSNI76PNJIM60BD",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/QE13EUP06PC7ATD5QCLQBDN23N01QB0CB571R90X8SZ3N700AL",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/EMQGYECY8TAOHE7E069ZLMUJAFHWLUIYFMNKA6ZLAUS3NA9H7D",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/4DCSAID8ZOYH7AZFLCQ16UPVZOQQE7JI6DJKGCGCWTHN4YJMYT"
+  },
+  {
+   "rera_id": 5048,
+   "name": "Pelican",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA02454/EX1/140219",
+   "lat": 22.261821,
+   "lon": 70.754148,
+   "near_km": 1.32,
+   "type": "Residential/Group Housing",
+   "description": "3 BHK FLAT",
+   "address": "PLOT NO. 14, SURVEY NO. 140, ARJUN PARTY PLOT,2ND NEW 150 FT. RING ROAD, MOTA MAVA, RAJKOT",
+   "start": "01-06-2016",
+   "end": "25-08-2019",
+   "rera_status": "Ongoing",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "3 BHK HOUSING FLAT",
+     "count": 10,
+     "booked": null,
+     "carpet_sqm": 88.95
+    }
+   ],
+   "carpet_sqm_min": 88.95,
+   "carpet_sqm_max": 88.95,
+   "units_total": 10,
+   "cost_min": 1500000.0,
+   "cost_max": 1800000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/J4R0ABTJR611BKLU6FW5SQH2MPDP2TG5M7801QQ06VYX245Z3U",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/E6943A7AMIISUBVJY1UNZNOAUPOXH5N7FEWNGO3LKXGGXQGQME",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/PCRBIMU4D8REMT4VQ5J2O02EJ1D5HFTRGQ8JH1U0QJ38YSL9AG",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/8QFDGUVXC9X004A1Z6AVNVMTV1RECW8FDPWCUP64BG7L8O1QG3"
+  },
+  {
+   "rera_id": 5926,
+   "name": "Ravi Garden",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA03702/EX1/110220",
+   "lat": 22.265571,
+   "lon": 70.757688,
+   "near_km": 1.39,
+   "type": "Residential/Group Housing",
+   "description": "26 RESIDENTIAL FLATS",
+   "address": "RAVI GARDEN AT GENIUS ENGLISH MEDIUM SCHOOLKALAWAD ROAD",
+   "start": "21-04-2015",
+   "end": "30-06-2021",
+   "rera_status": "Ongoing",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 212 sq m",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 26,
+     "booked": 0,
+     "carpet_sqm": 5511.48
+    }
+   ],
+   "carpet_sqm_min": 211.98,
+   "carpet_sqm_max": 211.98,
+   "units_total": 26,
+   "cost_min": 4500000.0,
+   "cost_max": 6100000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/XSKYDS3QQH8O7G9YV0GHXRYY3MKH4DXCX3GVUGM8ALMZX07LPP",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/H42PSSJLM5XHRZ9KNHFBJDLFEXC4ET2U46ENHRIFC40WA981C0",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/CUP1SCX0LPTB4N6LY0ZEC02GWZH2BXOVQUF4PJ5GZ9OGLPL3NT",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/D8N6XT0UURT7XFW1654IVNA3AE6YNRMQXJL8PR7USJDBNC3G62"
+  },
+  {
+   "rera_id": 12772,
+   "name": "Siddhi Prime",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA09129/051021",
+   "lat": 22.263079,
+   "lon": 70.756191,
+   "near_km": 1.39,
+   "type": "Residential/Group Housing",
+   "description": "28 Residential flats",
+   "address": "Janki Park , 60 Feet Road, Opp Fortune Imperia, Nr.Speedwell Party Plot, Mota  Mava, Rajkot",
+   "start": "07-07-2021",
+   "end": "31-12-2023",
+   "rera_status": "New",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "estimated from average carpet 56 sq m",
+   "inventory": [
+    {
+     "type": "Residential Flats",
+     "count": 7,
+     "booked": null,
+     "carpet_sqm": 362.53
+    },
+    {
+     "type": "Residential Flats",
+     "count": 7,
+     "booked": null,
+     "carpet_sqm": 382.62
+    },
+    {
+     "type": "Residential Flats",
+     "count": 7,
+     "booked": null,
+     "carpet_sqm": 400.82
+    },
+    {
+     "type": "Residential Flats",
+     "count": 7,
+     "booked": null,
+     "carpet_sqm": 412.44
+    }
+   ],
+   "carpet_sqm_min": 51.79,
+   "carpet_sqm_max": 58.92,
+   "units_total": 28,
+   "cost_min": 1000000.0,
+   "cost_max": 1600000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/1QSCNMVCS11CLYYFQWTP4T2KEH0FVZDZRML43CMMMPW8UNVLUP",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/LLDZ2J6WTQMFPUFQBWY9FHID6CW01R51W1L8062IX5A3XFTVXL",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/0XCM5XRNAS92BJMGF57H5RPS7DA6W2LXRESJ0WSR6Y42I72EOI",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/TOLM1SW42WFRSJUIXGE0V7GKEKMT08NP8HZYHFT9YS3DGBZL4E"
+  },
+  {
+   "rera_id": 11955,
+   "name": "99 Merrygold",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA08530/010621",
+   "lat": 22.281016,
+   "lon": 70.752962,
+   "near_km": 1.43,
+   "type": "Residential/Group Housing",
+   "description": "3 BHK LUXURIOUS FLATS",
+   "address": "PARIJAAT SOCIETY MAIN ROAD, OPP. RADHE HALL, OFF KALAWAD ROAD, RAJKOT",
+   "start": "09-03-2021",
+   "end": "30-06-2024",
+   "rera_status": "New",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "RESIDENTIAL FLATS",
+     "count": 80,
+     "booked": null,
+     "carpet_sqm": 5555.55
+    }
+   ],
+   "carpet_sqm_min": 47.54,
+   "carpet_sqm_max": 78.5,
+   "units_total": 80,
+   "cost_min": 1500000.0,
+   "cost_max": 3321000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/Z8Q64TWGNV8DLW34DLZDOTMMWG7ROAS8DF4PCVXO5R07TE82OH",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/HTMH52AOHGT170RUXV5QLRVO8XDLHNZ9F1EROV5PCEX216R4GY",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/9HSJF9SRPOFF79LJRWRHSDHVQIJ7DXL4CUDJMECDKOA401UXSU",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/A6JA0B5E0DUMIN5I7DNAM57UZQOLKNJ1CKH42OW2RMBRPCROSE"
+  },
+  {
+   "rera_id": 5509,
+   "name": "Neel'S Greenwoods",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA02954/A1R/EX3/150925/300626",
+   "lat": 22.282696,
+   "lon": 70.749336,
+   "near_km": 1.44,
+   "type": "Residential/Group Housing",
+   "description": "2.5 BHK FLATS IN 6 WINGS",
+   "address": "NR. SAURASHTRAUNIVER CITY GATEKALAWAD ROAD, RAJKOT",
+   "start": "16-08-2016",
+   "end": "30-10-2026",
+   "rera_status": "Ongoing",
+   "bhk": [
+    5
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 163,
+     "booked": 48,
+     "carpet_sqm": 12328.18
+    }
+   ],
+   "carpet_sqm_min": 51.34,
+   "carpet_sqm_max": 87.5,
+   "units_total": 163,
+   "cost_min": 2900000.0,
+   "cost_max": 4999999.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/HYHI3WDRYW8ST5S0CLRHRYN6UC32I6S95V4V8WW7ABF4RV0LXZ",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/WP4J42N3LKSX28QL9SN00UO6K8S8ZE1IZU08W93DAFOHKY8UGO",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/7R21V7DT76WBIHJMCPBG0OH25XW9LSMWRLJ00SNNC5Y7CG9ZE1",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/O0KRAPMEJNSF3XM3Q97TPE3Q0APV90KRUPXV6RH38PJQ8MJIND"
+  },
+  {
+   "rera_id": 17435,
+   "name": "Nilkanth Apartments",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA10482/200722",
+   "lat": 22.28198,
+   "lon": 70.738437,
+   "near_km": 1.44,
+   "type": "Residential/Group Housing",
+   "description": "3 BHK Residential Flats",
+   "address": "Survey No. 11, Opposite Gir Gamthi HotelNew 150ft Ring Road, Kalawad Road, Rajkot",
+   "start": "18-10-2021",
+   "end": "31-12-2023",
+   "rera_status": "New",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Residential Flats",
+     "count": 10,
+     "booked": null,
+     "carpet_sqm": 864.0
+    }
+   ],
+   "carpet_sqm_min": 86.11,
+   "carpet_sqm_max": 86.69,
+   "units_total": 10,
+   "cost_min": 2200000.0,
+   "cost_max": 2200000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/9INLQ74Q6PPGEFR950KGVGAH4XPZ7T339MWHIJGEXDCHZ4X4TY",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/T0AC41IBZ3BB0MF7GFPISUHJCWLP082IF7VWOFSC1DMGFDMMX8",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/SN1CGQQ81WLO4H6QVLWBA0NE8BOK2IL6ISPUKDW4X0JKO8LJOK",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/CD6WMM67NS9K194F9TR2C9ZZDRYNNHJ13EK3AGJNBOWHJP1JC8"
+  },
+  {
+   "rera_id": 26834,
+   "name": "The Park",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/RAA15177/060525/311228",
+   "lat": 22.25743,
+   "lon": 70.744668,
+   "near_km": 1.44,
+   "type": "Residential/Group Housing",
+   "description": "RESIDENTIAL FLATS",
+   "address": "THE PARK BEHIND KARAN ARJUN PARTY PLOTNEW  150 FEET RING ROAD MOTAMAVA",
+   "start": "19-09-2024",
+   "end": "30-04-2029",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 189 sq m",
+   "inventory": [
+    {
+     "type": "Flat",
+     "count": 78,
+     "booked": 0,
+     "carpet_sqm": 14750.34
+    }
+   ],
+   "carpet_sqm_min": 181.63,
+   "carpet_sqm_max": 189.73,
+   "units_total": 78,
+   "cost_min": 12500000.0,
+   "cost_max": 12500000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/35wPzGWq86gyhd1aHuq0RPp8XaLzlEkEolBYhYjg0czJk8hDHasbsXZaIMrGdEkiBdBDtCtoLcAyk33KK9p",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/4QPPtgWgA6AGhL2a1uq0TPGXXZ9zNpkmMlQJhbWgZczth8q0He9W4yX6ZMgAd5liPABUickpAHg0a8601Y9WTgVXFXqg",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/PQPPtFWpz6zihqraV8qV4PyAX2Lzldk8olBkhNugzczJI81fHzrbTHZ8YMwyd6kiBDBJiCYmLf0yhr3RC9o",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/P5DPCgWg96hDhm2a1Yqb3PVzX39zNKkZLlADhEKgmdzJi8Y0HesWxHXDXMuLd1eipDBDgcppAHf00M6DDYp0TijXpMq4"
+  },
+  {
+   "rera_id": 4203,
+   "name": "Prashanti Heights",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/MAA00907/EX1/210120",
+   "lat": 22.282608,
+   "lon": 70.736575,
+   "near_km": 1.45,
+   "type": "Mixed Development",
+   "description": "2 BHK LUXURIOUS FLATS",
+   "address": "NEAR 150 AND 80 FEET RING ROAD CIRCLE, OPP DIVINE RESTAURANT 80 FEET ROAD, MUNJKA, KALAWAD ROAD",
+   "start": "08-06-2017",
+   "end": "30-06-2021",
+   "rera_status": "New",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Shop",
+     "count": 2,
+     "booked": 0,
+     "carpet_sqm": 204.53
+    },
+    {
+     "type": "Residential",
+     "count": 48,
+     "booked": 0,
+     "carpet_sqm": 2301.8
+    }
+   ],
+   "carpet_sqm_min": 46.65,
+   "carpet_sqm_max": 103.5,
+   "units_total": 50,
+   "cost_min": 1500000.0,
+   "cost_max": 8000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/VT48HAQ2XZ43UP2X2G7TVG4VIBQTV0BZCA2NQK5P6F4T5MOZV9",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/KGU34Q0PYRGKDZL64ESKLMS7PRL5W21U7LK3P8T1WP10VWS5WO",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/E86OJAY50W0ED50TXRHY9N60M5GKANO29GSYQ7QQGVN4SYLWJZ",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/DC2H32N66OY1T5Z7TGITUGUXJ7RZUP9G7PBHRYMYGV9HDKARP8"
+  },
+  {
+   "rera_id": 18296,
+   "name": "Selenium City",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/MAA11281/A1M/240424/311227",
+   "lat": 22.276502,
+   "lon": 70.721329,
+   "near_km": 1.45,
+   "type": "Mixed Development",
+   "description": "RESIDENCIAL FLAT + COMMERCIAL",
+   "address": "SELENIUM CITY, NR. ELIGANCE PARTY PLOT,AVADH MAIN ROAD, KALAWAD ROAD, RAJKOT-360005",
+   "start": "21-10-2022",
+   "end": "30-04-2028",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 152 sq m",
+   "inventory": [
+    {
+     "type": "Shop",
+     "count": 18,
+     "booked": 0,
+     "carpet_sqm": 821.25
+    },
+    {
+     "type": "Flat",
+     "count": 27,
+     "booked": 0,
+     "carpet_sqm": 4097.23
+    }
+   ],
+   "carpet_sqm_min": 15.67,
+   "carpet_sqm_max": 263.33,
+   "units_total": 45,
+   "cost_min": 1267500.0,
+   "cost_max": 9090909.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/APU5GEOZHOG44ICSK8Q4B6LBC6A988SP058X9J3Y07DUOS23L6",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/32BPiFWp86gihqqaDuq03PVXXZLzlbki0lwKhZXgzuz1irXH2u9W3UXEmMvLd4nipCzQAhupAvyyhq6LK9uasX1XH",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/3kPPtDWnz6zEhr7aC6qRRPp8XaLzlEkEBlzQhLWgA6zyorAGKypbtGX69MuGd4niWBPSgC2qAcy0gM6a",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/PlAPhhWh96hjh3haG9qWJPjaX00zRKkZMlAJhOXgzvzIRrCCKYabx9XaIM9ydZgiLDPU4C3fA600fL60"
+  },
+  {
+   "rera_id": 9660,
+   "name": "West Zone Package 2 - 57/1",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA06703/290120",
+   "lat": 22.266911,
+   "lon": 70.758774,
+   "near_km": 1.45,
+   "type": "Residential/Group Housing",
+   "description": "Construction of 112 EWS-II Units at PMAY-AHP, TPS 24 Motamava FP 57/1",
+   "address": "b/h pentagone apartmentopp speedwell party plot",
+   "start": "15-03-2019",
+   "end": "30-03-2023",
+   "rera_status": "New",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "estimated from average carpet 38 sq m",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 112,
+     "booked": null,
+     "carpet_sqm": 4204.48
+    }
+   ],
+   "carpet_sqm_min": 37.54,
+   "carpet_sqm_max": 37.54,
+   "units_total": 112,
+   "cost_min": 550000.0,
+   "cost_max": 550000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/50CHM7H3ZC5X7ITDHNS58UK3IAEYNJ8S2GQDKZG1TGF006EBVV",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/C6S43OVNM6NXBJOU2CZACIPLH8WNTTDX75LG5DP7K199BB8P6P",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/16VP3BFMDY99NP7AU6N92EM112GGESCQMSCIWKTY2QD9CE01HA",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/6AVUB0XYFM11ESDYN5HO6Q0CWXD8R3S9N6D797SRH3QA2MJEFZ"
+  },
+  {
+   "rera_id": 9661,
+   "name": "West Zone Package 2 - 57/2",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA06729/010220",
+   "lat": 22.266695,
+   "lon": 70.758771,
+   "near_km": 1.46,
+   "type": "Residential/Group Housing",
+   "description": "Construction of 32 EWS-II Units at PMAY-AHP, TPS 24 Motamava FP 57/2",
+   "address": "b/h pentagone apartmentopp speedwell party plot",
+   "start": "15-03-2019",
+   "end": "30-03-2023",
+   "rera_status": "New",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "estimated from average carpet 37 sq m",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 32,
+     "booked": null,
+     "carpet_sqm": 1198.72
+    }
+   ],
+   "carpet_sqm_min": 37.46,
+   "carpet_sqm_max": 37.46,
+   "units_total": 32,
+   "cost_min": 550000.0,
+   "cost_max": 550000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/CL48NM6AX6B4EL4HK46W3Y001213DTJ0GXKSN4JE9HSP410GWO",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/RUJYXYXWY4RYPFQ5F47WR4PH96RNP79C0L6KAH2QBDLUEMI3J4",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/051WSH1B1M08D0NV7MVFHJ3TXCCGEGFWZT3ZLJSH70IKU8J5ZN",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/D6OWT48DUZPRQ9I87EI49TQJG1DA872DLZC2DD0OPSKH82SPR0"
+  },
+  {
+   "rera_id": 27000,
+   "name": "Fortune Ventura",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/RAA15341/120625/311227",
+   "lat": 22.261612,
+   "lon": 70.756058,
+   "near_km": 1.48,
+   "type": "Residential/Group Housing",
+   "description": "4 BHK Flats",
+   "address": "Survey No. 147, Opp. HDFC BankKankot Road, Mota Mava",
+   "start": "10-11-2023",
+   "end": "30-04-2028",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Flat",
+     "count": 20,
+     "booked": 0,
+     "carpet_sqm": 6391.26
+    }
+   ],
+   "carpet_sqm_min": 319.15,
+   "carpet_sqm_max": 323.28,
+   "units_total": 20,
+   "cost_min": 10000000.0,
+   "cost_max": 10000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/4kaPAEWoM6f1h87aCzqLSPqrXtLzlskWalDPhKKgLvzDo87RHPqbS9ZDYMwZd5jiWlBUgCJMLIgyIL3a29q",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/3lAPhDWnA6Ayhd3a2Yqb2PkUXgazdOkDplBYhOIgL6z1S81GHYsWxyX6FMayd3liPlBk4cCnA6f0096CDYpVT4VXFXqg",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/43aPADWn86gihqqaDuq02PkAX20zRikXBlzKhZWgxvzDI83aHdpbRyZsHM0yd6oiLiBBtCtpLweyoq3L19r",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/P5wPzDWnL6eDhm2a19qWRPprXtbzijkY0lwJhOKgL6z0S82aHdpbR9ZDXMayd6nipDBJhCKqLvyybL3a29q"
+  },
+  {
+   "rera_id": 7220,
+   "name": "Madhukunj Flats",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA04681/170119",
+   "lat": 22.282904,
+   "lon": 70.740255,
+   "near_km": 1.49,
+   "type": "Residential/Group Housing",
+   "description": "3 BHK LUXURIOUS FLATS",
+   "address": "AYODHYA NAGARI, SURVEY NO.12, 150 FT RING ROAD, MUNJAKA, RAJKOT",
+   "start": "23-08-2018",
+   "end": "30-06-2024",
+   "rera_status": "New",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 20,
+     "booked": 0,
+     "carpet_sqm": 1470.1
+    }
+   ],
+   "carpet_sqm_min": 66.85,
+   "carpet_sqm_max": 79.7,
+   "units_total": 20,
+   "cost_min": 1800000.0,
+   "cost_max": 1900000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/49JZCF5GKZYEXX7BK744Q7GL1ZPEV4LGLD6O6VHUSUT4EULB86",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/WMBTMCP9X89RR8JIWADDYZI4PR1MN2SGVW3ZCACFA7F0U293RC",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/J3NEHGL0M19IP3X4GVDE30QZI92EDMW04N7TOZ3G4GVXDTPO8E",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/SN91CONV9ZWP53O901SDPBA3697T54A3V4PWNIGMSVY3W2D8F1"
+  },
+  {
+   "rera_id": 23404,
+   "name": "Pavitram Prayag",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/RAA13902/290724/311228",
+   "lat": 22.256694,
+   "lon": 70.745204,
+   "near_km": 1.52,
+   "type": "Residential/Group Housing",
+   "description": "RESIDENTIAL FLATS",
+   "address": "MOTA MAVA'S, BEHIND  ARJUN  PARTY PLOT,NEW 150 FT RING ROAD, RAJKOT",
+   "start": "10-01-2024",
+   "end": "30-04-2029",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 138 sq m",
+   "inventory": [
+    {
+     "type": "Flat",
+     "count": 76,
+     "booked": 0,
+     "carpet_sqm": 10503.52
+    }
+   ],
+   "carpet_sqm_min": 138.08,
+   "carpet_sqm_max": 141.44,
+   "units_total": 76,
+   "cost_min": 7500000.0,
+   "cost_max": 9600000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/42aPAhWhL6eHhM6aK6qR2PkAX2LzlKkZFlPkhYXgadzDI839Hbab3GZQHM0GdEoiLBBRzCuhLkhyc83D29q",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/36aPADWnz6zEhrqaDuq0TPGqXuqzmOkDplzKhEugz7yjkd1GKyqUCUXAXMaLdZ",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/32zPgCWm96hyhd2a17qU4PyXXZazdbkialDJhbtgLczIi869HbqbS9ZDYMwzd3oiLdBD4CIgLGfyir3RK9p",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/33CPBcWfM6f0h9qaD7qUnPdXXZqzmikXLlQBhgJgyuzg08X9HbrbTUZXYMwZd5fivMBKtCtmLfAykm3fW96"
+  },
+  {
+   "rera_id": 25153,
+   "name": "Fortune Vistara",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/RAA14704/180125/311226",
+   "lat": 22.263813,
+   "lon": 70.758522,
+   "near_km": 1.56,
+   "type": "Residential/Group Housing",
+   "description": "4BHK RESIDENTIAL FLATS",
+   "address": "Opp. Pradhyuman Aspire, Nr. Speedwell Party PlotMota Mava, Rajkot",
+   "start": "10-01-2023",
+   "end": "31-12-2026",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Flat",
+     "count": 64,
+     "booked": 0,
+     "carpet_sqm": 8933.36
+    }
+   ],
+   "carpet_sqm_min": 139.31,
+   "carpet_sqm_max": 142.42,
+   "units_total": 64,
+   "cost_min": 4000000.0,
+   "cost_max": 4000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/3maPAFWpy6yGhL7aC9qWSPqrXtLzldk8MlAJhYjgZ5z0S8hGHY9bJXZaXMagd2liMMBKgCJMLIAykd3IK9p",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/36PPtgWgz6z0h97aCuq0nPd8Xa9zNbkiplaBhcJgLwzDS8hCHy0b2RZEHM0GdEoiLtBQgCJnLdyybL3aD9h",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/4kCPBGWq86gjh3haG6qRSPqQXMHz7KkZolBDhDjgZ7zEh8YfHzsbsXZaYMwgd2gi0lBUzCuoLcByd939C9o",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/3QzPgDWnx60GhLraVxqanPdQXMrzrdk8plaPhhIgMuz1R81RHP0b2HZ8YMwzd3nipDBJBCCgLGeyoL3aC9o"
+  },
+  {
+   "rera_id": 2285,
+   "name": "Cozy Courtyard",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA02296/070418",
+   "lat": 22.26638,
+   "lon": 70.75965,
+   "near_km": 1.56,
+   "type": "Residential/Group Housing",
+   "description": "3 BHK HIGH END LUXURIOUS APARTMENTS",
+   "address": "SURVEY NO. 157, OPP SPEEDWELL PARTY PLOTBEHIND GOVANI CHHATARALAYA MOTAMAVA",
+   "start": "07-03-2012",
+   "end": "31-12-2022",
+   "rera_status": "Ongoing",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 208,
+     "booked": 0,
+     "carpet_sqm": 21012.16
+    }
+   ],
+   "carpet_sqm_min": 101.02,
+   "carpet_sqm_max": 101.02,
+   "units_total": 208,
+   "cost_min": 2000000.0,
+   "cost_max": 3500000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/1A8BC256CWMO4AKJOOGEN5BMCOE0WPSWPCKWNZY0GPQGNP7U7I",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/4GGG1JMQEGYWKEDFMZH6R7VDZIH84R4X0LYKFYZ04ID5VGCPKP",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/N4RCV79B7E4ATA7L3KBFIO6FVN897D5U3J6ZIO6BUQA614AHZ1",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/B2AW7P6KM60U61BH5N7I8XY3XPZ0SGOH7O8L9CGK979VZ75RMZ"
+  },
+  {
+   "rera_id": 5865,
+   "name": "The Shaligram",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA03129/100718",
+   "lat": 22.264109,
+   "lon": 70.759217,
+   "near_km": 1.6,
+   "type": "Residential/Group Housing",
+   "description": "OUR PROJECT HIGHLY LOCATTED AREA BUILDING COMPOUND WALL WITH TREE PLANTATION",
+   "address": "\"THE SHALIGRAM\"OPP' SPEEDWEEL PARTYPLOT, MOTA MAVA,RAJKOT",
+   "start": "25-12-2017",
+   "end": "20-09-2021",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 200 sq m",
+   "inventory": [
+    {
+     "type": "FLAT",
+     "count": 36,
+     "booked": null,
+     "carpet_sqm": 7192.18
+    }
+   ],
+   "carpet_sqm_min": 159.68,
+   "carpet_sqm_max": 328.53,
+   "units_total": 36,
+   "cost_min": 4200000.0,
+   "cost_max": 8400000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/0W6IPMOO0ZIEWT3N290IH0CP8AJBOHD0YPN318ND4OLG6M27RA",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/2D0B4MASCX9INKMBLJANXV3PWWORSGK1RXJV6KDG4XP0LB3JCV",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/EF6NFKSOWMA0AH3VBTU37I1OXACF7XT8MY7UJ1TLEW1Z1AKM5L",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/JBXP5UOC7UTIXLDWHAAJ89SXQV03EFR9AG4VD89Z7NO2OP0J6X"
+  },
+  {
+   "rera_id": 5847,
+   "name": "Cosmos Pride",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA02637/100518",
+   "lat": 22.263227,
+   "lon": 70.759147,
+   "near_km": 1.64,
+   "type": "Residential/Group Housing",
+   "description": "RESIDENTIAL FLATS AND PENTHOUSES",
+   "address": "NEAR SPEEDWELL PARTY PLOTAMBIKA TOWNSHIP ROAD, MOTA MAVA",
+   "start": "21-12-2017",
+   "end": "30-06-2021",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 125 sq m",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 117,
+     "booked": 0,
+     "carpet_sqm": 14613.57
+    }
+   ],
+   "carpet_sqm_min": 102.49,
+   "carpet_sqm_max": 177.34,
+   "units_total": 117,
+   "cost_min": 3000000.0,
+   "cost_max": 5000000.0,
+   "photo": null,
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/52NKXN2LI2APOMS533ITO3LCXAPZCGIPD71FRUPY2318VQY36U",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/F7TAFZZQY5Q8YHM9H57DIB0KJ8U4PX4G8SKJ4JGYM8C9ISVWCR",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/X6XUWOTVJMQ3QKANYKSY0LW25ZUEX7GSY8T8M2K698IYCLAYFG"
+  },
+  {
+   "rera_id": 19507,
+   "name": "Param Height",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/MAA12426/121023",
+   "lat": 22.260479,
+   "lon": 70.757416,
+   "near_km": 1.67,
+   "type": "Mixed Development",
+   "description": "SHOPS & RESIDENTIAL FLATS",
+   "address": "BEHIND ARYALAND RESIDENCY OPP LAXMAN TOWNSHIPAMBIKA TOWNSHIP NANAMAUWA ROAD",
+   "start": "11-07-2023",
+   "end": "31-03-2025",
+   "rera_status": "New",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "estimated from average carpet 88 sq m",
+   "inventory": [
+    {
+     "type": "SHOPS",
+     "count": 8,
+     "booked": null,
+     "carpet_sqm": 106.56
+    },
+    {
+     "type": "FLATS",
+     "count": 14,
+     "booked": null,
+     "carpet_sqm": 1238.93
+    }
+   ],
+   "carpet_sqm_min": 11.13,
+   "carpet_sqm_max": 91.09,
+   "units_total": 22,
+   "cost_min": 1000000.0,
+   "cost_max": 3000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/BGJRQEZB0R3XFACA5DWBZ1NZOO5VN87EZ74ECUXHTZ4CWGXM8A",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/O3CS622KSJP0K8DSYGEQCULMEMYM5ER85TKVQCVPL70K9F18GI",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/G8WEFP1U406V552W7A94GH5FOEP0WTESS6PR8II4VPHPHZ6N1Z",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/MS38QXWSZYIE9YIL3GA96TQYHDW3643I4KLOBY526PC479B6JS"
+  },
+  {
+   "rera_id": 8610,
+   "name": "Krushnashray Apartment",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA05878/080819",
+   "lat": 22.283199,
+   "lon": 70.753709,
+   "near_km": 1.68,
+   "type": "Residential/Group Housing",
+   "description": "RESIDENTIAL FLATS",
+   "address": "VIMAL NAGAR STREET NO -5, PUSHKARDHAM MAIN ROAD,KALAWAD ROAD, RAJKOT",
+   "start": "27-03-2019",
+   "end": "30-09-2022",
+   "rera_status": "New",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "estimated from average carpet 57 sq m",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 15,
+     "booked": 0,
+     "carpet_sqm": 848.2
+    }
+   ],
+   "carpet_sqm_min": 50.03,
+   "carpet_sqm_max": 60.94,
+   "units_total": 15,
+   "cost_min": 1200000.0,
+   "cost_max": 2000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/AWYNUOL2359P44EUIZGI2F7HDHHF1LPAAH1L2LSDBWROA2QHS4",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/0CXZDQG2Q49AVKJKLIGKAI9YT7IWVONK9I8VKRCDVWNNALNMN0",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/AFIPBJECBEZ3D7GSPSBCXA1BMONIKMOO02BI567W49MZ1TXSL5",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/KX8V9URN56J9SMXJZ4XR7H96G52YPCDOBALJY51A81QVOIXU6C"
+  },
+  {
+   "rera_id": 4199,
+   "name": "Tulsi Height",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA01183/030118",
+   "lat": 22.257057,
+   "lon": 70.753088,
+   "near_km": 1.69,
+   "type": "Residential/Group Housing",
+   "description": "4 BHK FLATS",
+   "address": "MAVDI SURVEY NO 274/1NEW 150 FEET RING ROAD",
+   "start": "17-04-2017",
+   "end": "31-12-2019",
+   "rera_status": "Ongoing",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "1",
+     "count": 24,
+     "booked": null,
+     "carpet_sqm": 4147.0
+    }
+   ],
+   "carpet_sqm_min": 172.8,
+   "carpet_sqm_max": 172.8,
+   "units_total": 24,
+   "cost_min": 3000000.0,
+   "cost_max": 3500000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/TH2S2ZJVURU33RPLTFY3BQSRIW87D9RF65AQWZB8A1T4IY6CVT",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/TJFU5XJCML1THIMAOAXKZNDRHRIGJJYEFWRJSOJ5Q9ADELP0BK",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/E3KCQ7IM8LLUSJV00PC7TZNMDPVIU5LGUHCYQNWU39698POBWT",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/ADF6IVKTPDQQJY64NSG58Z0L6T0IMVH0YNQ5HB7P8VL7JSJVCE"
+  },
+  {
+   "rera_id": 13578,
+   "name": "Orbit Gardens",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA09809/110222",
+   "lat": 22.25932,
+   "lon": 70.75678,
+   "near_km": 1.71,
+   "type": "Residential/Group Housing",
+   "description": "CRAFTED FOR ULMOST LUXURY RESIDENTIAL FLATS",
+   "address": "FILED MARSHAL MAIN ROAD, 150 FEET SECOND RING ROAD,MOTA MAVA-MAVDI",
+   "start": "14-12-2021",
+   "end": "31-12-2026",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 264 sq m",
+   "inventory": [
+    {
+     "type": "RESIDENTIAL FLATS",
+     "count": 166,
+     "booked": null,
+     "carpet_sqm": 43809.82
+    }
+   ],
+   "carpet_sqm_min": 249.3,
+   "carpet_sqm_max": 464.23,
+   "units_total": 166,
+   "cost_min": 11200000.0,
+   "cost_max": 21600000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/JBD0SE1WMQN4YRCJJR4MIHHEUJPPQ09TLH6P4FTCFQSCI15LEA",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/ZC7IYI6H62DGXS50WB8RV920ZD3GKRRF7VQZBYJI5BGIZCBQ2Y",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/33WM03H0IRXIIOIBCJXQMZ0Z6FW5OOIBUJNKKCD4PELDTJ73ZE",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/SQ8VVQ9Q1H7T30VKT7CDTSGZXL2HXQML8BBC96MICTD7IK5834"
+  },
+  {
+   "rera_id": 10371,
+   "name": "Prarambh",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA07346/190820",
+   "lat": 22.265869,
+   "lon": 70.761034,
+   "near_km": 1.71,
+   "type": "Residential/Group Housing",
+   "description": "2 BHK RESIDENTIAL FLATS",
+   "address": "SHREE RAM AMARSMRUTI SOCIETYOPP. SPEEDWELL PARTY PLOT, MOTA MAVA",
+   "start": "01-06-2020",
+   "end": "31-12-2022",
+   "rera_status": "New",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "2 BHK FLATS",
+     "count": 10,
+     "booked": null,
+     "carpet_sqm": 55.96
+    }
+   ],
+   "carpet_sqm_min": 54.04,
+   "carpet_sqm_max": 54.04,
+   "units_total": 10,
+   "cost_min": 1550000.0,
+   "cost_max": 1550000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/QTXB76V3JCSALRVYGA5JH5QVNCETMBYYVVLHQ1ILHCQZT2KIR4",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/W55HJT2M0JUD99P9EBRDOS6TXZ9SPYQSIX2ULC1VSNKUUMXDEI",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/66MGXFS505G3V41CI7D4L3QPIKHBE1HV28B78R5ORG423I75MJ",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/UDT9SYERCA6AN9OP69FNVC3PUGNFGQCRPIY5RID708SIH7O5WN"
+  },
+  {
+   "rera_id": 18218,
+   "name": "Bellezza Gardens",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/RAA11256/A1R/020824/310327",
+   "lat": 22.284994,
+   "lon": 70.750057,
+   "near_km": 1.71,
+   "type": "Residential/Group Housing",
+   "description": "RESIDENTIAL FLATS",
+   "address": "NEAR UNI. GARDI GATE, UMA BHAVAN ROADUNIVERSITY ROAD-NEEL'S CITY ROAD, KALAWAD ROAD",
+   "start": "18-11-2022",
+   "end": "31-03-2027",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 225 sq m",
+   "inventory": [
+    {
+     "type": "Flat",
+     "count": 120,
+     "booked": 43,
+     "carpet_sqm": 27028.19
+    }
+   ],
+   "carpet_sqm_min": 224.72,
+   "carpet_sqm_max": 229.19,
+   "units_total": 120,
+   "cost_min": 10800000.0,
+   "cost_max": 12000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/SLKZE650YZ55583KH2YRLGZ9GHEELJI2V63Q95GZYEBFIZR16H",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/4SCPBEWoL6eihqqaD8qV3PVqXu8zMbki0lPJhCIgy7z1krBGKyrbJ9XamMgHd3fi2DPUBCKpAdA00M6a",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/4SPPthWhx60ihq3a26qRRPpQXM9zNskWMlQPhbtgM6z0SrwfK90bsGX6FMxydZeiulPJACjnAwy0gM6a",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/33yP4hWhx60yhd2a17qUSPqUXgrzrEkEFlwPhbXgzwzIorAaK8obSXXDIM9zdsgiLDPUhCCoAvh0id69"
+  },
+  {
+   "rera_id": 10137,
+   "name": "Tirth Avenue Wing - B",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA07234/210620",
+   "lat": 22.280961,
+   "lon": 70.757187,
+   "near_km": 1.71,
+   "type": "Residential/Group Housing",
+   "description": "Residential",
+   "address": "Opp. Vraj Parikrama, Near Alap Century,Pushkardham Main Road, Kalawad Road,Rajkot",
+   "start": "12-03-2019",
+   "end": "30-09-2022",
+   "rera_status": "New",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "estimated from average carpet 53 sq m",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 10,
+     "booked": null,
+     "carpet_sqm": 528.66
+    }
+   ],
+   "carpet_sqm_min": 44.37,
+   "carpet_sqm_max": 54.99,
+   "units_total": 10,
+   "cost_min": 1400000.0,
+   "cost_max": 1800000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/BN74TIPFUUXZJ8CZBD4J9GL208SPRGQS34LZ2SV7EWNQ5H02T5",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/JGQD9CAYCVEI1JS85YTEHKWOR7VID436A6XCEOM95B06ZXQ7VY",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/6CXCTW2JKMMDCGI9C2BSAH86YFRTGVIGRZVQISS50O38989TRC",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/QRR047ODFSC7C3J0YMG0DPICHR7FY3V5KWP6N9P3F9VLFVSEDN"
+  },
+  {
+   "rera_id": 12237,
+   "name": "Chaitanya",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA08699/EX2/050623",
+   "lat": 22.259799,
+   "lon": 70.757449,
+   "near_km": 1.72,
+   "type": "Residential/Group Housing",
+   "description": "NEW RESIDENTIAL PROJECT",
+   "address": "NEAR SPEEDWELL PARTY PLOT,B/H FRIENDS HEIGHT,",
+   "start": "09-10-2020",
+   "end": "31-01-2024",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 155 sq m",
+   "inventory": [
+    {
+     "type": "RESIDENTIAL",
+     "count": 10,
+     "booked": null,
+     "carpet_sqm": 1553.7
+    }
+   ],
+   "carpet_sqm_min": 155.37,
+   "carpet_sqm_max": 155.37,
+   "units_total": 10,
+   "cost_min": 3900000.0,
+   "cost_max": 3900000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/XNX19CW6WRYUT9XUQW36C5X204JBAUO9RYF1JMIIVEH9VFG815",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/HY1QYL8OICQ6GN6J1XHNHB30QL9Q2GRXJ5VNY9J0G1L5LS7NMQ",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/JBW1WN19UEC1Y2TLM0042BWJIT0EJ9YDS11OJ8YMBQ7749UGAJ",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/HKP4WFKZK7WUFL2ZCDGTIHKF17LKBJHK4XLD43MZL164NQMKID"
+  },
+  {
+   "rera_id": 23821,
+   "name": "The Apex",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/MAA15689/130825/311227",
+   "lat": 22.284327,
+   "lon": 70.752543,
+   "near_km": 1.73,
+   "type": "Mixed Development",
+   "description": "The Project comprises of 1BHK 4 Residential Flats and 10 Shops situated at R.S. NO. 96 Paiki, TP Scheme No.5, FP No.107 Paiki, Plot No.3, Sub Plot No. 3B 118.265 Sq. Mtr Land + Sub Plot No. 3B 175.895 Sq. Mtr. Land and Sub Plot No. 3A 143.21 Sq.Mtr. (Total 437.37 Sqr Mtr)  , Ward  No. 10, Nana mava, Vimal Nagar St No.6, Uma sadan Main Road, Opp. ITI Building, Nr. JK Chowk, Rajkot – 360002",
+   "address": "Nana mava, Vimal Nagar St No.6Uma sadan Main Road, Opp. ITI Building, Nr. JK Chowk",
+   "start": "01-12-2024",
+   "end": "30-04-2028",
+   "rera_status": "New",
+   "bhk": [
+    1
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Shop",
+     "count": 10,
+     "booked": 0,
+     "carpet_sqm": 257.69
+    },
+    {
+     "type": "Residential",
+     "count": 4,
+     "booked": 0,
+     "carpet_sqm": 313.8
+    }
+   ],
+   "carpet_sqm_min": 13.83,
+   "carpet_sqm_max": 86.86,
+   "units_total": 14,
+   "cost_min": 1904000.0,
+   "cost_max": 5110000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/3lPPtGWqx600h9XaWxqa3PVqXurzrOkDMlAkhNIg8vzDk82GHYsbsUZXmMRTdbnipiBBhCKgLGzyR93919r",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/PSPPtDWn86gDhmraVYqb2PkzX3rzrdk80lPBhDjga4z1o87fHz0W3HXDYMxAd5eipiBP4cCnA600Q96CDYp0TiyXmYqI",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/PmBPigWgz6zyhd7aC8qVJPjUXgHz7dk8plaJhOtgzuzE08DDHaqbSXZamMRZd5eiCdBD4CIoLcgyId3I29q",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/PSBPiGWqy6yEhr2a17qURPpqXu8zMskWLlABhDIgk5zIS82fHzqWARXaYMxAd5giviBPAcZpAHh0kr6aDYpaThkXqgqG"
+  },
+  {
+   "rera_id": 8491,
+   "name": "Ruda Pmay Tp 17 Fp 95 Ews 2",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Urban Development Authority/RAA05915/A1R/290626/301122",
+   "lat": 22.280499,
+   "lon": 70.720889,
+   "near_km": 1.75,
+   "type": "Residential/Group Housing",
+   "description": "Construction of Affordable Houses for Economical Weaker Class under PMAY Housing Scheme at Munjka TP 17 FP 95 Total 320 Units",
+   "address": "TP 17 MUNJKA FP 95KALAWAD ROAD,  RAJKOT",
+   "start": "01-06-2019",
+   "end": "30-11-2022",
+   "rera_status": "New",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "estimated from average carpet 41 sq m",
+   "inventory": [
+    {
+     "type": "Flat",
+     "count": 320,
+     "booked": 320,
+     "carpet_sqm": 13184.0
+    }
+   ],
+   "carpet_sqm_min": 41.2,
+   "carpet_sqm_max": 41.2,
+   "units_total": 320,
+   "cost_min": 550000.0,
+   "cost_max": 550000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/6FQYP2QCHVGMTBGJY22A18028NXHS0J6D5GMU9K23RIOX537FD",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/P4yP4gWgM6fihqraV6qRSPqXXZ0zRKkZolakhcjg05zGSrwf2apWAPXDmMvGdjoiLCzQzhWfAGgyk36KK9uUsSjX9",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/35wPzDWny6yHhMhaGuq0JPjQXMLzljkYMlQYhLIgA5zG0r6R2ypWAXXrIMQAdpkiBizRzhWgAHfyoM60K9uDs4WXp",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/44PPtcWfA6Aihq2a1zqL2PkzX3azdjkYal7BhbXgLwz10r692d9W3XXr9MaZd1diFAzYthYmAkgykd6I2950sHoXq"
+  },
+  {
+   "rera_id": 551,
+   "name": "Pradhyuman Royal Heights",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA01548/EX1/191218",
+   "lat": 22.278893,
+   "lon": 70.759616,
+   "near_km": 1.77,
+   "type": "Residential/Group Housing",
+   "description": "HIGH RISE RRESIDETIAL APPARTMENT",
+   "address": "PRADHYUMAN ROYAL HEIGHTS NR AG SOCIETYOPP NIL DA DHABA KALAWAD ROAD",
+   "start": "10-03-2015",
+   "end": "31-07-2019",
+   "rera_status": "Ongoing",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 142 sq m",
+   "inventory": [
+    {
+     "type": "RESIDENTIAL FLAT",
+     "count": 250,
+     "booked": null,
+     "carpet_sqm": 35544.06
+    }
+   ],
+   "carpet_sqm_min": 101.1,
+   "carpet_sqm_max": 198.19,
+   "units_total": 250,
+   "cost_min": 3400000.0,
+   "cost_max": 7000000.0,
+   "photo": null,
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/TM5E5FIFJFYZ27DH8DEOWL8IJJ4JE6YM0JEMB1ZXG3NHEK096W",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/NOWJKMDNSLJVYSDRZX1T5XO9LSLDZ64F17TIFWHTCPBEBV06NV",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/97O2XK35AGZ1LA0MOPUZ7KQ3K6DRBWH2QQBV2N3D14I1FCY5XF"
+  },
+  {
+   "rera_id": 6855,
+   "name": "Pradhyuman Aspire",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA04006/131118",
+   "lat": 22.261481,
+   "lon": 70.759425,
+   "near_km": 1.77,
+   "type": "Residential/Group Housing",
+   "description": "4 BHK LIFESTYLE LIVING",
+   "address": "PRADHYUMAN ASPIRE, NEAR SPEEDWELL PARTY PLOT,MOTAMAVA, RAJKOT",
+   "start": "12-06-2018",
+   "end": "30-12-2023",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 78,
+     "booked": 0,
+     "carpet_sqm": 12710.7
+    }
+   ],
+   "carpet_sqm_min": 140.76,
+   "carpet_sqm_max": 165.4,
+   "units_total": 78,
+   "cost_min": 7000000.0,
+   "cost_max": 7100000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/4PG3WX6XSEGEXM99JVXQZ6LZE8BI4X6IBHS9SWZ1ERYUNO833E",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/4SE3GYJY50TAV9ADAQW7Z9OG2O17CFFMH3HCU7145HB67JR5C4",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/BSYLT3DEL4LETYPLY838SEC6ZQNZHYGL41276G6UKXB1G8GTKJ",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/3WTWJKU1TY3PGP2LU00TQLRAO5T0CSH0USYKLZZO9JDU1HFRRA"
+  },
+  {
+   "rera_id": 10564,
+   "name": "West Zone Package 6 - 37/B",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA07522/071020",
+   "lat": 22.257972,
+   "lon": 70.756376,
+   "near_km": 1.8,
+   "type": "Residential/Group Housing",
+   "description": "Construction of 180 EWS-I Units at PMAY-AHP, TPS 28 Mavdi FP 37/B",
+   "address": "Speedwell party plot to kankot roadnear cosmo complex",
+   "start": "01-10-2020",
+   "end": "01-02-2024",
+   "rera_status": "New",
+   "bhk": [
+    1
+   ],
+   "bhk_how": "estimated from average carpet 27 sq m",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 180,
+     "booked": null,
+     "carpet_sqm": 4865.4
+    }
+   ],
+   "carpet_sqm_min": 27.03,
+   "carpet_sqm_max": 27.03,
+   "units_total": 180,
+   "cost_min": 300000.0,
+   "cost_max": 300000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/DLCE9E8638O5HWUNBFBKR8H6BELFCAQEMR0EHN4V7J9QH6DJ5F",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/ET26AM5JMLIZ7U4HWKGD972AN1OWOBUCHJ3FNWXAIIEGCFZT3Y",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/5QN4BPOJN9F4TUG7R36B7Y3WTNM5O23BV0JUQB1BU3WSP7T1LH",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/H5RQRBLRLB5FREG5J2FYKWBTVERHO572RUHKNVWC905ECUSXXH"
+  },
+  {
+   "rera_id": 22396,
+   "name": "Tulsi Imperia",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/MAA13519/180524/311229",
+   "lat": 22.263011,
+   "lon": 70.760731,
+   "near_km": 1.8,
+   "type": "Mixed Development",
+   "description": "3 AND 4 BHK LAVISH FLATS AND HIGH END COMMERCIAL SHOWROOMS",
+   "address": "TULSI IMPERIA, NEAR SPEEDWELL PARTY PLOT, NEW 150 FEET RING ROAD, RAJKOT",
+   "start": "02-02-2022",
+   "end": "31-12-2029",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Shop",
+     "count": 41,
+     "booked": 0,
+     "carpet_sqm": 2374.29
+    },
+    {
+     "type": "Flat",
+     "count": 196,
+     "booked": 0,
+     "carpet_sqm": 24087.16
+    }
+   ],
+   "carpet_sqm_min": 51.21,
+   "carpet_sqm_max": 149.59,
+   "units_total": 237,
+   "cost_min": 2500000.0,
+   "cost_max": 5400000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/3mBPiDWnA6AEhrraVyqDTPGAX20zRikX0lwQhcJgM5ztk81fHzrbT9ZDHM0TdbjiWABkiCYhLkyyb939W96",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/PlDPCGWqz6z0h92a1xqaJPjQXMqzmikXMlQQhDXg85zto8h0HesWx9X8IMqAd5givdBJgcpoA5y0eM6DHY0DT7WX92q6",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/4QCPBCWmy6y0h9qaD9qWnPd8Xa8zMOkDplaPhCIgL6zJI8hRHPgb4RZEFMuAd4nipMBKBCCpLwgyI83DG99",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/33CPBFWpL6eEhrqaDzqLJPjQXM9zNskWMlAZhOWgzdzIo82fHzpbRGZQZMvGdEjiWBBRhCKhLkBydq3LD9h"
+  },
+  {
+   "rera_id": 27745,
+   "name": "Pramukh View",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/RAA15602/280725/301230",
+   "lat": 22.254753,
+   "lon": 70.750107,
+   "near_km": 1.81,
+   "type": "Residential/Group Housing",
+   "description": "3 & 4 BHK LUXURIOUS FLATS",
+   "address": "PRAMUKH VIEW, 2ND 150 FEET RING ROAD, SPEEDWELL PARTY PLOT HAVELI ROAD,PARSANA CHOWK, NEAR TULSI HEIGHT, MOTA MAVA, RAJKOT",
+   "start": "19-05-2025",
+   "end": "30-04-2031",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Flat",
+     "count": 70,
+     "booked": 0,
+     "carpet_sqm": 7904.68
+    }
+   ],
+   "carpet_sqm_min": 100.96,
+   "carpet_sqm_max": 130.87,
+   "units_total": 70,
+   "cost_min": 3300000.0,
+   "cost_max": 4300000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/35APhCWmy6yyhd7aCyqDnPdQXM9zNskW0lwPhKkgjvzEo88RHPab3GZQnMbLdpgi0dBDtCtmLfeyo33KG99",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/4SCPBFWpM6fDhm7aCyqDsPH8Xa8zMjkYBlyQhgKga5zGa8CRHP9W4XXEmMbTd2kiadBJtcjpAH00Qd6f1Y90TijXpaqJ",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/PlPPthWh86gHhM7aC6qRRPpQXMazdKkZalDZhbkgj5zGo88CHyrbTPZUZMvZd5gi0CBVgCJmLfyyb33KW96",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/PQaPAFWp86g1h86aK7qUTPGzX3Hz7skWplaYhYXgxvzEa8YGHYab37ZAmMRZd5jiWlBUACWoLcBydd3IC9o"
+  },
+  {
+   "rera_id": 9464,
+   "name": "Shukan Homes",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA06521/261219",
+   "lat": 22.261844,
+   "lon": 70.760178,
+   "near_km": 1.81,
+   "type": "Residential/Group Housing",
+   "description": "RESIDENTIAL FLATS",
+   "address": "NEAR SHYAMAL KUNJ, OPP. AMBIKA TOWNSHIP,NANA MAVA ROAD, RAJKOT",
+   "start": "09-08-2019",
+   "end": "30-03-2025",
+   "rera_status": "New",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "estimated from average carpet 60 sq m",
+   "inventory": [
+    {
+     "type": "RESIDENTIAL",
+     "count": 56,
+     "booked": null,
+     "carpet_sqm": 3378.41
+    }
+   ],
+   "carpet_sqm_min": 57.05,
+   "carpet_sqm_max": 62.42,
+   "units_total": 56,
+   "cost_min": 1800000.0,
+   "cost_max": 2500000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/YIXRB4PVMJGJ9RZR94HEHCPJE01ENAGW6MQTU94AR5LXB9367V",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/RNVX5C75FFPAVPTUU6UR0FG5WN5UGUNP0N8ZCTUFDARDFG5ISK",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/K0J82OBP8RP0TN1VJSVFY16O0PA5B3O5G3SER9P66F3LWWDUJS",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/7ND91WDKEWFT9PLTFK3B8PSSX354GB2XARFOL8WOQJR1N671SG"
+  },
+  {
+   "rera_id": 10565,
+   "name": "West Zone Package 6 - 39/A",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA07517/071020",
+   "lat": 22.258234,
+   "lon": 70.757293,
+   "near_km": 1.84,
+   "type": "Residential/Group Housing",
+   "description": "Construction of 220 EWS-I Units at PMAY-AHP, TPS 28 Mavdi FP 39/A",
+   "address": "Speedwell party plot to kankot roadnear cosmo complex",
+   "start": "01-10-2020",
+   "end": "01-02-2024",
+   "rera_status": "New",
+   "bhk": [
+    1
+   ],
+   "bhk_how": "estimated from average carpet 27 sq m",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 220,
+     "booked": null,
+     "carpet_sqm": 5946.6
+    }
+   ],
+   "carpet_sqm_min": 27.03,
+   "carpet_sqm_max": 27.03,
+   "units_total": 220,
+   "cost_min": 300000.0,
+   "cost_max": 300000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/4IS5GENG6BYCFG12I3F9TV3EZH9BWUA7F40U4H1754C6XP7VG9",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/LYL0QTE2T775MLKO848PYELLOZM4Y36BSLCIX2Z9VZW7T09R27",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/NF4V5BXPQOO1XKDTR5XO9P0EJRO7LMT0HCK18XW8RFRJHNYID5",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/JEHEDO2ALKY6O46ZDPAQ9FOI3RN3COQ1DQBA0ZH2LCN44Q3MTK"
+  },
+  {
+   "rera_id": 21687,
+   "name": "Sanatan",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/MAA13310/120424/311230",
+   "lat": 22.286476,
+   "lon": 70.736114,
+   "near_km": 1.86,
+   "type": "Mixed Development",
+   "description": "SHOWROOMS & 2 , 3 BHK FLATS",
+   "address": "NEW 150 FEET RING ROAD TOUCHNEAR KATARIYA CIRCLE",
+   "start": "23-11-2023",
+   "end": "30-04-2031",
+   "rera_status": "New",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Shop",
+     "count": 218,
+     "booked": 0,
+     "carpet_sqm": 17128.94
+    },
+    {
+     "type": "Flat",
+     "count": 595,
+     "booked": 0,
+     "carpet_sqm": 38931.4
+    }
+   ],
+   "carpet_sqm_min": 20.86,
+   "carpet_sqm_max": 409.62,
+   "units_total": 813,
+   "cost_min": 785900.0,
+   "cost_max": 22045600.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/PkBPiDWnM6fDhm7aCYqbSPqAX2rzrOkD0lwJhcjgawzGS82GHYobnyZsmMRTdbfivDBJzCufLHyybq3LH9s",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/PkzPgFWpM6f1h86aK7qUJPjXXZazdskWalDPhDjgaczj08XDHasbsUZXZMvyd6liMABkACWgLGzyRd3IV9Y",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/3kBPigWgz6zEhr3a29qW3PVqXurzrbki0lwJhcWgZczjS82GHYab3GZQnMbzd3diFDBJtCtpLwyyb939G99",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/3mwPzEWo96hHhM2a1yqDSPqUXgbziEkEPlQYhbugavyti9qD2aqbt"
+  },
+  {
+   "rera_id": 9401,
+   "name": "West Zone Package 2 - 3A",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA06641/180120",
+   "lat": 22.260968,
+   "lon": 70.760143,
+   "near_km": 1.86,
+   "type": "Residential/Group Housing",
+   "description": "Construction of 210 EWS-II Units at PMAY-AHP, TPS 28 Mavdi FP 3A",
+   "address": "Ward no. 11, near Ambika townshipbeside speedwell party plot",
+   "start": "15-03-2019",
+   "end": "30-03-2023",
+   "rera_status": "New",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "estimated from average carpet 37 sq m",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 210,
+     "booked": null,
+     "carpet_sqm": 7862.4
+    }
+   ],
+   "carpet_sqm_min": 37.44,
+   "carpet_sqm_max": 37.44,
+   "units_total": 210,
+   "cost_min": 550000.0,
+   "cost_max": 550000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/TMBR0BN1BCUDDWCI3X8LYDPRLJNXO2FQNYLUJ1XUJ61FOXADNY",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/IQGFYXI4GLFCDKS7QRRE0YB4C2IX1W3CG1CF8GFR7Z5D2GT8RR",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/9QS3PEQJRLY4ZV0F0TEDWXQVT95IMYLLZTKFHUNRJCDLM8EFP9",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/W8SRGIBMDGFODZQM6JS3MAMPSDLGZCU3E8N23R6RM2EVMKBYVM"
+  },
+  {
+   "rera_id": 9469,
+   "name": "West Zone Package 2 -6A",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA06728/010220",
+   "lat": 22.2593,
+   "lon": 70.758993,
+   "near_km": 1.88,
+   "type": "Residential/Group Housing",
+   "description": "Construction of 104 EWS-II Units at PMAY-AHP, TPS 28 Mavdi FP 6A",
+   "address": "Ward no. 11, near Ambika townshipbeside speedwell party plot",
+   "start": "15-03-2019",
+   "end": "30-03-2023",
+   "rera_status": "New",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "estimated from average carpet 37 sq m",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 104,
+     "booked": null,
+     "carpet_sqm": 3882.32
+    }
+   ],
+   "carpet_sqm_min": 37.33,
+   "carpet_sqm_max": 37.33,
+   "units_total": 104,
+   "cost_min": 550000.0,
+   "cost_max": 550000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/N046X85H7N1F3A1A56UIQKMG314CGVWSZL266KKZOTXTK231HE",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/XINUIQIBBK0YX2W4T85B31TZ3GNMPVE01MU8E2CJXS89UKH3K0",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/PJIJ86O0ED1MAV6GV6OHVMSO4U9MJFCD2NAN438CYPOC0110LM",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/3ZFPMFJBR1PC0TJUFA7JAO1NV9XOGQH82J1SHJ5KQTFX3B8KII"
+  },
+  {
+   "rera_id": 7159,
+   "name": "Sanidhya 254",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA04184/301118",
+   "lat": 22.258729,
+   "lon": 70.758537,
+   "near_km": 1.89,
+   "type": "Residential/Group Housing",
+   "description": "3 BHK LIVE WITH COMFORT",
+   "address": "\"SANIDHYA 254\", NEAR SPEEDWELL PARTY PLOT,MAVADI, KALAWAD ROAD, RAJKOT",
+   "start": "23-08-2018",
+   "end": "30-06-2024",
+   "rera_status": "New",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 130,
+     "booked": 0,
+     "carpet_sqm": 11776.59
+    }
+   ],
+   "carpet_sqm_min": 72.78,
+   "carpet_sqm_max": 94.5,
+   "units_total": 130,
+   "cost_min": 4150000.0,
+   "cost_max": 4700000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/TPGS68UW7ATIRC2QJDP9BSPE301QEU75SV4W4NRZRBJ9GN6UE0",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/24EKOPINORYPHT5Y9ILTGS68994YWC9RHPVE57QIOTY22WROZ0",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/W0QU1B8F0TZ8AT8DG3NNFZCZ60CKDC07HQRVKKUIYOTOSR4BC7",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/T0J0B1BS0F8LLDNZN2LZ3N8X63C2RY54X8UGMNVA3Y82VBTJS0"
+  },
+  {
+   "rera_id": 9435,
+   "name": "West Zone Package 2 - 2B",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA06638/170120",
+   "lat": 22.260878,
+   "lon": 70.760593,
+   "near_km": 1.91,
+   "type": "Residential/Group Housing",
+   "description": "Construction of 84 EWS-II Units at PMAY-AHP, TPS 28 Mavdi FP 2B",
+   "address": "Ward no. 11, near Ambika townshipbeside speedwell party plot",
+   "start": "15-03-2019",
+   "end": "30-03-2023",
+   "rera_status": "New",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "estimated from average carpet 38 sq m",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 84,
+     "booked": null,
+     "carpet_sqm": 3159.24
+    }
+   ],
+   "carpet_sqm_min": 37.57,
+   "carpet_sqm_max": 37.63,
+   "units_total": 84,
+   "cost_min": 550000.0,
+   "cost_max": 550000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/JD1CRB7L25TAQ0BBOPYFDYU794C8TO5I7FTY0B5D9U4ZME6QQV",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/GQGDIXV99V6E5CKIZ4IU7S562130OPWQCRUKU40MLRZU699BYK",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/ARZ15JJNYIVQ87X3WAHJQBUZLVSK0UG3CJI4Z3JWX250UTBLJO",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/Z6IGIL728W06EWBPAWHIKKXRRUF1O2M3YIMOOH5LH1WAG0U6HP"
+  },
+  {
+   "rera_id": 8580,
+   "name": "Marvel Plus & Heights",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/CAA05821/A2M/131025/300626",
+   "lat": 22.261002,
+   "lon": 70.760723,
+   "near_km": 1.91,
+   "type": "Mixed Development",
+   "description": "SHOWROOMS OFFICES AND FLAT",
+   "address": "MARVEL PLUS,NEW 80 FEET ROADMAVDI MAIN ROAD ,RAJKOT",
+   "start": "30-03-2022",
+   "end": "30-06-2026",
+   "rera_status": "New",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "estimated from average carpet 54 sq m",
+   "inventory": [
+    {
+     "type": "Shop",
+     "count": 65,
+     "booked": 0,
+     "carpet_sqm": 4999.89
+    },
+    {
+     "type": "Other",
+     "count": 2,
+     "booked": 0,
+     "carpet_sqm": 2969.09
+    },
+    {
+     "type": "Flat",
+     "count": 106,
+     "booked": 31,
+     "carpet_sqm": 5738.18
+    }
+   ],
+   "carpet_sqm_min": 13.26,
+   "carpet_sqm_max": 2808.9300000000003,
+   "units_total": 173,
+   "cost_min": 800000.0,
+   "cost_max": 160000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/4PO41TCDPQF1Y8HD6J2XNLA5RG5IH3UZ9NIRGMCX1X59XN45GN",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/3mAPhFWpM6fGhL2a16qR3PVaX0bziskWal7BhYugLuzDIrrG2x9W3GX9YMuZd1nipDzZAhuMAsyyhd6ID96UsSZXR",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/34CPBCWmz6zihqraVzqL3PVQXMHz7jkYMlQZhLtgM6zHar3aK8qbn9XaXMwLdjdiMDPUzCkgA5z0Qm6C",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/PlAPhgWg06Byhd6aKuq03PVUXgqzmEkEal7BhYIgyuzD0r6D2z9W3HXq9MaZd1eiCDzZAhuMAszySr6RC9YasXjX9"
+  },
+  {
+   "rera_id": 18898,
+   "name": "The Galaxy Gardens",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA11863/290523",
+   "lat": 22.260103,
+   "lon": 70.760005,
+   "near_km": 1.91,
+   "type": "Residential/Group Housing",
+   "description": "RESIDENTIAL FLATS",
+   "address": "BESIDE VASANT AVENUE, B/H SANIDHYA 253MAVDI MAIN ROAD, RAJKOT",
+   "start": "31-03-2023",
+   "end": "30-04-2029",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "estimated from average carpet 175 sq m",
+   "inventory": [
+    {
+     "type": "RESIDENTIAL FLATS",
+     "count": 200,
+     "booked": null,
+     "carpet_sqm": 34962.41
+    }
+   ],
+   "carpet_sqm_min": 136.69,
+   "carpet_sqm_max": 224.13,
+   "units_total": 200,
+   "cost_min": 6500000.0,
+   "cost_max": 8700000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/0T5QXAXSDIDILGS4T4EC99ZPX2V5JUII614R19HU2X2AKMU6WH",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/XXB80TLSCPK23PHEXRUMHXI3MQKY8DYNCDCVQ07GTN1JYQ1P33",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/3DZTRZ57S3TPL2JRMD52NA7ORI88J2BGYFPYRBUMHNX49B79L0",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/G2F4M22VHASJWV872APDS0SSVL597D7T71M4QML6CGMW4W6S56"
+  },
+  {
+   "rera_id": 9555,
+   "name": "Shree Darshan Icon",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA06656/210120",
+   "lat": 22.258684,
+   "lon": 70.759228,
+   "near_km": 1.94,
+   "type": "Residential/Group Housing",
+   "description": "RESIDENTIAL FLATS",
+   "address": "AMBIKA TOWNSHIP, OPP. SHYMAL SKYLIFEBEHIND SPEEDWELL PARTY PLOT",
+   "start": "22-07-2019",
+   "end": "30-06-2023",
+   "rera_status": "New",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "estimated from average carpet 59 sq m",
+   "inventory": [
+    {
+     "type": "RESIDENTIAL FLATS",
+     "count": 20,
+     "booked": null,
+     "carpet_sqm": 1170.1
+    }
+   ],
+   "carpet_sqm_min": 57.49,
+   "carpet_sqm_max": 59.52,
+   "units_total": 20,
+   "cost_min": 1300000.0,
+   "cost_max": 1500000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/NOD42YORNIVUJ5HPALBWGQAMIDZYS1WEO604JXIKTO0QHCS03U",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/KZN9A2QBB2B9IVD3SCMJTZIV0K6YN6FHPR35RSH6J2UWZ9ZWI5",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/KMPBMOHOOBMN4JYMNQ18SL8I9NAAN573D2BQVT6B0DRUJH6TYP",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/SG4GYHXE22YCIWKXX2EBSW0TF34LHL9TC8G03572FWU80T2A6U"
+  },
+  {
+   "rera_id": 10837,
+   "name": "Sanvi Flats",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA07685/121120",
+   "lat": 22.258254,
+   "lon": 70.759035,
+   "near_km": 1.96,
+   "type": "Residential/Group Housing",
+   "description": "RESIDENTIAL PROJECT AT AMBIKA TOWNSHIP",
+   "address": "Plot no 81 Survey no 255 & 256 (1)TPS no 28 (Mavdi) FP no 8/2 Rajkot",
+   "start": "08-01-2020",
+   "end": "31-10-2021",
+   "rera_status": "New",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "estimated from average carpet 50 sq m",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 10,
+     "booked": null,
+     "carpet_sqm": 496.1
+    }
+   ],
+   "carpet_sqm_min": 49.61,
+   "carpet_sqm_max": 49.61,
+   "units_total": 10,
+   "cost_min": 1200000.0,
+   "cost_max": 1200000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/ZCWNDGILYXOUAG6AWLQ9DQ83M7KS35I0D8P4CFQ6ZKR9IL1BU5",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/SG3MAV5ZMXWNFIAUTD8EASWO60G19CJ9DYIZG6UPFRATIRK6WX",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/9E1U2B3G4R33YC9HVLA1MMXHZP4WC0RDBPUCU1WTNHT3826FAB",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/H44MPONHIM40M9ZN5Q6706W88SIX7ZELQS41578RZIZE3WWDPA"
+  },
+  {
+   "rera_id": 7990,
+   "name": "Suvarna Bhoomi",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/MAA05205/040419",
+   "lat": 22.264755,
+   "lon": 70.763324,
+   "near_km": 1.97,
+   "type": "Mixed Development",
+   "description": "3-4 BHK & SHOPS",
+   "address": "SPEEDWELL PARTY PLOT CHOWK, AMBIKA TOWNSHIP MAIN ROAD, RAJKOT",
+   "start": "06-03-2019",
+   "end": "30-06-2026",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 392,
+     "booked": 0,
+     "carpet_sqm": 46919.04
+    },
+    {
+     "type": "Shop",
+     "count": 162,
+     "booked": 0,
+     "carpet_sqm": 3402.0
+    }
+   ],
+   "carpet_sqm_min": 11.43,
+   "carpet_sqm_max": 169.45,
+   "units_total": 554,
+   "cost_min": 900000.0,
+   "cost_max": 4900000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/YGZYDHVZETMVP2PC6P6JEQR8P1020CKJX1GNVDHDI4B5DOLPRH",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/DPQQ2PZMYJJ9MTSPNKG5ZTX4E7N14J3T0CUNP0O7V5C75CXYAO",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/D0MTQ4F6ZGKTOCUCU8ZN99UM8V7RB5MGPL3UTTGVTBW09HDCXW",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/9GYBOHJBHOE7SUJ7NZ440MYKUUDWQI3LAAL7OGIRUXSC8N7CFT"
+  },
+  {
+   "rera_id": 9825,
+   "name": "Speedwell Heights",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/RAA07048/A1R/150225/300625",
+   "lat": 22.261844,
+   "lon": 70.76195,
+   "near_km": 1.97,
+   "type": "Residential/Group Housing",
+   "description": "RESIDENTIAL FLATS",
+   "address": "SPEEDWELL HEIGHTS, 80 FEET ROAD, BEHIND SPEEDWELL HEIGHTS, MAVDI, RAJKOT",
+   "start": "08-08-2019",
+   "end": "30-06-2025",
+   "rera_status": "New",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "estimated from average carpet 93 sq m",
+   "inventory": [
+    {
+     "type": "Flat",
+     "count": 233,
+     "booked": 212,
+     "carpet_sqm": 21732.34
+    }
+   ],
+   "carpet_sqm_min": 72.06,
+   "carpet_sqm_max": 170.66,
+   "units_total": 233,
+   "cost_min": 2290000.0,
+   "cost_max": 7500000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/HY7OW920A8KLQVWPXC7Y3J9URZDXAVJH3W9S9MSE7J75HE7WPZ",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/34CPBEWo96hEhrqaDuq0JPjXXZqzmKkZPl8ZhMKgyuzgIrrf2aaWJyXgZMRTd3gi0CzQthYMAseyiq6LD96Ds4ZXR",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/45BPiCWm86g0h97aCyqDRPpAX28zMikXal7PhEtgA5zJIrrD2zsW5yXgZMRzdbgi0DzZAhumAkAyI36KC9YLsFjX9",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/33zPgcWfx60yhdraVYqb4Py8XaazdbkiPl8ZhMug86zthr8C2P9W3GX9HMHZd1liMlzrghKMAseyir6RC9YWsP1XH"
+  },
+  {
+   "rera_id": 11029,
+   "name": "Ashutosh Residency",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA07883/070121",
+   "lat": 22.267244,
+   "lon": 70.714473,
+   "near_km": 1.98,
+   "type": "Residential/Group Housing",
+   "description": "RESIDENTIAL MINI BUNGALOWS",
+   "address": "HARIPAR MAIN ROAD, OPP MOTEL THE VILLAGE,KALAWAD ROAD,",
+   "start": "05-11-2020",
+   "end": "04-11-2025",
+   "rera_status": "New",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "estimated from average carpet 73 sq m",
+   "inventory": [
+    {
+     "type": "Mini Bungalows  ",
+     "count": 31,
+     "booked": null,
+     "carpet_sqm": 2276.65
+    }
+   ],
+   "carpet_sqm_min": 73.39,
+   "carpet_sqm_max": 73.52,
+   "units_total": 31,
+   "cost_min": 2800000.0,
+   "cost_max": 2800000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/QUZ4ERDU74NH6AIMR2C0P1BW5XPO0603KHK9ZKX7CMODZ9I31O",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/OK3YO705NQOCQHCY911VPOOP9X8CEU95MJ02Z041AVBDOCP3MR",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/4ZQP4V82VIAHOPZXYK8D2V7R6AACE0ZHZQQMRE6LFUU4OQUY81",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/SPBE0NKOBCOOIWTK6NH8MGA6Z7C5LDUKC2925FAPQP8U0TU8PB"
+  },
+  {
+   "rera_id": 5891,
+   "name": "Silver Avenue",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA02794/020618",
+   "lat": 22.258608,
+   "lon": 70.759599,
+   "near_km": 1.98,
+   "type": "Residential/Group Housing",
+   "description": "Residential Flats",
+   "address": "RS no 255&256/1, Plot No 114&115TPS  28(Mavdi), FP 08/2, Mavdi Rajkot",
+   "start": "09-03-2018",
+   "end": "31-03-2020",
+   "rera_status": "New",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "estimated from average carpet 71 sq m",
+   "inventory": [
+    {
+     "type": "Residential Flats",
+     "count": 10,
+     "booked": null,
+     "carpet_sqm": 706.6
+    }
+   ],
+   "carpet_sqm_min": 70.66,
+   "carpet_sqm_max": 70.66,
+   "units_total": 10,
+   "cost_min": 1800000.0,
+   "cost_max": 1800000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/QUE4TVA3W1TE04HP7PWJKVIKEG2JXV06D2N50JDKM101AYRRYX",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/UNYM9PUWW5PEQTLCWSN6YTAFVI3QNGKKN4L4EPVXL4ME52ME9C",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/NC11BUTSX8B943A9O5H5MQUDL2G0VB9FWVSNI6OHT7N6YUIIBE",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/5F8H10IUSVOC2B7TK4O9ADF0E0CAASC29NONOOBM69EFKVIF2B"
+  },
+  {
+   "rera_id": 18272,
+   "name": "Shilpan Diva And Mega",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA11269/010323",
+   "lat": 22.256418,
+   "lon": 70.757306,
+   "near_km": 1.99,
+   "type": "Residential/Group Housing",
+   "description": "3 BHK FLATS",
+   "address": "NEAR COSMOS PLUS, SECOND RING ROAD,MOTA MAVA, RAJKOT",
+   "start": "16-11-2022",
+   "end": "31-12-2027",
+   "rera_status": "New",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "RESIDENTIAL FLATS",
+     "count": 320,
+     "booked": null,
+     "carpet_sqm": 31331.2
+    }
+   ],
+   "carpet_sqm_min": 97.91,
+   "carpet_sqm_max": 97.91,
+   "units_total": 320,
+   "cost_min": 3000000.0,
+   "cost_max": 3000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/ZNWEAB5E4UYPTU17PB4EC3M83YPU8UW1FW809UHVVKYIOIPP28",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/NC7GE1DJ3X509TKWLL2O8UOAO5YCGNJ5K2JPMKJARUVISQZF72",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/Q7H9VU1S7OTMWWQVVTOCYWHBS1WW5N2G8SJDXCSRVSY97POSON",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/RSUU4IKDT2UTNCW2PZPLX3NO6PZKPAIMRMT1T0IHA02IZ1WZ33"
+  },
+  {
+   "rera_id": 9795,
+   "name": "Vallabh Ashray - 1",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA06864/070320",
+   "lat": 22.258994,
+   "lon": 70.76019,
+   "near_km": 2.0,
+   "type": "Residential/Group Housing",
+   "description": "2 BHK FLATS  AND 3 BHK FLATS",
+   "address": "PLOT NO. 88 & 89, AMBIKA PARKR.S. NO. 256/1 AND 257, TP - 28, MAVDI",
+   "start": "18-09-2018",
+   "end": "30-12-2021",
+   "rera_status": "New",
+   "bhk": [
+    2,
+    3
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "2 BHK FLAT",
+     "count": 10,
+     "booked": null,
+     "carpet_sqm": 513.8
+    },
+    {
+     "type": "3 BHK FLAT",
+     "count": 5,
+     "booked": null,
+     "carpet_sqm": 379.95
+    }
+   ],
+   "carpet_sqm_min": 49.84,
+   "carpet_sqm_max": 75.99,
+   "units_total": 15,
+   "cost_min": 1200000.0,
+   "cost_max": 2000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/I40NHSVWE0KUVL2FFQUBYDKS0OH36ZL2S5UG5O3DURSZ98M3XD",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/XMUXOJIM9W8MW62NKKMDH2PT16DYQQ9IG62PCA2J5B7MJ2GME1",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/E6CYCS159LXD7ND15IJZ1RM4YQZRNQVZD7AX7AHXXRJB32Q4L7",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/4S8Y5FW3W9XF6Z9A30W9KFILQAP2B2PHEESIVXW2T5VFKC8BUK"
+  }
+ ]
+}
