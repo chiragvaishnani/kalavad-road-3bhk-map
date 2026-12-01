@@ -63,6 +63,9 @@ def from_rera(r, p):
     if not p.get("bhk") and r.get("bhk"):
         p["bhk"], p["bhk_source"] = r["bhk"], ("RERA" if r["bhk_how"] == "RERA description" else "estimate: " + r["bhk_how"])
     inv = [i for i in r.get("inventory") or [] if i.get("count")]
+    flats = [i for i in inv if re.search(r"flat|apartment|residen|bhk|unit", i.get("type") or "", re.I) and not re.search("shop|office|commercial", i.get("type") or "", re.I)]
+    if flats and sum(i["count"] for i in flats):
+        p["rera_avg_flat_carpet_sqft"] = round(sum(i.get("carpet_sqm") or 0 for i in flats) / sum(i["count"] for i in flats) * SQM)
     if inv:
         p["inventory"] = "; ".join(f"{i['type']}: {i['count']}" + (f" ({i['booked']} booked)" if i.get("booked") else "") for i in inv)
     if not p.get("status"):
@@ -114,12 +117,68 @@ for a in manual.get("add") or []:
             a["lat"], a["lon"] = float(m[1]), float(m[2])
     props.append(a)
 
+# area rate (Rs per sq ft): the project's own Square Yards rate, else its locality average, else the nearest Square Yards
+# project's locality (for RERA-only and your own entries)
+LOAD = 1.35  # RERA gives carpet area; Rajkot prices are quoted on super built-up, roughly carpet x 1.35
+loc_rate = {}
+for s in sy:
+    if s.get("psf_from") == "locality average" and s.get("psf"):
+        loc_rate[s["locality"]] = s["psf"]
+with_loc = [p for p in props if p.get("locality") and p.get("lat") is not None]
+for p in props:
+    if not p.get("locality") and p.get("lat") is not None and with_loc:
+        n = min(with_loc, key=lambda q: km((p["lat"], p["lon"]), (q["lat"], q["lon"])))
+        if km((p["lat"], p["lon"]), (n["lat"], n["lon"])) < 1.5:
+            p["locality"] = n["locality"]
+    if p.get("rate"):  # your entry
+        p["rate_from"] = "your entry"
+    elif p.get("psf") and p.get("psf_from") == "project":
+        p["rate"], p["rate_from"] = p["psf"], "this project (Square Yards)"
+    elif loc_rate.get(p.get("locality")):
+        p["rate"], p["rate_from"] = loc_rate[p["locality"]], f"{p['locality']} average (Square Yards)"
+
+def price_list(p):
+    """unit-by-unit price list for one property"""
+    rows, rate = [], p.get("rate")
+    for u in p.get("price_list") or []:  # your entry
+        rows.append({"type": u.get("type", ""), "sqft": u.get("sqft"), "lakh": u.get("price_lakh"), "how": "your entry"})
+    if not rows:
+        for u in p.get("units") or []:
+            v = lakh(u.get("price"))
+            if v:
+                rows.append({"type": u["type"], "sqft": u["sqft"], "lakh": v, "how": "published (Square Yards)"})
+            elif rate:
+                rows.append({"type": u["type"], "sqft": u["sqft"], "lakh": round(rate * u["sqft"] / 1e5, 1), "how": f"estimate at Rs {rate:,}/sq ft"})
+    if not rows and (p.get("rera_avg_flat_carpet_sqft") or p.get("rera_carpet_sqft")) and rate:
+        lo, hi = p.get("rera_carpet_sqft") or (None, None)
+        avg = p.get("rera_avg_flat_carpet_sqft")
+        bhk = "/".join(map(str, p.get("bhk") or [])) + " BHK" if p.get("bhk") else "Unit"
+        sizes = []
+        if lo and lo >= 350 and (not avg or lo >= 0.6 * avg) and (not avg or lo < 0.95 * avg):
+            sizes.append(("smallest", lo))
+        if avg and avg >= 350:
+            sizes.append(("average", avg))
+        if hi and hi >= 350 and (not avg or (1.05 * avg < hi <= 2.5 * avg)):
+            sizes.append(("largest", hi))
+        if not sizes and lo and lo >= 350:
+            sizes.append(("", lo))
+        for label, c in sizes:
+            sb = round(c * LOAD)
+            rows.append({"type": f"{bhk} {label}".strip(), "sqft": sb, "carpet": c, "lakh": round(rate * sb / 1e5, 1),
+                         "how": f"estimate: carpet {c} sq ft x {LOAD} = {sb} super built-up, at Rs {rate:,}/sq ft"})
+    if p.get("rera_price"):
+        rows.append({"type": "RERA declared", "sqft": None, "lakh": p["rera_price"], "how": "cost per unit filed with RERA (all unit types; usually below market)"})
+    return rows
+
 # derived fields: price, sizes, distances
 for p in props:
     p.setdefault("bhk", [])
     three = [u for u in p.get("units") or [] if u["type"].startswith("3")]
     prices = [lakh(u["price"]) for u in three if lakh(u["price"])]
     p["sizes_3bhk"] = sorted({int(u["sqft"]) for u in three})
+    p["price_list"] = price_list(p)
+    est3 = [r["lakh"] for r in p["price_list"] if r["how"].startswith("estimate") and r["type"].startswith("3")]
+    est = [r["lakh"] for r in p["price_list"] if r["how"].startswith("estimate")]
     sy_v = [x for x in (lakh(s) for s in re.findall(r"[\d.]+ ?(?:Lac|Cr)", p.get("sy_price") or "")) if x]
     if p.get("price_lakh"):  # your entry: a number or [low, high]
         v = p["price_lakh"] if isinstance(p["price_lakh"], list) else [p["price_lakh"], p["price_lakh"]]
@@ -128,9 +187,9 @@ for p in props:
         p["price"], p["price_how"] = [min(prices), max(prices)], "Square Yards, 3 BHK"
     elif sy_v:
         p["price"], p["price_how"] = [min(sy_v), max(sy_v)], "Square Yards (all sizes)"
-    elif p.get("psf") and p["sizes_3bhk"]:
-        p["price"] = [round(p["psf"] * min(p["sizes_3bhk"]) / 1e5, 1), round(p["psf"] * max(p["sizes_3bhk"]) / 1e5, 1)]
-        p["price_how"] = f"estimate: Rs {p['psf']:,}/sq ft ({p['psf_from']}) x 3 BHK size"
+    elif est3 or est:
+        v = est3 or est
+        p["price"], p["price_how"] = [min(v), max(v)], f"estimate at Rs {p['rate']:,}/sq ft ({p['rate_from']})" + ("" if est3 else ", all unit sizes")
     elif p.get("rera_price") and p["rera_price"][1] <= 3 * p["rera_price"][0]:  # a wide range mixes shops/sizes: card only
         p["price"], p["price_how"] = p["rera_price"], "RERA declared cost per unit (all unit types; often below market)"
     if p.get("lat") is not None:
