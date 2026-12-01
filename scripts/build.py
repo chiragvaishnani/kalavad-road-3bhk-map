@@ -170,9 +170,36 @@ def price_list(p):
         rows.append({"type": "RERA declared", "sqft": None, "lakh": p["rera_price"], "how": "cost per unit filed with RERA (all unit types; usually below market)"})
     return rows
 
+def ddmmyy(s):
+    try:
+        return datetime.datetime.strptime(s, "%d%m%y").date()
+    except Exception:
+        return None
+
+def completion(p):
+    """(date, how): when the project was / will be finished. Newer first is the default ranking."""
+    if p.get("built"):  # your entry: a year, e.g. 2022
+        return datetime.date(int(p["built"]), 7, 1), "your entry"
+    d = date(p.get("possession") or "")
+    if d:
+        return d, "RERA completion date"
+    no = p.get("rera") or ""
+    ds = [x for x in (ddmmyy(g) for g in re.findall(r"/(\d{6})(?=/|$)", no)) if x]
+    if len(ds) >= 2:
+        return ds[-1], "completion date in the RERA number"
+    if ds:
+        reg = ds[0]
+        return reg.replace(year=reg.year + 3), f"about 3 years after RERA registration ({reg:%b %Y})"
+    return None, "no RERA number: most likely finished before RERA began (2017)"
+
 # derived fields: price, sizes, distances
 for p in props:
     p.setdefault("bhk", [])
+    d, how = completion(p)
+    p["done"], p["done_how"] = (d.isoformat() if d else None), how
+    p["age"] = round((TODAY - d).days / 365.25, 1) if d else None  # negative = still being built
+    if d and d <= TODAY and p.get("status") == "Under construction" and "RERA" in how and "about" not in how:
+        p["status"], p["status_note"] = "Ready to move", f"RERA completion date {d:%d-%m-%Y} has passed"
     three = [u for u in p.get("units") or [] if u["type"].startswith("3")]
     prices = [lakh(u["price"]) for u in three if lakh(u["price"])]
     p["sizes_3bhk"] = sorted({int(u["sqft"]) for u in three})
@@ -224,7 +251,7 @@ for p in props:
         p["km_city"], p["min_city"] = cache[key(p) + "|" + CITY]
     in_zone = p.get("near") is not None and p["near"] <= zone["max_km_anchor"] and p.get("km_city", 0) <= zone["max_road_km_centre"]
     (out if in_zone or p.get("mine") else dropped).append(p)
-out.sort(key=lambda r: (r.get("near") if r.get("near") is not None else 99))
+out.sort(key=lambda r: (r.get("done") or "0000"), reverse=True)  # newest first
 for i, r in enumerate(out, 1):
     r["rank"] = i
 json.dump(out, open(J("data/properties.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
