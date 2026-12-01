@@ -1,0 +1,165 @@
+{
+ "read_on": "2026-12-01",
+ "refs": {
+  "School (Mota Vadala)": [
+   22.25668,
+   70.46625
+  ],
+  "Rajkot centre (bus port)": [
+   22.2963,
+   70.7987
+  ],
+  "ISKCON Temple": [
+   22.2698978,
+   70.7335109
+  ],
+  "Kataria Automobiles": [
+   22.2703352,
+   70.7451517
+  ]
+ },
+ "sources": {
+  "SY": "https://www.squareyards.com/projects-in-kalavad-road-rajkot",
+  "REI": "https://www.realestateindia.com/rajkot-property/3-bhk-flats-apartments-for-sale-in-kalawad-road-rajkot-ffid.htm",
+  "HO": "https://www.homeonline.com/property-for-sale/3bhk-flats-rajkot-rajkot/",
+  "HS": "https://houssed.com/rajkot-kalavad.road/sale/flats/3bhk",
+  "GT": "https://www.ghar.tv/property/new-projects-in-kalavad-road-rajkot/1-175-3998-0.html"
+ },
+ "ads": [
+  {
+   "title": "Shreeji Heights",
+   "price_lakh": 65,
+   "sqft": "950 built-up",
+   "detail": "East facing, 2 balconies, 3 bath, unfurnished",
+   "by": "Urban Reality (agent)",
+   "posted": "2026-11-21",
+   "src": "REI"
+  },
+  {
+   "title": "Samvedna Height",
+   "price_lakh": 40,
+   "sqft": "1200 carpet",
+   "detail": "Freehold, 3 balconies, renovated. Price looks low for the size: confirm.",
+   "by": "Owner",
+   "src": "REI"
+  },
+  {
+   "title": "11th floor flat",
+   "price_lakh": 51,
+   "sqft": "1200",
+   "detail": "Ready to move, 3 bath, covered car parking, negotiable (about Rs 4,250/sq ft)",
+   "by": "homeonline.com",
+   "src": "HO"
+  },
+  {
+   "title": "Asopalav Enigma",
+   "price_lakh": 65,
+   "sqft": "about 1340",
+   "detail": "New, ready to move (about Rs 4,851/sq ft)",
+   "by": "homeonline.com",
+   "src": "HO"
+  },
+  {
+   "title": "Falcon Alfa City",
+   "price_lakh": "40-70",
+   "sqft": "600-1000 carpet",
+   "detail": "2 and 3 BHK, ready to move (house/villa project)",
+   "by": "houssed.com",
+   "src": "HS"
+  },
+  {
+   "title": "Garden Grace",
+   "sqft": "940-950",
+   "detail": "Under construction, top floor of 7-storey building, 3+ balconies",
+   "by": "Ravi Krushna Construction LLP (builder)",
+   "src": "REI"
+  },
+  {
+   "title": "3 BHK, 1130 sq ft",
+   "sqft": "1130 built-up",
+   "detail": "Semi-furnished, 3 yrs, gas pipeline, 24h water",
+   "by": "Owner",
+   "src": "REI"
+  },
+  {
+   "title": "3 BHK, 1200 sq ft (urgent sale)",
+   "sqft": "1200 built-up",
+   "detail": "Lift, power backup, rain water harvesting",
+   "by": "Owner",
+   "src": "REI"
+  },
+  {
+   "title": "New building, 3 sides open",
+   "sqft": "1200 built-up / 1000 carpet",
+   "detail": "2 yrs, lift, inverter, CCTV, solar, balcony per bedroom",
+   "by": "Shri Gurukrupa Estate (agent)",
+   "src": "REI"
+  },
+  {
+   "title": "3 BHK, 2nd floor",
+   "sqft": "950",
+   "detail": "",
+   "by": "Shree RealEstate Marketing (agent)",
+   "src": "REI"
+  },
+  {
+   "title": "3 BHK, 1 yr old",
+   "sqft": "1220 built-up",
+   "detail": "North-east facing, 100% documentation (full loan)",
+   "by": "Owner",
+   "src": "REI"
+  },
+  {
+   "title": "3 BHK with furniture",
+   "sqft": "1000",
+   "detail": "",
+   "by": "Biltek Associates (agent)",
+   "src": "REI"
+  },
+  {
+   "title": "Chandan Valley (Siddhi Group)",
+   "sqft": "820 (75.9 sq m)",
+   "detail": "Pool, gym, park. Ad text starts 'Rs 25..' (cut off): confirm price",
+   "by": "Builder",
+   "src": "REI"
+  },
+  {
+   "title": "3 BHK, 1 yr old",
+   "sqft": "1000 built-up",
+   "detail": "South-east facing, lift, parking",
+   "by": "Owner",
+   "src": "REI"
+  },
+  {
+   "title": "Low-rise, newly built",
+   "sqft": "1250 built-up",
+   "detail": "1 yr, servant quarters, power backup",
+   "by": "Owner",
+   "src": "REI"
+  },
+  {
+   "title": "Ladani Havlok Towers",
+   "sqft": "2001+",
+   "detail": "Premium, price on request",
+   "by": "Ladani Group",
+   "src": "REI"
+  },
+  {
+   "title": "Shivalik Luxuria",
+   "price_lakh": 204,
+   "sqft": "",
+   "detail": "Premium",
+   "by": "Builder",
+   "src": "REI"
+  }
+ ],
+ "zone": {
+  "anchors": [
+   "ISKCON Temple",
+   "Kataria Automobiles"
+  ],
+  "max_km_anchor": 2.0,
+  "max_road_km_centre": 11.0,
+  "exclude_name": "PMAY|EWS|LIG|West Zone Package|Affordable House|Ruda Tp|Construction Of"
+ }
+}

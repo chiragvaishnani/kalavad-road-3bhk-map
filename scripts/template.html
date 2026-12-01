@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kalavad Road 3 BHK</title>
+<style>/*LEAFLET_CSS*/</style>
+<script>/*LEAFLET_JS*/</script>
+<style>
+  :root { --bg:#fff; --fg:#1d2433; --muted:#5b6475; --line:#d9dee7; --panel:#ffffffee; --card:#fff; --accent:#1f4e78; --hl:#1f4e7822; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#14181f; --fg:#e8ebf1; --muted:#9aa3b2; --line:#2c3340; --panel:#1b2029ee; --card:#1b2029; --accent:#7fb0e0; --hl:#7fb0e022; } }
+  :root[data-theme="dark"] { --bg:#14181f; --fg:#e8ebf1; --muted:#9aa3b2; --line:#2c3340; --panel:#1b2029ee; --card:#1b2029; --accent:#7fb0e0; --hl:#7fb0e022; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--fg); font:14px/1.4 system-ui, "Segoe UI", sans-serif; }
+  a { color:var(--accent); }
+  #map { position:absolute; inset:0; }
+  .panel { position:absolute; z-index:1000; top:10px; left:54px; width:350px; max-height:calc(100% - 20px); overflow:auto;
+           background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:12px; box-shadow:0 4px 16px #0003; }
+  .panel h1 { font-size:16px; margin:0 0 2px; }
+  .sub { color:var(--muted); font-size:12px; margin-bottom:8px; }
+  .btn { border:1px solid var(--line); background:var(--bg); color:var(--fg); border-radius:6px; padding:4px 9px; cursor:pointer; font-size:13px; text-decoration:none; display:inline-flex; align-items:center; gap:4px; }
+  .btn.pri { background:var(--accent); border-color:var(--accent); color:#fff; }
+  #toggle { float:right; margin-left:8px; }
+  .panel.closed { width:auto; padding:8px 10px; }
+  .panel.closed > :not(.head), .panel.closed .sub { display:none; }
+  .panel.closed h1 { display:inline; font-size:14px; line-height:26px; }
+  .tabs { display:flex; gap:4px; margin:6px 0 8px; }
+  .tabs .btn { flex:1; justify-content:center; }
+  .tabs .btn.on { background:var(--accent); color:#fff; border-color:var(--accent); }
+  label.row { display:flex; gap:6px; align-items:center; font-size:13px; margin:3px 0; flex-wrap:wrap; }
+  select { flex:1; min-width:0; max-width:100%; padding:5px; border:1px solid var(--line); border-radius:6px; background:var(--bg); color:var(--fg); font-size:13px; }
+  input[type=search] { width:100%; padding:6px 8px; border:1px solid var(--line); border-radius:6px; background:var(--bg); color:var(--fg); font-size:13px; margin:3px 0; }
+  .key { display:flex; flex-wrap:wrap; gap:4px 10px; font-size:12px; margin:6px 0; }
+  .key span { display:inline-flex; align-items:center; gap:4px; }
+  .key i { width:12px; height:12px; border-radius:3px; display:inline-block; }
+  ul.list { list-style:none; margin:4px 0 0; padding:0; font-size:13px; }
+  ul.list li { display:flex; gap:8px; align-items:center; padding:4px; border-radius:5px; cursor:pointer; }
+  ul.list li:hover { background:var(--hl); }
+  .rk { flex:none; min-width:24px; text-align:center; font-weight:700; color:#fff; border-radius:4px; font-size:11px; padding:1px 3px; }
+  ul.list .nm { flex:1; min-width:0; }
+  ul.list small { color:var(--muted); }
+  ul.list > li > small { white-space:nowrap; text-align:right; }
+  .tag { display:inline-block; font-size:10px; padding:0 5px; border-radius:8px; border:1px solid var(--line); color:var(--muted); margin-left:3px; }
+  .tag.new { border-color:#c0392b; color:#c0392b; }
+  .tag.mine { border-color:#1f77b4; color:#1f77b4; }
+  .ad { border:1px solid var(--line); border-radius:8px; padding:7px 9px; margin:6px 0; font-size:13px; }
+  .ad b { display:block; } .ad .pr { float:right; font-weight:700; color:var(--accent); } .ad .m { color:var(--muted); font-size:12px; }
+  .note { font-size:11px; color:var(--muted); margin-top:10px; }
+  .spin { display:flex; align-items:center; justify-content:center; color:#fff; font:700 11px/1 system-ui, sans-serif; border:2px solid #fff; border-radius:6px 6px 6px 0; box-shadow:0 1px 4px #0006; transform:rotate(-45deg); }
+  .spin b { transform:rotate(45deg); }
+  .spin.mine { border-color:#1f77b4; border-width:3px; }
+  .ref { background:#c0392b; color:#fff; font:700 11px/1 system-ui; padding:4px 6px; border-radius:5px; white-space:nowrap; box-shadow:0 1px 4px #0006; border:2px solid #fff; }
+  /* detail card */
+  #det { position:absolute; z-index:1100; top:10px; right:10px; width:380px; max-height:calc(100% - 20px); overflow:auto; background:var(--card);
+         border:1px solid var(--line); border-radius:12px; box-shadow:0 6px 24px #0005; display:none; }
+  #det.on { display:block; }
+  #det .gal { position:relative; background:#0002; aspect-ratio:16/9; display:flex; align-items:center; justify-content:center; overflow:hidden; border-radius:12px 12px 0 0; }
+  #det .gal img { width:100%; height:100%; object-fit:cover; cursor:zoom-in; }
+  #det .gal .none { color:var(--muted); font-size:13px; padding:20px; text-align:center; }
+  #det .gal .nav { position:absolute; top:50%; transform:translateY(-50%); background:#000a; color:#fff; border:0; width:32px; height:32px; border-radius:50%; cursor:pointer; font-size:16px; }
+  #det .gal .prev { left:6px; } #det .gal .next { right:6px; }
+  #det .gal .cnt { position:absolute; bottom:6px; right:8px; background:#000a; color:#fff; font-size:11px; padding:1px 6px; border-radius:8px; }
+  #det .x { position:absolute; top:8px; right:8px; z-index:2; background:#000a; color:#fff; border:0; width:30px; height:30px; border-radius:50%; cursor:pointer; font-size:16px; }
+  #det .body { padding:10px 12px 12px; }
+  #det h2 { font-size:17px; margin:0 0 2px; }
+  #det .t { color:var(--muted); font-size:12px; margin-bottom:8px; }
+  #det table { border-collapse:collapse; width:100%; font-size:13px; }
+  #det td { padding:3px 6px 3px 0; vertical-align:top; border-top:1px solid var(--line); }
+  #det td:first-child { color:var(--muted); white-space:nowrap; width:1%; }
+  #det .acts { display:flex; flex-wrap:wrap; gap:6px; margin:10px 0 4px; }
+  #det .small { font-size:11px; color:var(--muted); margin-top:8px; }
+  #lb { position:fixed; inset:0; z-index:2000; background:#000e; display:none; align-items:center; justify-content:center; }
+  #lb.on { display:flex; } #lb img { max-width:96vw; max-height:92vh; object-fit:contain; }
+  #lb button { position:absolute; background:#fff2; color:#fff; border:0; width:44px; height:44px; border-radius:50%; font-size:20px; cursor:pointer; }
+  #lb .x { top:12px; right:12px; } #lb .prev { left:12px; top:50%; } #lb .next { right:12px; top:50%; }
+  @media (max-width:640px) {
+    .panel { left:10px; right:10px; width:auto; top:auto; bottom:10px; max-height:46%; }
+    .panel.closed { left:auto; right:10px; }
+    ul.list li { flex-wrap:wrap; } ul.list > li > small { flex-basis:100%; text-align:left; padding-left:32px; white-space:normal; }
+    #det { left:6px; right:6px; top:6px; width:auto; max-height:calc(100% - 12px); }
+  }
+</style>
+</head>
+<body>
+<div id="map"></div>
+<div class="panel" id="panel">
+  <div class="head"><button class="btn" id="toggle" title="Minimize this panel to see the full map">— Minimize</button><h1>3 BHK on Kalavad Road</h1>
+  <div class="sub" id="sub"></div></div>
+  <div class="tabs"><button class="btn on" id="tP">Properties</button><button class="btn" id="tA">Priced ads</button></div>
+  <div id="paneP">
+    <input type="search" id="q" placeholder="Search a name…" autocomplete="off">
+    <label class="row">Sort <select id="sort">
+      <option value="near">Nearest to ISKCON / Kataria</option>
+      <option value="price">Price, low to high</option>
+      <option value="city">Drive to Rajkot centre</option>
+      <option value="school">Drive to school (Mota Vadala)</option>
+    </select></label>
+    <label class="row">BHK <select id="bhk">
+      <option value="3any">3 BHK + not known (incl. estimates)</option>
+      <option value="3sure">3 BHK, stated by the source</option>
+      <option value="all">All sizes</option>
+    </select></label>
+    <label class="row">Status <select id="status"><option value="">Any status</option></select></label>
+    <label class="row">Has <select id="has">
+      <option value="">anything</option><option value="photo">photos</option><option value="plan">floor plan</option><option value="price">a price</option>
+      <option value="new">only in RERA (new idea)</option><option value="mine">added by you</option>
+    </select></label>
+    <div class="key" id="key"></div>
+    <div class="sub" id="count"></div>
+    <ul class="list" id="list"></ul>
+  </div>
+  <div id="paneA" hidden>
+    <div class="sub">Ads with a price but no exact location (all say Kalavad Road). Sorted by price.</div>
+    <div id="ads"></div>
+  </div>
+  <div class="note" id="note"></div>
+</div>
+<div id="det"></div>
+<div id="lb"><img alt=""><button class="x" aria-label="Close">✕</button><button class="prev" aria-label="Previous">‹</button><button class="next" aria-label="Next">›</button></div>
+<script>
+const D = /*DATA*/null;
+const COL = {"Ready to move":"#2e8b57", "Under construction":"#e67e22", "New launch":"#7b4fbf", "Resale":"#1f77b4"};
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const statusOf = p => p.kind === "resale" ? "Resale" : (COL[p.status] ? p.status : "Under construction");
+const col = p => COL[statusOf(p)];
+const lakhTxt = v => v >= 100 ? `₹${(v / 100).toFixed(2)} Cr` : `₹${v} L`;
+const priceTxt = p => p.price ? (p.price[0] === p.price[1] ? lakhTxt(p.price[0]) : `${lakhTxt(p.price[0])} – ${lakhTxt(p.price[1])}`) : "";
+const bhkTxt = p => p.bhk && p.bhk.length ? p.bhk.join(", ") + " BHK" + ((p.bhk_source || "").startsWith("estimate") ? " (est.)" : "") : "BHK not known";
+const has3 = p => p.bhk && p.bhk.includes(3);
+const sure3 = p => has3(p) && !(p.bhk_source || "").startsWith("estimate");
+const plans = p => [...(p.floor_plans || [])];
+
+const map = L.map("map").setView([22.27, 70.745], 14);
+L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom:19, attribution:"&copy; OpenStreetMap"}).addTo(map);
+const SHORT = {"School (Mota Vadala)":"🏫 School", "Rajkot centre (bus port)":"🏙 Rajkot centre", "ISKCON Temple":"🛕 ISKCON", "Kataria Automobiles":"🚗 Kataria"};
+for (const [n, p] of Object.entries(D.refs)) {
+  L.marker(p, {zIndexOffset:1000, icon:L.divIcon({className:"", html:`<div class="ref">${SHORT[n] || esc(n)}</div>`, iconSize:null, iconAnchor:[30,12]})}).addTo(map).bindPopup(`<b>${esc(n)}</b>`);
+  if (D.zone.anchors.includes(n)) L.circle(p, {radius:D.zone.max_km_anchor * 1000, color:"#c0392b", weight:1.5, dashArray:"5 5", fillOpacity:.03, interactive:false}).addTo(map);
+}
+const P = D.projects;
+$("sub").textContent = `${P.length} properties within ${D.zone.max_km_anchor} km of ISKCON / Kataria · Square Yards + Gujarat RERA${D.counts.mine ? " + " + D.counts.mine + " added by you" : ""} · updated ${D.built}`;
+for (const a of Object.keys(COL)) $("key").insertAdjacentHTML("beforeend", `<span><i style="background:${COL[a]}"></i>${a}</span>`);
+[...new Set(P.map(statusOf))].sort().forEach(s => $("status").add(new Option(s, s)));
+
+// detail card + gallery
+let cur = null, gi = 0;
+function photos(p) { return [...(p.photos || [])]; }
+function showImg() {
+  const ph = photos(cur), g = $("det").querySelector(".gal");
+  if (!ph.length) { g.innerHTML = `<div class="none">No photo yet${cur.floor_plan_pdf || cur.brochure ? " — see the brochure / floor plan buttons below" : ""}</div>`; return; }
+  g.innerHTML = `<img src="${esc(ph[gi])}" alt="Photo of ${esc(cur.name)}" loading="lazy" referrerpolicy="no-referrer">` +
+    (ph.length > 1 ? `<button class="nav prev" aria-label="Previous photo">‹</button><button class="nav next" aria-label="Next photo">›</button>` : "") + `<span class="cnt">${gi + 1} / ${ph.length}</span>`;
+  const img = g.querySelector("img");
+  img.onerror = () => { img.replaceWith(Object.assign(document.createElement("div"), {className:"none", textContent:"Photo could not load (the source may block it). Open the source page."})); };
+  img.onclick = () => openLb();
+  if (ph.length > 1) { g.querySelector(".prev").onclick = () => { gi = (gi + ph.length - 1) % ph.length; showImg(); }; g.querySelector(".next").onclick = () => { gi = (gi + 1) % ph.length; showImg(); }; }
+}
+function openLb() { const ph = photos(cur); if (!ph.length) return; $("lb").classList.add("on"); $("lb").querySelector("img").src = ph[gi]; }
+$("lb").querySelector(".x").onclick = () => $("lb").classList.remove("on");
+$("lb").querySelector(".prev").onclick = () => { const ph = photos(cur); gi = (gi + ph.length - 1) % ph.length; $("lb").querySelector("img").src = ph[gi]; showImg(); };
+$("lb").querySelector(".next").onclick = () => { const ph = photos(cur); gi = (gi + 1) % ph.length; $("lb").querySelector("img").src = ph[gi]; showImg(); };
+document.addEventListener("keydown", e => { if (e.key === "Escape") { $("lb").classList.remove("on"); } });
+
+function detail(p, rank) {
+  cur = p; gi = 0;
+  const row = (k, v) => v || v === 0 ? `<tr><td>${k}</td><td>${v}</td></tr>` : "";
+  const units = (p.units || []).map(u => `${esc(u.type)} ${u.sqft} sq ft${u.price && !/request/i.test(u.price) ? " · " + esc(u.price) : ""}`).join("<br>");
+  const btn = (href, label, pri) => href ? `<a class="btn${pri ? " pri" : ""}" href="${esc(href)}" target="_blank" rel="noopener">${label}</a>` : "";
+  const fp = plans(p);
+  $("det").innerHTML = `<button class="x" aria-label="Close">✕</button><div class="gal"></div><div class="body">
+    <h2>${rank ? `<span class="rk" style="background:${col(p)}">#${rank}</span> ` : ""}${esc(p.name)}${p.new_from_rera ? '<span class="tag new">only in RERA</span>' : ""}${p.mine ? '<span class="tag mine">added by you</span>' : ""}</h2>
+    <div class="t">${esc([p.locality, statusOf(p), p.status_note].filter(Boolean).join(" · "))}</div>
+    <div class="acts">
+      ${fp.length ? `<button class="btn pri" id="fpBtn">📐 Floor plan${fp.length > 1 ? "s (" + fp.length + ")" : ""}</button>` : ""}
+      ${btn(p.floor_plan_pdf, "📐 Building plan (PDF)", !fp.length)}
+      ${btn(p.brochure, "📘 Brochure (PDF)", true)}
+      ${btn(p.layout_plan, "🗺 Layout plan (PDF)")}
+      ${btn(p.gmaps, "📍 Google Maps")}
+      ${p.lat ? btn(`https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lon}`, "🚗 Directions") : ""}
+      ${btn(p.sy_url, "Square Yards page")}
+      ${btn(p.link, "Listing")}
+    </div>
+    <table>
+      ${row("BHK", esc(bhkTxt(p)) + (p.bhk_source ? `<br><small>${esc(p.bhk_source)}</small>` : ""))}
+      ${row("3 BHK sizes", p.sizes_3bhk && p.sizes_3bhk.length ? p.sizes_3bhk.join(", ") + " sq ft" : "")}
+      ${row("All units", units)}
+      ${row("Size (sq ft)", p.sqft ? esc(p.sqft) : (p.size ? esc(p.size) : ""))}
+      ${row("RERA carpet", p.rera_carpet_sqft ? `${p.rera_carpet_sqft[0]}–${p.rera_carpet_sqft[1]} sq ft` : "")}
+      ${row("Price", p.price ? `<b>${priceTxt(p)}</b><br><small>${esc(p.price_how)}</small>` : "Not published — call")}
+      ${row("RERA declared", p.rera_price && p.price_how && !p.price_how.startsWith("RERA") ? `₹${p.rera_price[0]}–${p.rera_price[1]} L per unit` : "")}
+      ${row("Rate", p.psf ? `₹${p.psf.toLocaleString("en-IN")}/sq ft <small>(${esc(p.psf_from)})</small>` : "")}
+      ${row("Possession", esc(p.possession))}
+      ${row("Units", esc(p.inventory || p.units_total || ""))}
+      ${row("Floor", esc(p.floor))}
+      ${row("Contact", esc(p.contact))}
+      ${row("RERA", p.rera ? `<span style="font-size:11px">${esc(p.rera)}</span>` : "")}
+      ${row("RERA says", esc(p.rera_desc))}
+      ${row("Address", esc(p.address))}
+      ${row("ISKCON / Kataria", p.km_iskcon != null ? `${p.km_iskcon} km / ${p.km_kataria} km (straight)` : "")}
+      ${row("To Rajkot centre", p.km_city != null ? `${p.km_city} km · ${p.min_city} min` : "")}
+      ${row("To school", p.km_school != null ? `${p.km_school} km · ${p.min_school} min` : "")}
+      ${row("Note", esc(p.note))}
+    </table>
+    <div class="small">ID for updates: <code>${esc(p.id)}</code>. Photos and plans belong to Square Yards / the builder (RERA filings). Check everything with the builder before paying.</div>
+  </div>`;
+  $("det").classList.add("on"); $("det").scrollTop = 0;
+  $("det").querySelector(".x").onclick = () => $("det").classList.remove("on");
+  if (fp.length) $("fpBtn").onclick = () => { const save = cur.photos; cur = Object.assign({}, p, {photos:fp}); gi = 0; openLb(); cur = p; };
+  showImg();
+}
+
+const layer = L.layerGroup().addTo(map);
+function render() {
+  const by = $("sort").value, bk = $("bhk").value, st = $("status").value, hs = $("has").value, q = $("q").value.trim().toLowerCase();
+  const ps = P.filter(p => (!q || p.name.toLowerCase().includes(q))
+      && (bk === "all" || (bk === "3sure" ? sure3(p) : (has3(p) || !p.bhk || !p.bhk.length)))
+      && (!st || statusOf(p) === st)
+      && (!hs || (hs === "photo" ? photos(p).length : hs === "plan" ? (p.floor_plan_pdf || plans(p).length) : hs === "price" ? p.price : hs === "new" ? p.new_from_rera : p.mine)))
+    .sort((a, b) => by === "price" ? (a.price ? a.price[0] : 1e9) - (b.price ? b.price[0] : 1e9)
+      : by === "city" ? (a.km_city ?? 99) - (b.km_city ?? 99) : by === "school" ? (a.km_school ?? 99) - (b.km_school ?? 99) : (a.near ?? 99) - (b.near ?? 99));
+  layer.clearLayers(); $("list").innerHTML = "";
+  $("count").textContent = `${ps.length} shown`;
+  ps.forEach((p, i) => {
+    const r = i + 1;
+    if (p.lat != null) L.marker([p.lat, p.lon], {icon:L.divIcon({className:"", html:`<div class="spin${p.mine ? " mine" : ""}" style="background:${col(p)};width:26px;height:26px"><b>${r}</b></div>`, iconSize:[26,26], iconAnchor:[4,26]})})
+      .on("click", () => detail(p, r)).addTo(layer);
+    const right = by === "price" ? priceTxt(p) || "no price" : by === "city" ? `${p.km_city ?? "?"} km` : by === "school" ? `${p.km_school ?? "?"} km` : `${p.near ?? "?"} km`;
+    const icons = (photos(p).length ? "📷" : "") + (p.floor_plan_pdf || plans(p).length ? "📐" : "") + (p.brochure ? "📘" : "");
+    const li = document.createElement("li");
+    li.innerHTML = `<span class="rk" style="background:${col(p)}">${r}</span><span class="nm">${esc(p.name)}${p.new_from_rera ? '<span class="tag new">RERA</span>' : ""}${p.mine ? '<span class="tag mine">yours</span>' : ""}<br><small>${esc(bhkTxt(p))}${p.sizes_3bhk && p.sizes_3bhk.length ? " · " + p.sizes_3bhk.join("/") + " sq ft" : ""}${p.price && by !== "price" ? " · " + priceTxt(p) : ""} ${icons}</small></span><small>${right}</small>`;
+    li.onclick = () => { if (p.lat != null) map.setView([p.lat, p.lon], Math.max(map.getZoom(), 16)); detail(p, r); };
+    $("list").appendChild(li);
+  });
+  if (!ps.length) $("list").innerHTML = `<li><small>Nothing matches these filters.</small></li>`;
+}
+["sort", "bhk", "status", "has"].forEach(id => $(id).addEventListener("change", render));
+$("q").addEventListener("input", render);
+render();
+
+const pl = a => typeof a.price_lakh === "number" ? a.price_lakh : typeof a.price_lakh === "string" ? parseFloat(a.price_lakh) : 1e9;
+$("ads").innerHTML = [...D.ads].sort((a, b) => pl(a) - pl(b)).map(a => {
+  const pr = a.price_lakh == null ? "Call for price" : (pl(a) >= 100 ? `₹${(pl(a) / 100).toFixed(2)} Cr` : `₹${a.price_lakh} L`);
+  return `<div class="ad"><span class="pr">${pr}</span><b>${esc(a.title)}</b><div>${esc(a.sqft)}${a.sqft ? " sq ft" : ""}${a.detail ? " · " + esc(a.detail) : ""}</div>
+    <div class="m">${esc(a.by)}${a.posted ? " · posted " + esc(a.posted) : ""} · <a href="${esc(D.sources[a.src])}" target="_blank" rel="noopener">source</a></div></div>`;
+}).join("");
+$("tP").onclick = () => { $("tP").classList.add("on"); $("tA").classList.remove("on"); $("paneP").hidden = false; $("paneA").hidden = true; };
+$("tA").onclick = () => { $("tA").classList.add("on"); $("tP").classList.remove("on"); $("paneA").hidden = false; $("paneP").hidden = true; };
+$("toggle").onclick = () => { const c = $("panel").classList.toggle("closed"); $("toggle").textContent = c ? "+ Open" : "— Minimize"; };
+$("note").innerHTML = `Zone: Kalavad Road in Rajkot, dashed circles = ${D.zone.max_km_anchor} km around ISKCON Temple and Kataria Automobiles, ≤ ${D.zone.max_road_km_centre} km by road from the ST bus port.
+  Data: <a href="https://www.squareyards.com/projects-in-mota-mava-rajkot" target="_blank" rel="noopener">Square Yards</a> and
+  <a href="https://gujrera.gujarat.gov.in" target="_blank" rel="noopener">Gujarat RERA</a> (brochures, building plans, declared prices). "est." BHK = guessed from RERA average carpet area.
+  RERA declared prices are often below market. Road km/min: OSRM, car, no traffic. Tap a pin or a row for photos, plans and links.`;
+const pts = [...P.filter(p => p.lat != null).map(p => [p.lat, p.lon]), ...D.zone.anchors.map(a => D.refs[a])];
+map.fitBounds(pts, {padding:[30, 30]});
+</script>
+</body>
+</html>
