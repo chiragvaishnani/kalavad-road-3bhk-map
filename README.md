@@ -2,7 +2,7 @@
 
 **Site: https://chiragvaishnani.github.io/kalavad-road-3bhk-map/**
 
-Flats and projects on Kalavad Road, Rajkot (newest first; by default only those up to 5 years old or still being built), within 2 km of ISKCON Temple or Kataria Automobiles (and at most 11 km by road
+Flats and projects on Kalavad Road, Rajkot (newest first; only projects up to 5 years old or still being built), within 2 km of ISKCON Temple or Kataria Automobiles (and at most 11 km by road
 from the ST bus port). Tap a pin or a list row for photos, floor plans / building plan, brochure, layout plan, price, RERA
 details, Google Maps and directions.
 

@@ -27,6 +27,11 @@ Claude mobile app ("add this flat…", "update the price of …", "hide …"). D
 
 Do not put phone numbers or personal details of sellers on the site unless the owner explicitly asks, because the site is public.
 
+- **BHK checked in a brochure / plan**: add `"<id>": {"bhk": [3], "source": "brochure p.4: 3 bedrooms"}` to
+  `data/bhk_verified.json` (overrides the estimate).
+- The site only shows projects up to `zone.max_age_years` (5) years old, or still being built (owner's rule). Owner-added
+  properties are always shown; give them `built` (year) so their age is right.
+
 ## Other files
 - `data/listings.json`: reference points (school, Rajkot centre, ISKCON Temple, Kataria Automobiles), zone limits, priced ads.
 - `scripts/fetch_rera.py`, `scripts/fetch_squareyards.py`: refresh the source data (the Action runs them every Monday, and on
