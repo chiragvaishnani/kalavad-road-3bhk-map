@@ -131,8 +131,8 @@ for p in props:
     elif p.get("psf") and p["sizes_3bhk"]:
         p["price"] = [round(p["psf"] * min(p["sizes_3bhk"]) / 1e5, 1), round(p["psf"] * max(p["sizes_3bhk"]) / 1e5, 1)]
         p["price_how"] = f"estimate: Rs {p['psf']:,}/sq ft ({p['psf_from']}) x 3 BHK size"
-    elif p.get("rera_price"):
-        p["price"], p["price_how"] = p["rera_price"], "RERA declared cost per unit (all unit types)"
+    elif p.get("rera_price") and p["rera_price"][1] <= 3 * p["rera_price"][0]:  # a wide range mixes shops/sizes: card only
+        p["price"], p["price_how"] = p["rera_price"], "RERA declared cost per unit (all unit types; often below market)"
     if p.get("lat") is not None:
         da = {a: round(km((p["lat"], p["lon"]), refs[a]), 2) for a in zone["anchors"]}
         p["km_iskcon"], p["km_kataria"] = da["ISKCON Temple"], da["Kataria Automobiles"]

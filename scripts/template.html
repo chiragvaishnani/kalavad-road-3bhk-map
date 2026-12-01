@@ -67,6 +67,7 @@
   #det table { border-collapse:collapse; width:100%; font-size:13px; }
   #det td { padding:3px 6px 3px 0; vertical-align:top; border-top:1px solid var(--line); }
   #det td:first-child { color:var(--muted); white-space:nowrap; width:1%; }
+  #det { overflow-x:hidden; } #det td { overflow-wrap:anywhere; } #det table { table-layout:fixed; } #det td:first-child { width:96px; overflow-wrap:normal; white-space:normal; }
   #det .acts { display:flex; flex-wrap:wrap; gap:6px; margin:10px 0 4px; }
   #det .small { font-size:11px; color:var(--muted); margin-top:8px; }
   #lb { position:fixed; inset:0; z-index:2000; background:#000e; display:none; align-items:center; justify-content:center; }
@@ -91,7 +92,7 @@
     <input type="search" id="q" placeholder="Search a name…" autocomplete="off">
     <label class="row">Sort <select id="sort">
       <option value="near">Nearest to ISKCON / Kataria</option>
-      <option value="price">Price, low to high</option>
+      <option value="price">Price, low to high (market prices first)</option>
       <option value="city">Drive to Rajkot centre</option>
       <option value="school">Drive to school (Mota Vadala)</option>
     </select></label>
@@ -125,7 +126,9 @@ const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;
 const statusOf = p => p.kind === "resale" ? "Resale" : (COL[p.status] ? p.status : "Under construction");
 const col = p => COL[statusOf(p)];
 const lakhTxt = v => v >= 100 ? `₹${(v / 100).toFixed(2)} Cr` : `₹${v} L`;
-const priceTxt = p => p.price ? (p.price[0] === p.price[1] ? lakhTxt(p.price[0]) : `${lakhTxt(p.price[0])} – ${lakhTxt(p.price[1])}`) : "";
+const isDecl = p => (p.price_how || "").startsWith("RERA");
+const priceTxt = p => p.price ? (isDecl(p) ? "RERA declared " : "") + (p.price[0] === p.price[1] ? lakhTxt(p.price[0]) : `${lakhTxt(p.price[0])} – ${lakhTxt(p.price[1])}`) : "";
+const priceKey = p => p.price ? (isDecl(p) ? 1e6 : 0) + p.price[0] : 2e9;
 const bhkTxt = p => p.bhk && p.bhk.length ? p.bhk.join(", ") + " BHK" + ((p.bhk_source || "").startsWith("estimate") ? " (est.)" : "") : "BHK not known";
 const has3 = p => p.bhk && p.bhk.includes(3);
 const sure3 = p => has3(p) && !(p.bhk_source || "").startsWith("estimate");
@@ -188,7 +191,7 @@ function detail(p, rank) {
       ${row("Size (sq ft)", p.sqft ? esc(p.sqft) : (p.size ? esc(p.size) : ""))}
       ${row("RERA carpet", p.rera_carpet_sqft ? `${p.rera_carpet_sqft[0]}–${p.rera_carpet_sqft[1]} sq ft` : "")}
       ${row("Price", p.price ? `<b>${priceTxt(p)}</b><br><small>${esc(p.price_how)}</small>` : "Not published — call")}
-      ${row("RERA declared", p.rera_price && p.price_how && !p.price_how.startsWith("RERA") ? `₹${p.rera_price[0]}–${p.rera_price[1]} L per unit` : "")}
+      ${row("RERA declared", p.rera_price && !(p.price_how || "").startsWith("RERA") ? `₹${p.rera_price[0]}–${p.rera_price[1]} L per unit` : "")}
       ${row("Rate", p.psf ? `₹${p.psf.toLocaleString("en-IN")}/sq ft <small>(${esc(p.psf_from)})</small>` : "")}
       ${row("Possession", esc(p.possession))}
       ${row("Units", esc(p.inventory || p.units_total || ""))}
@@ -217,7 +220,7 @@ function render() {
       && (bk === "all" || (bk === "3sure" ? sure3(p) : (has3(p) || !p.bhk || !p.bhk.length)))
       && (!st || statusOf(p) === st)
       && (!hs || (hs === "photo" ? photos(p).length : hs === "plan" ? (p.floor_plan_pdf || plans(p).length) : hs === "price" ? p.price : hs === "new" ? p.new_from_rera : p.mine)))
-    .sort((a, b) => by === "price" ? (a.price ? a.price[0] : 1e9) - (b.price ? b.price[0] : 1e9)
+    .sort((a, b) => by === "price" ? priceKey(a) - priceKey(b)
       : by === "city" ? (a.km_city ?? 99) - (b.km_city ?? 99) : by === "school" ? (a.km_school ?? 99) - (b.km_school ?? 99) : (a.near ?? 99) - (b.near ?? 99));
   layer.clearLayers(); $("list").innerHTML = "";
   $("count").textContent = `${ps.length} shown`;
@@ -250,7 +253,7 @@ $("toggle").onclick = () => { const c = $("panel").classList.toggle("closed"); $
 $("note").innerHTML = `Zone: Kalavad Road in Rajkot, dashed circles = ${D.zone.max_km_anchor} km around ISKCON Temple and Kataria Automobiles, ≤ ${D.zone.max_road_km_centre} km by road from the ST bus port.
   Data: <a href="https://www.squareyards.com/projects-in-mota-mava-rajkot" target="_blank" rel="noopener">Square Yards</a> and
   <a href="https://gujrera.gujarat.gov.in" target="_blank" rel="noopener">Gujarat RERA</a> (brochures, building plans, declared prices). "est." BHK = guessed from RERA average carpet area.
-  RERA declared prices are often below market. Road km/min: OSRM, car, no traffic. Tap a pin or a row for photos, plans and links.`;
+  RERA declared costs are usually far below market, so they are labelled and sorted after real prices. Road km/min: OSRM, car, no traffic. Tap a pin or a row for photos, plans and links.`;
 const pts = [...P.filter(p => p.lat != null).map(p => [p.lat, p.lon]), ...D.zone.anchors.map(a => D.refs[a])];
 map.fitBounds(pts, {padding:[30, 30]});
 </script>
