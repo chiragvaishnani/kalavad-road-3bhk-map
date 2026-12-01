@@ -160,6 +160,7 @@
   ],
   "max_km_anchor": 2.0,
   "max_road_km_centre": 11.0,
-  "exclude_name": "PMAY|EWS|LIG|West Zone Package|Affordable House|Ruda Tp|Construction Of"
+  "exclude_name": "PMAY|EWS|LIG|West Zone Package|Affordable House|Ruda Tp|Construction Of",
+  "max_age_years": 5
  }
 }

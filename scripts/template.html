@@ -116,8 +116,6 @@
       <option value="0">Under construction only</option>
       <option value="3">Up to 3 years old</option>
       <option value="5" selected>Up to 5 years old</option>
-      <option value="10">Up to 10 years old</option>
-      <option value="99">Any age (incl. unknown)</option>
     </select></label>
     <label class="row">Status <select id="status"><option value="">Any status</option></select></label>
     <label class="row">Has <select id="has">
@@ -241,6 +239,9 @@ function detail(p, rank) {
       ${row("Age", `<b>${esc(ageTxt(p))}</b><br><small>${esc(p.done_how)}</small>`)}
       ${row("Possession", esc(p.possession))}
       ${row("Units", esc(p.inventory || p.units_total || ""))}
+      ${row("Flat sizes (RERA)", p.flat_sizes_sqft && p.flat_sizes_sqft.length ? p.flat_sizes_sqft.map(x => x.toLocaleString("en-IN")).join(", ") + " sq ft carpet" : "")}
+      ${row("Booked", p.flats_filed ? `${p.flats_booked} of ${p.flats_filed} flats booked (RERA filing)` : "")}
+      ${row("Type", esc(p.home_type))}
       ${row("Floor", esc(p.floor))}
       ${row("Contact", esc(p.contact))}
       ${row("RERA", p.rera ? `<span style="font-size:11px">${esc(p.rera)}</span>` : "")}
@@ -303,7 +304,7 @@ $("toggle").onclick = () => { const c = $("panel").classList.toggle("closed"); $
 $("note").innerHTML = `Zone: Kalavad Road in Rajkot, dashed circles = ${D.zone.max_km_anchor} km around ISKCON Temple and Kataria Automobiles, ≤ ${D.zone.max_road_km_centre} km by road from the ST bus port.
   Data: <a href="https://www.squareyards.com/projects-in-mota-mava-rajkot" target="_blank" rel="noopener">Square Yards</a> and
   <a href="https://gujrera.gujarat.gov.in" target="_blank" rel="noopener">Gujarat RERA</a> (brochures, building plans, declared prices). "est." BHK = guessed from RERA average carpet area.
-  RERA declared costs are usually far below market, so they are labelled and sorted after real prices. Road km/min: OSRM, car, no traffic. Age = years since the RERA completion date (or about 3 years after RERA registration); no RERA number usually means built before 2017. Tap a pin or a row for photos, plans and links.`;
+  RERA declared costs are usually far below market, so they are labelled and sorted after real prices. Road km/min: OSRM, car, no traffic. Only projects up to ${D.zone.max_age_years} years old (or still being built) are included. Age = years since the RERA completion date (or about 3 years after RERA registration); no RERA number usually means built before 2017. Tap a pin or a row for photos, plans and links.`;
 const pts = [...P.filter(p => p.lat != null).map(p => [p.lat, p.lon]), ...D.zone.anchors.map(a => D.refs[a])];
 map.fitBounds(pts, {padding:[30, 30]});
 </script>

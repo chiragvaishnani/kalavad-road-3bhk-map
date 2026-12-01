@@ -46,6 +46,7 @@ def date(s):
 sy = (L("data/squareyards.json", {}) or {}).get("projects", [])
 rera = (L("data/rera.json", {}) or {}).get("projects", [])
 manual = L("data/manual.json", {"add": [], "update": {}, "hide": []})
+verified = L("data/bhk_verified.json", {})  # BHK checked by hand in brochures / plans: {"<id>": {"bhk": [3, 4], "source": "..."}}
 by_key = {rera_key(r["rera"]): r for r in rera if rera_key(r["rera"])}
 used = set()
 
@@ -54,6 +55,11 @@ def from_rera(r, p):
     end = date(r.get("end"))
     p.update(rera=r["rera"], rera_id=r["rera_id"], rera_desc=r["description"], address=r["address"], possession=r.get("end") or "",
              rera_status=r.get("rera_status"), brochure=r.get("brochure"), floor_plan_pdf=r.get("floor_plan"), layout_plan=r.get("layout_plan"))
+    if r.get("bungalows"):
+        p["home_type"] = "Bungalows / villas"
+    if r.get("flats_filed"):
+        p["flats_filed"], p["flats_booked"] = r["flats_filed"], r["flats_booked"]
+        p["flat_sizes_sqft"] = sorted({round(float(k) * SQM) for k in (r.get("flat_sizes_sqm") or {})})
     if r.get("photo"):
         p["photos"] = p.get("photos", []) + [r["photo"]]
     if r.get("cost_min"):
@@ -102,6 +108,10 @@ if zone.get("exclude_name"):
     props = [p for p in props if not re.search(zone["exclude_name"], p["name"] + " " + (p.get("rera_desc") or ""), re.I)]
 hide = set(manual.get("hide") or [])
 props = [p for p in props if p["id"] not in hide]
+for p in props:
+    v = verified.get(p["id"])
+    if v:
+        p["bhk"], p["bhk_source"] = v["bhk"], v["source"]
 for pid, ch in (manual.get("update") or {}).items():
     for p in props:
         if p["id"] == pid:
@@ -149,6 +159,24 @@ def price_list(p):
                 rows.append({"type": u["type"], "sqft": u["sqft"], "lakh": v, "how": "published (Square Yards)"})
             elif rate:
                 rows.append({"type": u["type"], "sqft": u["sqft"], "lakh": round(rate * u["sqft"] / 1e5, 1), "how": f"estimate at Rs {rate:,}/sq ft"})
+    if not rows and p.get("flat_sizes_sqft") and rate:  # every distinct flat size filed with RERA (sizes within 3% merged)
+        groups = []
+        for c in sorted(p["flat_sizes_sqft"]):
+            if c < 350:
+                continue
+            if groups and c <= groups[-1][0] * 1.03:
+                groups[-1].append(c)
+            else:
+                groups.append([c])
+        vb = verified.get(p["id"], {}).get("bhk")
+        for g in groups[:8]:
+            c = round(sum(g) / len(g)); sqm = c / SQM
+            bk = [1] if sqm < 35 else [2] if sqm < 58 else [3] if sqm < 120 else [3, 4] if sqm < 150 else [4]
+            if vb and len(groups) == len(vb):
+                bk = [vb[groups.index(g)]]
+            sb = round(c * LOAD)
+            rows.append({"type": "/".join(map(str, bk)) + " BHK", "sqft": sb, "carpet": c, "lakh": round(rate * sb / 1e5, 1),
+                         "how": f"estimate: carpet {c} sq ft x {LOAD} = {sb} super built-up, at Rs {rate:,}/sq ft"})
     if not rows and (p.get("rera_avg_flat_carpet_sqft") or p.get("rera_carpet_sqft")) and rate:
         lo, hi = p.get("rera_carpet_sqft") or (None, None)
         avg = p.get("rera_avg_flat_carpet_sqft")
@@ -250,6 +278,9 @@ for p in props:
         p["km_school"], p["min_school"] = cache[key(p) + "|" + SCHOOL]
         p["km_city"], p["min_city"] = cache[key(p) + "|" + CITY]
     in_zone = p.get("near") is not None and p["near"] <= zone["max_km_anchor"] and p.get("km_city", 0) <= zone["max_road_km_centre"]
+    max_age = zone.get("max_age_years")
+    if max_age is not None and not p.get("mine") and (p.get("age") is None or p["age"] > max_age):
+        in_zone = False  # too old (or age unknown: no RERA number, so most likely built before 2017)
     (out if in_zone or p.get("mine") else dropped).append(p)
 out.sort(key=lambda r: (r.get("done") or "0000"), reverse=True)  # newest first
 for i, r in enumerate(out, 1):

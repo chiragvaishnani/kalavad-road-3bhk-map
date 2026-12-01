@@ -27,6 +27,12 @@
      "carpet_sqm": 251.16
     }
    ],
+   "flat_sizes_sqm": {
+    "251": 26
+   },
+   "flats_filed": 26,
+   "flats_booked": 10,
+   "bungalows": false,
    "carpet_sqm_min": 251.16,
    "carpet_sqm_max": 251.16,
    "units_total": 26,
@@ -53,7 +59,7 @@
    "bhk": [
     4
    ],
-   "bhk_how": "estimated from average carpet 268 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (66 x 268 sq m, 4 x 273 sq m)",
    "inventory": [
     {
      "type": "Flat",
@@ -62,6 +68,13 @@
      "carpet_sqm": 18755.1
     }
    ],
+   "flat_sizes_sqm": {
+    "268": 66,
+    "273": 4
+   },
+   "flats_filed": 70,
+   "flats_booked": 11,
+   "bungalows": false,
    "carpet_sqm_min": 267.61,
    "carpet_sqm_max": 273.21,
    "units_total": 70,
@@ -88,7 +101,7 @@
    "bhk": [
     4
    ],
-   "bhk_how": "estimated from average carpet 337 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (24 x 337 sq m)",
    "inventory": [
     {
      "type": "Residential flats",
@@ -97,6 +110,12 @@
      "carpet_sqm": 8088.0
     }
    ],
+   "flat_sizes_sqm": {
+    "337": 24
+   },
+   "flats_filed": 24,
+   "flats_booked": 10,
+   "bungalows": false,
    "carpet_sqm_min": 337.0,
    "carpet_sqm_max": 337.0,
    "units_total": 24,
@@ -121,9 +140,10 @@
    "end": "30-06-2023",
    "rera_status": "New",
    "bhk": [
+    3,
     4
    ],
-   "bhk_how": "estimated from average carpet 151 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (26 x 135 sq m, 26 x 166 sq m)",
    "inventory": [
     {
      "type": "Residential",
@@ -132,6 +152,13 @@
      "carpet_sqm": 7832.24
     }
    ],
+   "flat_sizes_sqm": {
+    "135": 26,
+    "166": 26
+   },
+   "flats_filed": 52,
+   "flats_booked": 46,
+   "bungalows": false,
    "carpet_sqm_min": 134.93,
    "carpet_sqm_max": 166.31,
    "units_total": 52,
@@ -158,7 +185,7 @@
    "bhk": [
     3
    ],
-   "bhk_how": "estimated from average carpet 63 sq m",
+   "bhk_how": "estimated from RERA flat sizes (192 x 62 sq m)",
    "inventory": [
     {
      "type": "Flats and Shops",
@@ -167,6 +194,12 @@
      "carpet_sqm": 12803.74
     }
    ],
+   "flat_sizes_sqm": {
+    "62": 192
+   },
+   "flats_filed": 192,
+   "flats_booked": 173,
+   "bungalows": false,
    "carpet_sqm_min": 16.07,
    "carpet_sqm_max": 62.1,
    "units_total": 204,
@@ -208,6 +241,12 @@
      "carpet_sqm": 4116.64
     }
    ],
+   "flat_sizes_sqm": {
+    "47": 88
+   },
+   "flats_filed": 88,
+   "flats_booked": 10,
+   "bungalows": false,
    "carpet_sqm_min": 12.56,
    "carpet_sqm_max": 236.9,
    "units_total": 133,
@@ -234,7 +273,7 @@
    "bhk": [
     4
    ],
-   "bhk_how": "estimated from average carpet 241 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (34 x 233 sq m, 2 x 380 sq m)",
    "inventory": [
     {
      "type": "Flat",
@@ -243,6 +282,13 @@
      "carpet_sqm": 8682.36
     }
    ],
+   "flat_sizes_sqm": {
+    "233": 34,
+    "380": 2
+   },
+   "flats_filed": 36,
+   "flats_booked": 23,
+   "bungalows": false,
    "carpet_sqm_min": 233.02,
    "carpet_sqm_max": 379.84,
    "units_total": 36,
@@ -269,7 +315,7 @@
    "bhk": [
     4
    ],
-   "bhk_how": "estimated from average carpet 254 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (52 x 246 sq m, 4 x 352 sq m)",
    "inventory": [
     {
      "type": "Flat",
@@ -278,6 +324,13 @@
      "carpet_sqm": 14207.72
     }
    ],
+   "flat_sizes_sqm": {
+    "246": 52,
+    "352": 4
+   },
+   "flats_filed": 56,
+   "flats_booked": 26,
+   "bungalows": false,
    "carpet_sqm_min": 246.15,
    "carpet_sqm_max": 351.98,
    "units_total": 56,
@@ -287,6 +340,151 @@
    "brochure": "https://gujrera.gujarat.gov.in/vdms/download/JXR3UJCH05BY9CDPCXEFSYRJS70CANL1U6UE48IXUD6XR2S0P9",
    "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/4JSVRCI2G6F1MBXQV8OKVH2TZO5RK8HBCMR38M2JS5A5K7T5UU",
    "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/XQX22Q5Y484S06IFRVWPUKYQIR59A86QA404X8XVUAKWTF1KD4"
+  },
+  {
+   "rera_id": 21868,
+   "name": "The Presidential",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/RAA13393/250424/311229",
+   "lat": 22.273624,
+   "lon": 70.748833,
+   "near_km": 0.53,
+   "type": "Residential/Group Housing",
+   "description": "residential project having 48 units",
+   "address": "",
+   "start": "09-02-2024",
+   "end": "30-04-2030",
+   "rera_status": "New",
+   "bhk": [
+    3,
+    4
+   ],
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (2 x 105 sq m, 2 x 172 sq m, 40 x 204 sq m, 1 x 209 sq m, 1 x 210 sq m, 2 x 211 sq m)",
+   "inventory": [
+    {
+     "type": "Flat",
+     "count": 48,
+     "booked": 0,
+     "carpet_sqm": 9536.69
+    }
+   ],
+   "flat_sizes_sqm": {
+    "210": 1,
+    "211": 2,
+    "204": 40,
+    "172": 2,
+    "105": 2,
+    "209": 1
+   },
+   "flats_filed": 48,
+   "flats_booked": 14,
+   "bungalows": false,
+   "carpet_sqm_min": 105.3,
+   "carpet_sqm_max": 211.18,
+   "units_total": 48,
+   "cost_min": 9300000.0,
+   "cost_max": 13800000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/3QaPAGWq06BGhLXaW8qVTPGzX3LzlEkEMlAkhgkgx5zJ08BRHPobnXZaYMwyd6eiCiBBBCCnLdfyi83DD9h",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/P6PPtFWp86g1h8XaW6qRJPj8Xa0zRbkiPlCZhLjga5zJS8hRHPqbSUZXnMbyd6oiLBBRBCCfLHeyo83DK9p",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/45PPtEWoy6yGhL7aC9qW2Pk8Xa9zNdk8plaBhYjgavzKo83CHyrbTPZUnMbGdEliMtBQBCCgLGeyor3RC9o",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/P3zPgGWq06B0h9XaW7qUsPHUXgqzmdk8MlQYhGJgldzLk88DHa0W3yX6HMLgdbeipMBQicknA6g0a96CCYq0TiWX9Mq4"
+  },
+  {
+   "rera_id": 13793,
+   "name": "Golden City",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/MAA09960/230322",
+   "lat": 22.266511,
+   "lon": 70.742115,
+   "near_km": 0.53,
+   "type": "Mixed Development",
+   "description": "PROJECT COMPARISE WITH 62 RESIDENTIAL FLATE AND 16 SHOP AT PLOT NO 27 TO 30 OPP NACHIKETA SCHOOL NR JIVRAJ PARK RAJKOT",
+   "address": "SURVEY NO.248/P, PLOT NO.27 TO 30 OPP NACHIKETA SCHOOL, NEAR JIVRAJ PARK",
+   "start": "31-12-2021",
+   "end": "31-12-2023",
+   "rera_status": "New",
+   "bhk": [
+    1
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "62 1-BHK FLATE AND 16 SHOP",
+     "count": 78,
+     "booked": null,
+     "carpet_sqm": 1445.26
+    }
+   ],
+   "flat_sizes_sqm": {
+    "21": 42,
+    "22": 18,
+    "24": 2
+   },
+   "flats_filed": 62,
+   "flats_booked": 36,
+   "bungalows": false,
+   "carpet_sqm_min": 6.15,
+   "carpet_sqm_max": 24.3,
+   "units_total": 78,
+   "cost_min": 600000.0,
+   "cost_max": 1000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/3WL6FXR4VDAOU1M214PWW9PDJJPI12L1MCDRIEPJH2SBIOP1IC",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/7F0YZ4TFW7PSBECXUTI0PG8PLGCQMX17ET9N43CE9P9ZPKIP42",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/AX1LJG672DIRHH4UF4H0UW22WHSTVVS893L2WLNFK0IWX7SSRV",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/FTRX0W8L4T9LBX91CL07MSFUCH8A81CJON4S9OBKDRZ2Q4GMUY"
+  },
+  {
+   "rera_id": 19082,
+   "name": "9Th Avenue",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/MAA12113/070723",
+   "lat": 22.274461,
+   "lon": 70.735308,
+   "near_km": 0.54,
+   "type": "Mixed Development",
+   "description": "PROJECT COMPARISED WITH TOTAL 564 UNITS( 234 2BHK AND 270 3BHK FLATS AND 60 FLATS) SITUATED AT Plot No. Single Unit-3 with Common Plot, FP No. 247/P, 150 Feet Ring Road, Near Nanavati Chowk, B/h Sterling Hospital, Rajkot -360005",
+   "address": "Plot No. Single Unit-3 with Common Plot, FP No. 247/P, 150 Feet Ring Road,Near Nanavati Chowk, B/h Sterling Hospital",
+   "start": "13-04-2023",
+   "end": "31-03-2026",
+   "rera_status": "New",
+   "bhk": [
+    2,
+    3
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "2BHK-234 FLATS AND 3BHK-270 FLATS AND SHOP-60",
+     "count": 564,
+     "booked": null,
+     "carpet_sqm": 27969.55
+    }
+   ],
+   "flat_sizes_sqm": {
+    "57": 63,
+    "58": 45,
+    "59": 27,
+    "52": 99,
+    "56": 27,
+    "53": 36,
+    "55": 54,
+    "43": 18,
+    "45": 18,
+    "49": 63,
+    "50": 9,
+    "47": 18,
+    "48": 18,
+    "46": 9
+   },
+   "flats_filed": 504,
+   "flats_booked": 480,
+   "bungalows": false,
+   "carpet_sqm_min": 7.54,
+   "carpet_sqm_max": 59.12,
+   "units_total": 564,
+   "cost_min": 785000.0,
+   "cost_max": 3400000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/TI1IHN9COT4BSIZVZJH3JK3TVA0IE2FWDRN9DISGB06RR9IXDQ",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/A5CXJKVAGM4667VDGMI2A7NCXA5SY9J08JATYJLFEU0QZSAICK",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/KOFFQ8ACPPXVP5W1UKF3CZHN3O9TRAOHYO3URDTWIBPSKW0GNM",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/R45NNY88SQ02D5MFQ9JCVSBX95OLDBOO2ZSW94C3NHYP7HIVIE"
   },
   {
    "rera_id": 8510,
@@ -304,7 +502,7 @@
    "bhk": [
     2
    ],
-   "bhk_how": "estimated from average carpet 40 sq m",
+   "bhk_how": "estimated from RERA flat sizes (350 x 40 sq m)",
    "inventory": [
     {
      "type": "Residential",
@@ -313,6 +511,12 @@
      "carpet_sqm": 13849.5
     }
    ],
+   "flat_sizes_sqm": {
+    "40": 350
+   },
+   "flats_filed": 350,
+   "flats_booked": 350,
+   "bungalows": false,
    "carpet_sqm_min": 39.57,
    "carpet_sqm_max": 39.57,
    "units_total": 350,
@@ -337,9 +541,9 @@
    "end": "31-12-2020",
    "rera_status": "Ongoing",
    "bhk": [
-    1
+    4
    ],
-   "bhk_how": "estimated from average carpet 4 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (2 x 4729 sq m)",
    "inventory": [
     {
      "type": "Residential flat",
@@ -348,6 +552,12 @@
      "carpet_sqm": 197.05
     }
    ],
+   "flat_sizes_sqm": {
+    "4729": 2
+   },
+   "flats_filed": 2,
+   "flats_booked": 2,
+   "bungalows": false,
    "carpet_sqm_min": 4729.2,
    "carpet_sqm_max": 4729.2,
    "units_total": 2,
@@ -374,7 +584,7 @@
    "bhk": [
     4
    ],
-   "bhk_how": "estimated from average carpet 346 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (13 x 346 sq m)",
    "inventory": [
     {
      "type": "RESIDENTIAL",
@@ -383,6 +593,12 @@
      "carpet_sqm": 4493.45
     }
    ],
+   "flat_sizes_sqm": {
+    "346": 13
+   },
+   "flats_filed": 13,
+   "flats_booked": 11,
+   "bungalows": false,
    "carpet_sqm_min": 345.65,
    "carpet_sqm_max": 345.65,
    "units_total": 13,
@@ -409,7 +625,7 @@
    "bhk": [
     2
    ],
-   "bhk_how": "estimated from average carpet 40 sq m",
+   "bhk_how": "estimated from RERA flat sizes (280 x 40 sq m)",
    "inventory": [
     {
      "type": "Residential",
@@ -418,6 +634,12 @@
      "carpet_sqm": 11079.6
     }
    ],
+   "flat_sizes_sqm": {
+    "40": 280
+   },
+   "flats_filed": 280,
+   "flats_booked": 280,
+   "bungalows": false,
    "carpet_sqm_min": 39.57,
    "carpet_sqm_max": 39.57,
    "units_total": 280,
@@ -444,7 +666,7 @@
    "bhk": [
     3
    ],
-   "bhk_how": "estimated from average carpet 83 sq m",
+   "bhk_how": "estimated from RERA flat sizes (2 x 70 sq m, 1 x 74 sq m, 1 x 75 sq m, 10 x 77 sq m, 1 x 78 sq m, 1 x 93 sq m)",
    "inventory": [
     {
      "type": "Bungalow",
@@ -453,6 +675,21 @@
      "carpet_sqm": 1910.61
     }
    ],
+   "flat_sizes_sqm": {
+    "74": 1,
+    "100": 2,
+    "98": 1,
+    "93": 1,
+    "96": 3,
+    "77": 10,
+    "78": 1,
+    "70": 2,
+    "97": 1,
+    "75": 1
+   },
+   "flats_filed": 23,
+   "flats_booked": 0,
+   "bungalows": true,
    "carpet_sqm_min": 69.78,
    "carpet_sqm_max": 100.44,
    "units_total": 23,
@@ -479,7 +716,7 @@
    "bhk": [
     4
    ],
-   "bhk_how": "estimated from average carpet 259 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (24 x 259 sq m)",
    "inventory": [
     {
      "type": "Flat",
@@ -494,6 +731,12 @@
      "carpet_sqm": 734.73
     }
    ],
+   "flat_sizes_sqm": {
+    "259": 24
+   },
+   "flats_filed": 24,
+   "flats_booked": 12,
+   "bungalows": false,
    "carpet_sqm_min": 74.84,
    "carpet_sqm_max": 259.36,
    "units_total": 31,
@@ -503,6 +746,48 @@
    "brochure": "https://gujrera.gujarat.gov.in/vdms/download/P2DPCCWmx60Dhm7aCuq03PVUXg0zRjkY0lPPhZugA7zDSrwa2baWJXXrXMxAdpjiWlzrthYhAfzyS36KV9oWsPXXS",
    "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/3lPPtDWn86g0h93a2YqbRPpaX09zNdk8plBDhFXgywzEorA9K6obSyXfIM9LdjkiodPktCZnAwg0dq6K",
    "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/3SPPtEWoy6yDhm1aHYqb3PVUXg0zRbkiplBYhbKgx7zDkrBR2y9W3HXqHMHAdpeiCDzZghKgAHAyIr6RH9tWsPVX2"
+  },
+  {
+   "rera_id": 18816,
+   "name": "Copper Corner",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/MAA11759/120523",
+   "lat": 22.274923,
+   "lon": 70.735265,
+   "near_km": 0.59,
+   "type": "Mixed Development",
+   "description": "2 BHK FLATS AND SHOPS",
+   "address": "COPPER CORNER, BHAGAVATI PARA MAIN ROAD,UNDER 150 FEET RING ROAD, RAJKOT",
+   "start": "31-12-2022",
+   "end": "30-04-2028",
+   "rera_status": "New",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "SHOPS AND FLATS",
+     "count": 49,
+     "booked": null,
+     "carpet_sqm": 2119.51
+    }
+   ],
+   "flat_sizes_sqm": {
+    "54": 21,
+    "53": 14
+   },
+   "flats_filed": 35,
+   "flats_booked": 12,
+   "bungalows": false,
+   "carpet_sqm_min": 13.23,
+   "carpet_sqm_max": 54.41,
+   "units_total": 49,
+   "cost_min": 900000.0,
+   "cost_max": 1800000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/8P8OY2A58FG4X0JIG1ILSQRKIX8MAJ3PAHNA4A48VOIJRO6FIX",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/VX3JPWV110FCX9J5HAU5IFZ0BGWOUA605G0ZPXTISTEW4PHYJQ",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/KOOSV35UDWUAVDRK7I53TI8OVS6MJ8T6SEHT9K88ANX6RXM244",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/OKUYE9G92JX9MNBRB11H0B6GBHFK7GTEOC1E29G3F7W9QRON33"
   },
   {
    "rera_id": 2077,
@@ -529,6 +814,16 @@
      "carpet_sqm": 179.05
     }
    ],
+   "flat_sizes_sqm": {
+    "179": 130,
+    "184": 26,
+    "131": 44,
+    "205": 4,
+    "200": 26
+   },
+   "flats_filed": 230,
+   "flats_booked": 144,
+   "bungalows": false,
    "carpet_sqm_min": 130.77,
    "carpet_sqm_max": 204.71,
    "units_total": 230,
@@ -565,6 +860,16 @@
      "carpet_sqm": 68964.47
     }
    ],
+   "flat_sizes_sqm": {
+    "544": 18,
+    "935": 2,
+    "464": 22,
+    "249": 100,
+    "192": 100
+   },
+   "flats_filed": 242,
+   "flats_booked": 211,
+   "bungalows": false,
    "carpet_sqm_min": 28.5,
    "carpet_sqm_max": 935.09,
    "units_total": 301,
@@ -574,6 +879,48 @@
    "brochure": "https://gujrera.gujarat.gov.in/vdms/download/KPA17WCEF64DV3B2DQRTPMEJN7HZ0OZW2T6E0GOAGFE123A51P",
    "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/R94B0AJCYPE49C9IJRLOBOLXUPU0W95JMAD3K2UCJABF5HNITK",
    "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/HZISAR4K184I4EMFO625RMMU95XAIS7C9BFZCW0LJ3G19YDCVI"
+  },
+  {
+   "rera_id": 9750,
+   "name": "Heer Flats",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA06916/180320",
+   "lat": 22.275784,
+   "lon": 70.746972,
+   "near_km": 0.63,
+   "type": "Residential/Group Housing",
+   "description": "1 BHK FLATS",
+   "address": "AMBIKA TOWNSHIP, JIVRAJ PARK, OPP. ANMOL APARTMENTNEAR SAMNVAY APARTMENT, KALAWAD ROAD, RAJKOT",
+   "start": "18-12-2018",
+   "end": "30-09-2023",
+   "rera_status": "New",
+   "bhk": [
+    1
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "20",
+     "count": 20,
+     "booked": null,
+     "carpet_sqm": 603.1
+    }
+   ],
+   "flat_sizes_sqm": {
+    "31": 10,
+    "29": 10
+   },
+   "flats_filed": 20,
+   "flats_booked": 0,
+   "bungalows": false,
+   "carpet_sqm_min": 29.42,
+   "carpet_sqm_max": 30.89,
+   "units_total": 20,
+   "cost_min": 1300000.0,
+   "cost_max": 1400000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/4SXVW5TMTKZX9K3BPI5YP5W32RU1R02W9COCPDMP2FVMBQT7K5",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/I5OAO7KVJFFLR3QX6O54SQWFB2EUSA5PZBMVL0ZRZEXTM5E1Z3",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/SBEEXL99LIV8TLSNMO4ZD43UCS36EM1RVW0XZKTPD3V6RWVO5V",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/Q0NZJKDN4HKLVMBRGDV2T9EAWGLKHAWK55EM0L8D0D8COWCLMD"
   },
   {
    "rera_id": 14676,
@@ -589,9 +936,10 @@
    "end": "30-04-2028",
    "rera_status": "New",
    "bhk": [
+    3,
     4
    ],
-   "bhk_how": "estimated from average carpet 155 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (4 x 148 sq m, 44 x 149 sq m, 2 x 153 sq m, 22 x 154 sq m, 2 x 168 sq m, 22 x 170 sq m)",
    "inventory": [
     {
      "type": "Flat",
@@ -600,6 +948,17 @@
      "carpet_sqm": 14916.98
     }
    ],
+   "flat_sizes_sqm": {
+    "170": 22,
+    "168": 2,
+    "149": 44,
+    "148": 4,
+    "154": 22,
+    "153": 2
+   },
+   "flats_filed": 96,
+   "flats_booked": 71,
+   "bungalows": false,
    "carpet_sqm_min": 148.02,
    "carpet_sqm_max": 169.67,
    "units_total": 96,
@@ -635,6 +994,21 @@
      "carpet_sqm": 25669.92
     }
    ],
+   "flat_sizes_sqm": {
+    "184": 4,
+    "183": 52,
+    "175": 2,
+    "174": 24,
+    "119": 2,
+    "117": 26,
+    "115": 2,
+    "114": 24,
+    "169": 2,
+    "167": 26
+   },
+   "flats_filed": 164,
+   "flats_booked": 0,
+   "bungalows": false,
    "carpet_sqm_min": 113.65,
    "carpet_sqm_max": 184.47,
    "units_total": 164,
@@ -661,7 +1035,7 @@
    "bhk": [
     4
    ],
-   "bhk_how": "estimated from average carpet 228 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (52 x 228 sq m)",
    "inventory": [
     {
      "type": "RESIDENTIAL",
@@ -670,6 +1044,12 @@
      "carpet_sqm": 11837.8
     }
    ],
+   "flat_sizes_sqm": {
+    "228": 52
+   },
+   "flats_filed": 52,
+   "flats_booked": 44,
+   "bungalows": false,
    "carpet_sqm_min": 227.63,
    "carpet_sqm_max": 227.67,
    "units_total": 52,
@@ -705,6 +1085,13 @@
      "carpet_sqm": 18608.2
     }
    ],
+   "flat_sizes_sqm": {
+    "201": 52,
+    "157": 52
+   },
+   "flats_filed": 104,
+   "flats_booked": 51,
+   "bungalows": false,
    "carpet_sqm_min": 156.59,
    "carpet_sqm_max": 201.26,
    "units_total": 104,
@@ -714,6 +1101,47 @@
    "brochure": "https://gujrera.gujarat.gov.in/vdms/download/FUSW13VU4XMYLQH0D3S4Z7LZEPZT4PJCYAMMRRR4JB5QIL21TN",
    "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/WN2GJ9P7YQ3EMGDC3P9NKBNIMC22041XSKHBDG7K3U8EWRSE5H",
    "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/FXXDQDLQR8GJ9N9ZGCIJ6YH301727PFZN4FPJIP07ILD4C1J47"
+  },
+  {
+   "rera_id": 14558,
+   "name": "Altosa Livory",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/RN117AA10017/EX1/221225/311226",
+   "lat": 22.267675,
+   "lon": 70.751431,
+   "near_km": 0.71,
+   "type": "Residential/Group Housing",
+   "description": "4 BHK/14 storey High-rise Residential Project",
+   "address": "ALTOSA LIVORY, NEAR MASOOM SCHOOL,OPP. KARNAVATI PARTY PLOT, BESIDE PGVCL, MOTAMAVA, RAJKOT",
+   "start": "12-08-2021",
+   "end": "30-04-2027",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Flat",
+     "count": 52,
+     "booked": 0,
+     "carpet_sqm": 9020.44
+    }
+   ],
+   "flat_sizes_sqm": {
+    "173": 52
+   },
+   "flats_filed": 52,
+   "flats_booked": 52,
+   "bungalows": false,
+   "carpet_sqm_min": 173.47,
+   "carpet_sqm_max": 173.47,
+   "units_total": 52,
+   "cost_min": 4900000.0,
+   "cost_max": 6000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/4SAPhcWfx60yhd1aHYqbRPpAX20zRbkiplaKhgKgxvz0o83CHyrbTGZQnMbGdEeiCBBRzCupLweyo83D19r",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/42PPtcWf96h1h82a1YqbSPqUXgrzrdk8MlAZhMXgxwzEI8D0HerW5PXq9Mwzd6jiuDBDzcBfAwz0f860CYqUTFWX93q5",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/46BPiCWm06B1h82a1YqbnPdrXtqzmKkZalDJhDWgL7zGo83fHzrbTHZ8HM0Zd5gi0dBDCC2gLGfyid3ID9h",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/PSCPBCWm06Byhd2a1yqDRPpqXu8zMpkmolBKhgjgl7zGk86aHdrbTXZaIMrTdbnipDBJCC2nLdeyor3RH9s"
   },
   {
    "rera_id": 31386,
@@ -731,7 +1159,7 @@
    "bhk": [
     4
    ],
-   "bhk_how": "estimated from average carpet 568 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (1 x 526 sq m, 1 x 529 sq m, 2 x 544 sq m, 4 x 559 sq m, 27 x 569 sq m, 1 x 570 sq m)",
    "inventory": [
     {
      "type": "Flat",
@@ -740,6 +1168,18 @@
      "carpet_sqm": 25001.84
     }
    ],
+   "flat_sizes_sqm": {
+    "569": 27,
+    "585": 8,
+    "544": 2,
+    "570": 1,
+    "559": 4,
+    "526": 1,
+    "529": 1
+   },
+   "flats_filed": 44,
+   "flats_booked": 0,
+   "bungalows": false,
    "carpet_sqm_min": 525.64,
    "carpet_sqm_max": 585.48,
    "units_total": 44,
@@ -775,6 +1215,12 @@
      "carpet_sqm": 0.0
     }
    ],
+   "flat_sizes_sqm": {
+    "192": 36
+   },
+   "flats_filed": 36,
+   "flats_booked": 31,
+   "bungalows": false,
    "carpet_sqm_min": 191.58,
    "carpet_sqm_max": 191.58,
    "units_total": 36,
@@ -811,6 +1257,16 @@
      "carpet_sqm": 215.13
     }
    ],
+   "flat_sizes_sqm": {
+    "255": 48,
+    "214": 48,
+    "354": 22,
+    "486": 22,
+    "430": 22
+   },
+   "flats_filed": 162,
+   "flats_booked": 122,
+   "bungalows": false,
    "carpet_sqm_min": 213.56,
    "carpet_sqm_max": 486.4,
    "units_total": 162,
@@ -837,7 +1293,7 @@
    "bhk": [
     4
    ],
-   "bhk_how": "estimated from average carpet 570 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (8 x 458 sq m, 7 x 475 sq m, 1 x 476 sq m, 8 x 668 sq m, 8 x 677 sq m)",
    "inventory": [
     {
      "type": "Residential",
@@ -846,6 +1302,16 @@
      "carpet_sqm": 18224.51
     }
    ],
+   "flat_sizes_sqm": {
+    "668": 8,
+    "458": 8,
+    "677": 8,
+    "476": 1,
+    "475": 7
+   },
+   "flats_filed": 32,
+   "flats_booked": 7,
+   "bungalows": false,
    "carpet_sqm_min": 458.07,
    "carpet_sqm_max": 677.16,
    "units_total": 32,
@@ -881,6 +1347,12 @@
      "carpet_sqm": 2281.8
     }
    ],
+   "flat_sizes_sqm": {
+    "228": 10
+   },
+   "flats_filed": 10,
+   "flats_booked": 6,
+   "bungalows": false,
    "carpet_sqm_min": 228.18,
    "carpet_sqm_max": 228.18,
    "units_total": 10,
@@ -905,9 +1377,10 @@
    "end": "30-06-2021",
    "rera_status": "Ongoing",
    "bhk": [
-    2
+    2,
+    3
    ],
-   "bhk_how": "estimated from average carpet 60 sq m",
+   "bhk_how": "estimated from RERA flat sizes (5 x 57 sq m, 10 x 58 sq m, 5 x 59 sq m, 10 x 65 sq m)",
    "inventory": [
     {
      "type": "Residential",
@@ -916,6 +1389,15 @@
      "carpet_sqm": 1807.31
     }
    ],
+   "flat_sizes_sqm": {
+    "57": 5,
+    "58": 10,
+    "65": 10,
+    "59": 5
+   },
+   "flats_filed": 30,
+   "flats_booked": 20,
+   "bungalows": false,
    "carpet_sqm_min": 56.8,
    "carpet_sqm_max": 64.75,
    "units_total": 30,
@@ -942,7 +1424,7 @@
    "bhk": [
     4
    ],
-   "bhk_how": "estimated from average carpet 541 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (14 x 458 sq m, 2 x 819 sq m, 2 x 845 sq m)",
    "inventory": [
     {
      "type": "FLATS",
@@ -951,6 +1433,14 @@
      "carpet_sqm": 9737.26
     }
    ],
+   "flat_sizes_sqm": {
+    "458": 14,
+    "819": 2,
+    "845": 2
+   },
+   "flats_filed": 18,
+   "flats_booked": 17,
+   "bungalows": false,
    "carpet_sqm_min": 457.9,
    "carpet_sqm_max": 844.75,
    "units_total": 18,
@@ -986,6 +1476,12 @@
      "carpet_sqm": 4899.18
     }
    ],
+   "flat_sizes_sqm": {
+    "188": 26
+   },
+   "flats_filed": 26,
+   "flats_booked": 10,
+   "bungalows": false,
    "carpet_sqm_min": 188.43,
    "carpet_sqm_max": 188.43,
    "units_total": 26,
@@ -1021,6 +1517,14 @@
      "carpet_sqm": 5435.86
     }
    ],
+   "flat_sizes_sqm": {
+    "191": 14,
+    "205": 6,
+    "383": 4
+   },
+   "flats_filed": 24,
+   "flats_booked": 16,
+   "bungalows": false,
    "carpet_sqm_min": 190.86,
    "carpet_sqm_max": 383.41,
    "units_total": 24,
@@ -1030,6 +1534,53 @@
    "brochure": "https://gujrera.gujarat.gov.in/vdms/download/79MFYWL92KM6WV9HR27MPHG1JL7KUOC5GRF06S92P1GAFR592X",
    "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/ZSORCE7TL5IL5YA0YDINUFN00F1JS69G6YNRFFANXK65UGLA2W",
    "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/LVV5HWZBSOP6JRW45RWGAZF3ETEPXGBKKRC8S68WNCH26D68IG"
+  },
+  {
+   "rera_id": 7574,
+   "name": "Windsor Gardens",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/MAA04948/A2M/051122",
+   "lat": 22.267015,
+   "lon": 70.752625,
+   "near_km": 0.85,
+   "type": "Mixed Development",
+   "description": "HIGH RISE COMMERCIAL CUM RESIDENTIAL PROJECT",
+   "address": "Opp. Masson School, Survey no. 145/p & 145/3/p Final Plot no s.u.+Plot no-1,TPS No.24(Motamava),Rajkot-360005",
+   "start": "15-12-2018",
+   "end": "30-09-2023",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (56 x 292 sq m)",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 56,
+     "booked": 39,
+     "carpet_sqm": 16374.4
+    },
+    {
+     "type": "Shop",
+     "count": 38,
+     "booked": 39,
+     "carpet_sqm": 2088.18
+    }
+   ],
+   "flat_sizes_sqm": {
+    "292": 56
+   },
+   "flats_filed": 56,
+   "flats_booked": 38,
+   "bungalows": false,
+   "carpet_sqm_min": 40.76,
+   "carpet_sqm_max": 292.4,
+   "units_total": 94,
+   "cost_min": 700000.0,
+   "cost_max": 9600000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/PJ9JHRJZ9OYDDD597UZ8FDYOA8122PA3RJ7L57ETYZYRJS4AKE",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/6QZ8AR5VY3247TJU66CW8P610MM4LW32KLZYD7TMT65E29RAC0",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/XH5H5ITFZ7PGG6UT3N2UU8Q8KK9WWHZ5JW501MLG1RV9KHY9L6",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/YVWRGYR59VP46E48GQRAIX86I2P45AOM457P7KN02HZ5NU1M28"
   },
   {
    "rera_id": 17048,
@@ -1056,6 +1607,13 @@
      "carpet_sqm": 5652.4
     }
    ],
+   "flat_sizes_sqm": {
+    "283": 10,
+    "282": 10
+   },
+   "flats_filed": 20,
+   "flats_booked": 1,
+   "bungalows": false,
    "carpet_sqm_min": 282.4,
    "carpet_sqm_max": 282.84,
    "units_total": 20,
@@ -1091,6 +1649,12 @@
      "carpet_sqm": 12023.44
     }
    ],
+   "flat_sizes_sqm": {
+    "137": 88
+   },
+   "flats_filed": 88,
+   "flats_booked": 85,
+   "bungalows": false,
    "carpet_sqm_min": 136.63,
    "carpet_sqm_max": 136.63,
    "units_total": 88,
@@ -1126,6 +1690,13 @@
      "carpet_sqm": 5073.6
     }
    ],
+   "flat_sizes_sqm": {
+    "210": 12,
+    "213": 12
+   },
+   "flats_filed": 24,
+   "flats_booked": 2,
+   "bungalows": false,
    "carpet_sqm_min": 209.69,
    "carpet_sqm_max": 213.11,
    "units_total": 24,
@@ -1135,6 +1706,47 @@
    "brochure": "https://gujrera.gujarat.gov.in/vdms/download/4SDPCGWq86g0h9haG8qV3PVXXZ8zMdk8BlyBhYJgMvz1a8ARHPsWxHXDYMxzd6niCiBPCcXmAey0er6a1Y9VT4jXp1q3",
    "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/43aPAbWMy6yDhmqaDuq0SPqUXgbzijkYMlQYhMJgMczgS8h0HeaW2PXqXMuyd3jiulBkzcBqAGf00M6DCYq0TiyXm1q3",
    "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/P2zPgDWn86gHhM1aHyqD4PyAX2rzrKkZLlAKhEtgxwzEo83GHYsWx9X8YMxyd3niCiBPBcIgAvz0f860GYrVT4XXnMq4"
+  },
+  {
+   "rera_id": 5263,
+   "name": "Orbit Heights",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA02297/A1R/EX1/210120",
+   "lat": 22.267233,
+   "lon": 70.753668,
+   "near_km": 0.94,
+   "type": "Residential/Group Housing",
+   "description": "RESIDENTIAL FLAT",
+   "address": "ORBIT HEIGHTS BEHIND MASOOM SCHOOLKALARAD ROAD MOTAMAVA",
+   "start": "10-09-2014",
+   "end": "31-12-2020",
+   "rera_status": "Ongoing",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (27 x 282 sq m)",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 27,
+     "booked": 7,
+     "carpet_sqm": 7621.56
+    }
+   ],
+   "flat_sizes_sqm": {
+    "282": 27
+   },
+   "flats_filed": 27,
+   "flats_booked": 12,
+   "bungalows": false,
+   "carpet_sqm_min": 282.28,
+   "carpet_sqm_max": 282.28,
+   "units_total": 27,
+   "cost_min": 8500000.0,
+   "cost_max": 8500000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/29UJY1823UR1YPFRCG7M1AEZEOSWC6O203DNMWZSSEHL7VV7XQ",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/4UHWN5D5SZRB533AMFATTU9DP587RSXEMG8LFCRD0TIBV7X18Q",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/D28JZ4RF4OLGTXCVK89OA3EJF3JYYJUJESYU0BXFSQ697UZYR7",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/C7VB4OE83Q7OT8HFHZGIQ04T6QNJ864BFQW40P3HMIHYGU0YTB"
   },
   {
    "rera_id": 8984,
@@ -1161,6 +1773,17 @@
      "carpet_sqm": 18030.18
     }
    ],
+   "flat_sizes_sqm": {
+    "240": 24,
+    "234": 2,
+    "251": 24,
+    "244": 2,
+    "204": 24,
+    "197": 2
+   },
+   "flats_filed": 78,
+   "flats_booked": 44,
+   "bungalows": false,
    "carpet_sqm_min": 197.48,
    "carpet_sqm_max": 250.73,
    "units_total": 78,
@@ -1196,6 +1819,12 @@
      "carpet_sqm": 222.0
     }
    ],
+   "flat_sizes_sqm": {
+    "225": 104
+   },
+   "flats_filed": 104,
+   "flats_booked": 39,
+   "bungalows": false,
    "carpet_sqm_min": 224.97,
    "carpet_sqm_max": 224.97,
    "units_total": 104,
@@ -1231,6 +1860,13 @@
      "carpet_sqm": 5769.54
     }
    ],
+   "flat_sizes_sqm": {
+    "206": 21,
+    "207": 7
+   },
+   "flats_filed": 28,
+   "flats_booked": 0,
+   "bungalows": false,
    "carpet_sqm_min": 205.57,
    "carpet_sqm_max": 206.54,
    "units_total": 28,
@@ -1257,7 +1893,7 @@
    "bhk": [
     3
    ],
-   "bhk_how": "estimated from average carpet 76 sq m",
+   "bhk_how": "estimated from RERA flat sizes (9 x 62 sq m, 1 x 64 sq m, 1 x 74 sq m, 8 x 75 sq m, 1 x 77 sq m, 1 x 78 sq m)",
    "inventory": [
     {
      "type": "Bungalow",
@@ -1266,6 +1902,20 @@
      "carpet_sqm": 2135.71
     }
    ],
+   "flat_sizes_sqm": {
+    "89": 1,
+    "77": 1,
+    "75": 8,
+    "78": 1,
+    "106": 2,
+    "97": 4,
+    "64": 1,
+    "62": 9,
+    "74": 1
+   },
+   "flats_filed": 28,
+   "flats_booked": 10,
+   "bungalows": true,
    "carpet_sqm_min": 61.75,
    "carpet_sqm_max": 105.9,
    "units_total": 28,
@@ -1290,9 +1940,10 @@
    "end": "30-11-2022",
    "rera_status": "New",
    "bhk": [
-    1
+    1,
+    2
    ],
-   "bhk_how": "estimated from average carpet 33 sq m",
+   "bhk_how": "estimated from RERA flat sizes (288 x 28 sq m, 200 x 40 sq m)",
    "inventory": [
     {
      "type": "Residential EWS 1",
@@ -1313,6 +1964,13 @@
      "carpet_sqm": 278.69
     }
    ],
+   "flat_sizes_sqm": {
+    "40": 200,
+    "28": 288
+   },
+   "flats_filed": 488,
+   "flats_booked": 488,
+   "bungalows": false,
    "carpet_sqm_min": 14.55,
    "carpet_sqm_max": 39.94,
    "units_total": 503,
@@ -1348,6 +2006,12 @@
      "carpet_sqm": 9504.0
     }
    ],
+   "flat_sizes_sqm": {
+    "198": 48
+   },
+   "flats_filed": 48,
+   "flats_booked": 0,
+   "bungalows": false,
    "carpet_sqm_min": 198.0,
    "carpet_sqm_max": 198.0,
    "units_total": 48,
@@ -1383,6 +2047,13 @@
      "carpet_sqm": 8538.84
     }
    ],
+   "flat_sizes_sqm": {
+    "238": 24,
+    "235": 12
+   },
+   "flats_filed": 36,
+   "flats_booked": 36,
+   "bungalows": false,
    "carpet_sqm_min": 235.37,
    "carpet_sqm_max": 238.1,
    "units_total": 36,
@@ -1409,7 +2080,7 @@
    "bhk": [
     1
    ],
-   "bhk_how": "estimated from average carpet 28 sq m",
+   "bhk_how": "estimated from RERA flat sizes (80 x 28 sq m)",
    "inventory": [
     {
      "type": "Residential Flats",
@@ -1418,6 +2089,12 @@
      "carpet_sqm": 2236.16
     }
    ],
+   "flat_sizes_sqm": {
+    "28": 80
+   },
+   "flats_filed": 80,
+   "flats_booked": 78,
+   "bungalows": false,
    "carpet_sqm_min": 27.84,
    "carpet_sqm_max": 28.1,
    "units_total": 80,
@@ -1442,9 +2119,10 @@
    "end": "31-12-2017",
    "rera_status": "Ongoing",
    "bhk": [
-    3
+    3,
+    4
    ],
-   "bhk_how": "estimated from average carpet 93 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (158 x 83 sq m, 2 x 92 sq m, 8 x 97 sq m, 6 x 98 sq m, 1 x 176 sq m, 4 x 186 sq m)",
    "inventory": [
     {
      "type": "Residential",
@@ -1453,6 +2131,19 @@
      "carpet_sqm": 17809.65
     }
    ],
+   "flat_sizes_sqm": {
+    "83": 158,
+    "97": 8,
+    "98": 6,
+    "192": 8,
+    "190": 4,
+    "92": 2,
+    "186": 4,
+    "176": 1
+   },
+   "flats_filed": 191,
+   "flats_booked": 68,
+   "bungalows": false,
    "carpet_sqm_min": 82.61,
    "carpet_sqm_max": 191.83,
    "units_total": 191,
@@ -1479,7 +2170,7 @@
    "bhk": [
     4
    ],
-   "bhk_how": "estimated from average carpet 210 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (42 x 196 sq m, 2 x 198 sq m, 4 x 361 sq m)",
    "inventory": [
     {
      "type": "RESIDENTIAL FLATS",
@@ -1488,6 +2179,14 @@
      "carpet_sqm": 10057.28
     }
    ],
+   "flat_sizes_sqm": {
+    "198": 2,
+    "196": 42,
+    "361": 4
+   },
+   "flats_filed": 48,
+   "flats_booked": 9,
+   "bungalows": false,
    "carpet_sqm_min": 195.63,
    "carpet_sqm_max": 360.69,
    "units_total": 48,
@@ -1523,6 +2222,12 @@
      "carpet_sqm": 11305.52
     }
    ],
+   "flat_sizes_sqm": {
+    "217": 52
+   },
+   "flats_filed": 52,
+   "flats_booked": 46,
+   "bungalows": false,
    "carpet_sqm_min": 217.41,
    "carpet_sqm_max": 217.41,
    "units_total": 52,
@@ -1549,7 +2254,7 @@
    "bhk": [
     4
    ],
-   "bhk_how": "estimated from average carpet 216 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (52 x 216 sq m)",
    "inventory": [
     {
      "type": "Residential",
@@ -1558,6 +2263,12 @@
      "carpet_sqm": 11206.52
     }
    ],
+   "flat_sizes_sqm": {
+    "216": 52
+   },
+   "flats_filed": 52,
+   "flats_booked": 46,
+   "bungalows": false,
    "carpet_sqm_min": 215.51,
    "carpet_sqm_max": 215.51,
    "units_total": 52,
@@ -1567,6 +2278,175 @@
    "brochure": "https://gujrera.gujarat.gov.in/vdms/download/DV2CCZHP3YXSXTVTE9HZO1UBNEOJKMGK28WQWTOBD0I3W3W9MB",
    "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/VOD6NBFRX239B0S1Y9CQN0HE04HXBUZ85UFES4CCSUN9YVOIIP",
    "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/71SXWP8EF368XO8RIAGF04EYA6RC9G8WW2FGCQW4LRV918MACO"
+  },
+  {
+   "rera_id": 10411,
+   "name": "The Green Moon",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA07317/140820",
+   "lat": 22.260209,
+   "lon": 70.74638,
+   "near_km": 1.13,
+   "type": "Residential/Group Housing",
+   "description": "Residential unit 52",
+   "address": "Survey no. 131P1/P2F.P.No. 18/2, Motamava, Rajkot",
+   "start": "23-06-2020",
+   "end": "31-12-2024",
+   "rera_status": "New",
+   "bhk": [
+    3,
+    4
+   ],
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (26 x 131 sq m, 24 x 146 sq m, 2 x 151 sq m)",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 52,
+     "booked": null,
+     "carpet_sqm": 7222.52
+    }
+   ],
+   "flat_sizes_sqm": {
+    "146": 24,
+    "151": 2,
+    "131": 26
+   },
+   "flats_filed": 52,
+   "flats_booked": 40,
+   "bungalows": false,
+   "carpet_sqm_min": 131.31,
+   "carpet_sqm_max": 150.91,
+   "units_total": 52,
+   "cost_min": 3425000.0,
+   "cost_max": 3925000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/UZPO7U8Y3ZDZIC1JYXSWY0D9IQUM8WM6OWUCGCVFWBNVKXF1EV",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/5HJTHDI18J8DFFABQ7IEQUTUXFUXHV6NGKRFAMC8IK8C1D1J72",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/A7CP0O6PE1TA81JX3N0C423YC1LTY0SGDB05FSIUUE79ER5741",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/13DHQUQNTAVWFDFPZ8B0Y5V2G8VFIJWNBJG2S4UF8YM3EVENA6"
+  },
+  {
+   "rera_id": 10665,
+   "name": "Ira",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA07898/120121",
+   "lat": 22.27745,
+   "lon": 70.75296,
+   "near_km": 1.13,
+   "type": "Residential/Group Housing",
+   "description": "New Residential Project",
+   "address": "Suryoday Society,Kalawad Road,",
+   "start": "23-07-2019",
+   "end": "31-10-2021",
+   "rera_status": "New",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "estimated from RERA flat sizes (2 x 92 sq m, 8 x 95 sq m)",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 10,
+     "booked": null,
+     "carpet_sqm": 922.05
+    }
+   ],
+   "flat_sizes_sqm": {
+    "95": 8,
+    "92": 2
+   },
+   "flats_filed": 10,
+   "flats_booked": 8,
+   "bungalows": false,
+   "carpet_sqm_min": 92.0352,
+   "carpet_sqm_max": 95.2452,
+   "units_total": 10,
+   "cost_min": 2500000.0,
+   "cost_max": 4500000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/KTSJMGYCXIHT7FR6X33F7MTASVZOHPPB96O4VIZ6V9DMYCOAKQ",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/6DA9FSJVP7D9VZQIYWZL6FXAQYU4A3BCU37TWZPAXJKSSJGV5G",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/OKAVB6659FN11ZHF9HAJE9T2J3JLV9HJV1UF7CWVPYLAGV05NF",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/XDC2JPSJKWESG6BL4E1QNL4QV90BZ9LDZ2WFZFH29NH817HLF0"
+  },
+  {
+   "rera_id": 12630,
+   "name": "Shantiniketan Auram Elevate-2",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA08935/240821",
+   "lat": 22.273199,
+   "lon": 70.723042,
+   "near_km": 1.14,
+   "type": "Residential/Group Housing",
+   "description": "RESIDENTIAL LUXURIOUS FLATS",
+   "address": "AVADAH MAIN ROAD,NEAR CLASSIC PARTY PLOT, RAJKOT",
+   "start": "15-03-2021",
+   "end": "30-05-2026",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (1 x 396 sq m, 12 x 411 sq m)",
+   "inventory": [
+    {
+     "type": "RESIDENTIAL FLATS",
+     "count": 13,
+     "booked": null,
+     "carpet_sqm": 5331.4
+    }
+   ],
+   "flat_sizes_sqm": {
+    "411": 12,
+    "396": 1
+   },
+   "flats_filed": 13,
+   "flats_booked": 13,
+   "bungalows": false,
+   "carpet_sqm_min": 396.04,
+   "carpet_sqm_max": 411.28,
+   "units_total": 13,
+   "cost_min": 11000000.0,
+   "cost_max": 11000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/OUBA42IVXLIB8D8ELGLPVHHU6IHNQ6OD46N52BSS1DQQ6XV7UC",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/BJZ9OWVBF5N00K7M54971XCJG4CZ9T09T91B93W3PW3MHZC35P",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/NAUZGTHUJDRE9UXGR0810P284VTYBRF4FEHOMKTFQCYK7GQ4DL",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/OVR3GP42BMS7R08AJINSESPOQOYAUTRX2WS53LN26H1SZDRYNM"
+  },
+  {
+   "rera_id": 2845,
+   "name": "Golden Arc",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA04553/EX1/210120",
+   "lat": 22.264411,
+   "lon": 70.754368,
+   "near_km": 1.15,
+   "type": "Residential/Group Housing",
+   "description": "4 BEDROOM APARTMENTS",
+   "address": "SURVEY NO. 144 PAIKI 3MOTAMAVA, TALUKA RAJKOT",
+   "start": "01-04-2014",
+   "end": "30-06-2021",
+   "rera_status": "Ongoing",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (26 x 339 sq m)",
+   "inventory": [
+    {
+     "type": "0",
+     "count": 0,
+     "booked": null,
+     "carpet_sqm": 351.01
+    }
+   ],
+   "flat_sizes_sqm": {
+    "339": 26
+   },
+   "flats_filed": 26,
+   "flats_booked": 18,
+   "bungalows": false,
+   "carpet_sqm_min": 339.3,
+   "carpet_sqm_max": 339.3,
+   "units_total": 26,
+   "cost_min": 6000000.0,
+   "cost_max": 12500000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/S6EUDXRIU38DIZSLTWXCJ0KUNAXM3YEVQRW10L87RYNASXSUNH",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/OC1TNVKQ7B4K2KNWZJHBF3HSBS0WXMDLO9OMGOB3E0CDKDB4X8",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/N9J68T17FIWR2L3T7TY8ODBUSL0Y7Y89BFA14I247DBB0IIB2K",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/QRQ9QXPHI4G1JRN0AB1EJVZ1X5UW5ZUMQW69868EYZALOQIKM7"
   },
   {
    "rera_id": 10203,
@@ -1584,7 +2464,7 @@
    "bhk": [
     4
    ],
-   "bhk_how": "estimated from average carpet 167 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (28 x 167 sq m)",
    "inventory": [
     {
      "type": "RESIDENTIAL FLATS",
@@ -1593,6 +2473,12 @@
      "carpet_sqm": 4682.72
     }
    ],
+   "flat_sizes_sqm": {
+    "167": 28
+   },
+   "flats_filed": 28,
+   "flats_booked": 13,
+   "bungalows": false,
    "carpet_sqm_min": 167.24,
    "carpet_sqm_max": 167.24,
    "units_total": 28,
@@ -1619,7 +2505,7 @@
    "bhk": [
     3
    ],
-   "bhk_how": "estimated from average carpet 102 sq m",
+   "bhk_how": "estimated from RERA flat sizes (52 x 102 sq m)",
    "inventory": [
     {
      "type": "RESIDENTIAL",
@@ -1628,6 +2514,12 @@
      "carpet_sqm": 5297.24
     }
    ],
+   "flat_sizes_sqm": {
+    "102": 52
+   },
+   "flats_filed": 52,
+   "flats_booked": 50,
+   "bungalows": false,
    "carpet_sqm_min": 101.87,
    "carpet_sqm_max": 101.87,
    "units_total": 52,
@@ -1637,6 +2529,91 @@
    "brochure": "https://gujrera.gujarat.gov.in/vdms/download/0KQ2QVH35HAY2BO9POCI4UUE3XTOJ63MEO2WB4VEPIXG00YHBM",
    "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/ZPAVJAOE4Y4M5OVQPMQG8F9V5BAEQWMLLO8P347SKFC98Q3M13",
    "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/G9V7CCD161EFR6GEHDEKSQ37WQTKRXZA3LW5JEJART01F1MXK7"
+  },
+  {
+   "rera_id": 11952,
+   "name": "Safar Residency",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA08389/270421",
+   "lat": 22.27817,
+   "lon": 70.75273,
+   "near_km": 1.17,
+   "type": "Residential/Group Housing",
+   "description": "1 & 2 BHK LUXURIOUS FLATS",
+   "address": "SADHU VASVANI KUNJ ROAD, SHIVALAYA CHOWK, RAJKOT",
+   "start": "16-03-2021",
+   "end": "30-06-2023",
+   "rera_status": "New",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "RESIDENTIAL FLATS",
+     "count": 28,
+     "booked": null,
+     "carpet_sqm": 728.96
+    }
+   ],
+   "flat_sizes_sqm": {
+    "25": 16,
+    "21": 4,
+    "33": 4,
+    "28": 4
+   },
+   "flats_filed": 28,
+   "flats_booked": 28,
+   "bungalows": false,
+   "carpet_sqm_min": 20.55,
+   "carpet_sqm_max": 33.26,
+   "units_total": 28,
+   "cost_min": 600000.0,
+   "cost_max": 810000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/V3E86KW9XANXT1Q41750JCU7E3P9BHX5UX3919ZK4ACH9R2TOG",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/XX182YX3TMHDUBSWADB90L5NYZ43LT9ZZRMR15TB1WTGE854A9",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/CMY1WUQJBARY3XW7IL1KV05SN0W2120TNDBJM4J3BRXK1BHFOR",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/GIP2WA3D8ADYD16LRVUJ66J86K2STO0RL4UENNEKDZZMV3V06L"
+  },
+  {
+   "rera_id": 10112,
+   "name": "Heer Enclave",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA08068/170221",
+   "lat": 22.2781,
+   "lon": 70.75298,
+   "near_km": 1.18,
+   "type": "Residential/Group Housing",
+   "description": "CLASSIC WORK FOR BETTER LIVING",
+   "address": "Heer Enclave, Ambika Township, Jivraj park,Opp. Madhav Darshan Apartment, Kalawad Road, Rajkot.",
+   "start": "13-01-2020",
+   "end": "31-03-2024",
+   "rera_status": "New",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "estimated from RERA flat sizes (20 x 45 sq m)",
+   "inventory": [
+    {
+     "type": "FLATS",
+     "count": 20,
+     "booked": null,
+     "carpet_sqm": 902.8
+    }
+   ],
+   "flat_sizes_sqm": {
+    "45": 20
+   },
+   "flats_filed": 20,
+   "flats_booked": 0,
+   "bungalows": false,
+   "carpet_sqm_min": 44.84,
+   "carpet_sqm_max": 45.44,
+   "units_total": 20,
+   "cost_min": 1500000.0,
+   "cost_max": 1500000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/VVBCQER0PR78IWE2X624H4LOGKOWUSQOJDA6WGSTB4C7ZSOEXH",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/AELIFA0AD0WB2SV0XWP0616KMGS3NM8AALTHTUI3LMR688PZ4C",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/Y0BNC7TMG3M1PI8PEH3AKQN1O2MBT1DJ4XTRCTUYOH9TEW2KZK",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/WGLL2B2ZJKCI7X9W0FXRYK10FIND6V7R49FI4IW5AR7F3VPV4Z"
   },
   {
    "rera_id": 22770,
@@ -1663,6 +2640,13 @@
      "carpet_sqm": 4211.52
     }
    ],
+   "flat_sizes_sqm": {
+    "179": 2,
+    "175": 22
+   },
+   "flats_filed": 24,
+   "flats_booked": 16,
+   "bungalows": false,
    "carpet_sqm_min": 175.18,
    "carpet_sqm_max": 178.78,
    "units_total": 24,
@@ -1687,9 +2671,10 @@
    "end": "30-10-2026",
    "rera_status": "New",
    "bhk": [
+    3,
     4
    ],
-   "bhk_how": "estimated from average carpet 155 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (5 x 143 sq m, 5 x 167 sq m)",
    "inventory": [
     {
      "type": "Flat",
@@ -1698,6 +2683,13 @@
      "carpet_sqm": 1551.7
     }
    ],
+   "flat_sizes_sqm": {
+    "167": 5,
+    "143": 5
+   },
+   "flats_filed": 10,
+   "flats_booked": 2,
+   "bungalows": false,
    "carpet_sqm_min": 143.0,
    "carpet_sqm_max": 167.34,
    "units_total": 10,
@@ -1707,6 +2699,48 @@
    "brochure": "https://gujrera.gujarat.gov.in/vdms/download/3mCPBgWgz6zEhrqaDzqLnPdXXZrzrKkZFlwPhcXgxuzDI82CHyqWAUXrZMgyd3niCiBP4cCnA6A0c96CVY5UTFVXF3q5",
    "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/P4aPAhWhx60ihq3a2yqD4PyrXtrzrpkm0lwYhMjgavzER870He0b29ZD9MxTdbliMMBKtCtfLHeyo83D29q",
    "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/P5zPgFWpM6fHhM7aCuq0SPqUXgLzlOkDFlPZhLKgmczM08w9HbqbSyZsmMRZd5liMABkhCKnLdgyIq3LC9o"
+  },
+  {
+   "rera_id": 12080,
+   "name": "Shubham Heritage",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA08618/EX3/211024/311224",
+   "lat": 22.27791,
+   "lon": 70.75348,
+   "near_km": 1.2,
+   "type": "Residential/Group Housing",
+   "description": "2 BHK FLAT",
+   "address": "SAHAKARNAGAR MAIN ROAD,KALAWAD ROAD, RAJKOT",
+   "start": "08-01-2020",
+   "end": "31-12-2024",
+   "rera_status": "New",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "2 BHK FLATS",
+     "count": 20,
+     "booked": null,
+     "carpet_sqm": 990.9
+    }
+   ],
+   "flat_sizes_sqm": {
+    "50": 10,
+    "49": 10
+   },
+   "flats_filed": 20,
+   "flats_booked": 15,
+   "bungalows": false,
+   "carpet_sqm_min": 48.61,
+   "carpet_sqm_max": 50.48,
+   "units_total": 20,
+   "cost_min": 3000000.0,
+   "cost_max": 4000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/8NG5QN09HC3XEZHJOQ75WVBBZMO1D90FVYQP5I0MGXPDPLY7OS",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/X546OM1QAND92QA1PTHPDO5IP5CRQ0TVCAAQIYL6LZFDILCO12",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/WPIATJLUEJD88POGAKB8SSH597GJBO8TECCY9UP383F5G3NFXG",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/YXV21L9M2D8KVE1MF0LQA1BNVZAWTVDU6UPDD3UMABM4DS01V1"
   },
   {
    "rera_id": 18788,
@@ -1733,6 +2767,15 @@
      "carpet_sqm": 44040.96
     }
    ],
+   "flat_sizes_sqm": {
+    "219": 72,
+    "220": 36,
+    "189": 36,
+    "188": 72
+   },
+   "flats_filed": 216,
+   "flats_booked": 45,
+   "bungalows": false,
    "carpet_sqm_min": 188.3,
    "carpet_sqm_max": 220.21,
    "units_total": 216,
@@ -1759,7 +2802,7 @@
    "bhk": [
     4
    ],
-   "bhk_how": "estimated from average carpet 216 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (48 x 215 sq m, 4 x 216 sq m, 4 x 220 sq m)",
    "inventory": [
     {
      "type": "Flat",
@@ -1768,6 +2811,14 @@
      "carpet_sqm": 12069.44
     }
    ],
+   "flat_sizes_sqm": {
+    "220": 4,
+    "216": 4,
+    "215": 48
+   },
+   "flats_filed": 56,
+   "flats_booked": 11,
+   "bungalows": false,
    "carpet_sqm_min": 215.14,
    "carpet_sqm_max": 219.73,
    "units_total": 56,
@@ -1792,9 +2843,10 @@
    "end": "30-06-2026",
    "rera_status": "New",
    "bhk": [
+    3,
     4
    ],
-   "bhk_how": "estimated from average carpet 133 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (2 x 132 sq m, 24 x 133 sq m)",
    "inventory": [
     {
      "type": "26",
@@ -1803,6 +2855,13 @@
      "carpet_sqm": 3565.08
     }
    ],
+   "flat_sizes_sqm": {
+    "133": 24,
+    "132": 2
+   },
+   "flats_filed": 26,
+   "flats_booked": 20,
+   "bungalows": false,
    "carpet_sqm_min": 131.74,
    "carpet_sqm_max": 133.45,
    "units_total": 26,
@@ -1829,7 +2888,7 @@
    "bhk": [
     4
    ],
-   "bhk_how": "estimated from average carpet 350 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (34 x 345 sq m, 2 x 349 sq m, 2 x 444 sq m)",
    "inventory": [
     {
      "type": "Flat",
@@ -1838,6 +2897,14 @@
      "carpet_sqm": 13315.82
     }
    ],
+   "flat_sizes_sqm": {
+    "349": 2,
+    "345": 34,
+    "444": 2
+   },
+   "flats_filed": 38,
+   "flats_booked": 0,
+   "bungalows": false,
    "carpet_sqm_min": 345.0,
    "carpet_sqm_max": 444.34,
    "units_total": 38,
@@ -1864,7 +2931,7 @@
    "bhk": [
     3
    ],
-   "bhk_how": "estimated from average carpet 109 sq m",
+   "bhk_how": "estimated from RERA flat sizes (8 x 107 sq m, 84 x 109 sq m, 8 x 110 sq m, 4 x 111 sq m)",
    "inventory": [
     {
      "type": "residential apartments",
@@ -1879,6 +2946,15 @@
      "carpet_sqm": 11347.16
     }
    ],
+   "flat_sizes_sqm": {
+    "109": 84,
+    "111": 4,
+    "110": 8,
+    "107": 8
+   },
+   "flats_filed": 104,
+   "flats_booked": 44,
+   "bungalows": false,
    "carpet_sqm_min": 106.88,
    "carpet_sqm_max": 110.7,
    "units_total": 104,
@@ -1888,6 +2964,48 @@
    "brochure": "https://gujrera.gujarat.gov.in/vdms/download/09Z1J2UROF5JLX4ED9ULI7Y6T3SCR7A2XPDZB7G797KUCAB9GX",
    "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/OYVV9L0R2U4XUFP2BA13HABHBVQNWZELPKM16WYWK7U69HJ8OD",
    "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/P79C84M2GW8DSUZ68VDWDRY4TO8CK5PFDR01PBL6FQB6VZQ11E"
+  },
+  {
+   "rera_id": 20771,
+   "name": "Vega",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/RAA13249/050424/311229",
+   "lat": 22.264909,
+   "lon": 70.756272,
+   "near_km": 1.29,
+   "type": "Residential/Group Housing",
+   "description": "RESIDENTIAL FLATS",
+   "address": "MOTAMAVARAJKOT",
+   "start": "04-11-2023",
+   "end": "30-04-2030",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (56 x 219 sq m, 56 x 246 sq m)",
+   "inventory": [
+    {
+     "type": "Flat",
+     "count": 112,
+     "booked": 0,
+     "carpet_sqm": 26016.48
+    }
+   ],
+   "flat_sizes_sqm": {
+    "246": 56,
+    "219": 56
+   },
+   "flats_filed": 112,
+   "flats_booked": 42,
+   "bungalows": false,
+   "carpet_sqm_min": 218.8,
+   "carpet_sqm_max": 245.78,
+   "units_total": 112,
+   "cost_min": 9000000.0,
+   "cost_max": 10000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/P2wPzCWmA6AGhLraVyqDTPG8Xarzrdk8plaDhhJgLwzIi8DRHPqbSPZUnMbLdpoiLlBUiCYqLvyyb83DC9o",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/32wPzgWgz6z0h9qaDuq02PkQXM0zRdk8MlQQhhXgz7z108XCHyrW5UXrYMxgdbkiadBJAcZhA4f0036GDYpWTgWX9Xqg",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/4mzPgDWn96hGhL1aHxqaJPjzX3qzmbkiBlzKhEXg8dzKa8YfHz0b27ZAHM0LdpeiCiBBiCYoLcgyI93929q",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/33BPiDWnx60EhrqaD9qWTPGAX28zMbkiolaKhcIgyczLa8rDHasWxPXqFMaLd1eipMBQtcjoA5e0dd6fKYhRT9WX93q5"
   },
   {
    "rera_id": 9910,
@@ -1914,6 +3032,14 @@
      "carpet_sqm": 13691.62
     }
    ],
+   "flat_sizes_sqm": {
+    "89": 108,
+    "116": 28,
+    "210": 4
+   },
+   "flats_filed": 140,
+   "flats_booked": 94,
+   "bungalows": false,
    "carpet_sqm_min": 89.015,
    "carpet_sqm_max": 210.055,
    "units_total": 140,
@@ -1923,6 +3049,93 @@
    "brochure": "https://gujrera.gujarat.gov.in/vdms/download/998BPDKZABLHJPO7NUAGOAIFG8NUS6G19OFVXVLBZO7VEPIT5B",
    "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/KTBNHAOQ94DJRN0SJ5WSG5Y5WGFAZRKTWSE5O6Y2UKOVFIWAII",
    "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/0TAUPSXXKJOL25Z1SAID79XT7TI2VQODQ7ZAUQGUZNE9OB7IRL"
+  },
+  {
+   "rera_id": 5839,
+   "name": "Alpine Woods",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA04048/EX1/150719",
+   "lat": 22.26177,
+   "lon": 70.753743,
+   "near_km": 1.3,
+   "type": "Residential/Group Housing",
+   "description": "ACROPOLIS INFRA IS GOING TO DEVELOP 3 BHK FLATS IN ONE WING HAVING 5 FLOORS",
+   "address": "REVENUE SURVEY NO 140/2 PLOT NO 10+11+12+13ALPINE WOODS, OPP ARJUN PARTY PLOT, SECOND RING ROAD, MOTA MAUVA, RAJKOT",
+   "start": "01-02-2018",
+   "end": "30-11-2020",
+   "rera_status": "New",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "FLATS",
+     "count": 10,
+     "booked": null,
+     "carpet_sqm": 1051.5
+    }
+   ],
+   "flat_sizes_sqm": {
+    "105": 10
+   },
+   "flats_filed": 10,
+   "flats_booked": 9,
+   "bungalows": false,
+   "carpet_sqm_min": 105.15,
+   "carpet_sqm_max": 105.15,
+   "units_total": 10,
+   "cost_min": 2000000.0,
+   "cost_max": 2000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/7P4UBFL6C2C0EWXB189J64RK5YBMNRYAQ2TJUCD64J4VA8VFGF",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/2227G8Y9KPDDKZXLPCO9M3PNSN97DDNTV6982G2KXXII9Y9U44",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/5HED276P3WMXCV7U32ZJNLFJ3P0Y98EM9864D8MXZ1RR4CV53K",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/KOERGEVRKP0LO5D65FUQ1D2Z147T887UP9IW2WQMEYZ0RPY1Z2"
+  },
+  {
+   "rera_id": 4094,
+   "name": "Saketheights",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA02403/190418",
+   "lat": 22.264172,
+   "lon": 70.755904,
+   "near_km": 1.3,
+   "type": "Residential/Group Housing",
+   "description": "DEVELOPMENT OF  RESIDENTIAL FLAT  90 UNITS HAVING 3 WINGS",
+   "address": "SAKET HEIGHTS AMBICA TOWNSHIP OPP MAVDI POLICE HQ (RURAL)NR. COPPER ELLIGANCE RAJKOT",
+   "start": "27-03-2015",
+   "end": "30-09-2018",
+   "rera_status": "Ongoing",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "estimated from RERA flat sizes (9 x 87 sq m, 18 x 89 sq m, 36 x 92 sq m, 6 x 102 sq m, 18 x 106 sq m, 3 x 107 sq m)",
+   "inventory": [
+    {
+     "type": "FLAT",
+     "count": 56,
+     "booked": null,
+     "carpet_sqm": 5317.49
+    }
+   ],
+   "flat_sizes_sqm": {
+    "92": 36,
+    "87": 9,
+    "89": 18,
+    "107": 3,
+    "106": 18,
+    "102": 6
+   },
+   "flats_filed": 90,
+   "flats_booked": 53,
+   "bungalows": false,
+   "carpet_sqm_min": 87.0,
+   "carpet_sqm_max": 106.87,
+   "units_total": 90,
+   "cost_min": 2500000.0,
+   "cost_max": 3150000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/0RUTMPF7UB569XHM585EJE2X77BHX0U8KC5A0SUR82RWESNLFD",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/Y3ROC7VC63KUYNLH06L9UH9QIM7SEAGLKJB4HVEAATW9CCI2SJ",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/KQXYB3XBX2W5RG64V5MXXRZ3KJI8GE9J98MCIIATKKL197LY35",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/PZJK86ATCIJETK9KKM2DH5BSTIPMYWQPDRD2GYMIG8OFHXSU3X"
   },
   {
    "rera_id": 9887,
@@ -1949,6 +3162,12 @@
      "carpet_sqm": 806.3
     }
    ],
+   "flat_sizes_sqm": {
+    "85": 10
+   },
+   "flats_filed": 10,
+   "flats_booked": 1,
+   "bungalows": false,
    "carpet_sqm_min": 84.62,
    "carpet_sqm_max": 84.62,
    "units_total": 10,
@@ -1984,6 +3203,12 @@
      "carpet_sqm": 88.95
     }
    ],
+   "flat_sizes_sqm": {
+    "89": 10
+   },
+   "flats_filed": 10,
+   "flats_booked": 5,
+   "bungalows": false,
    "carpet_sqm_min": 88.95,
    "carpet_sqm_max": 88.95,
    "units_total": 10,
@@ -2010,7 +3235,7 @@
    "bhk": [
     4
    ],
-   "bhk_how": "estimated from average carpet 212 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (52 x 212 sq m)",
    "inventory": [
     {
      "type": "Residential",
@@ -2019,6 +3244,12 @@
      "carpet_sqm": 5511.48
     }
    ],
+   "flat_sizes_sqm": {
+    "212": 52
+   },
+   "flats_filed": 52,
+   "flats_booked": 28,
+   "bungalows": false,
    "carpet_sqm_min": 211.98,
    "carpet_sqm_max": 211.98,
    "units_total": 26,
@@ -2043,9 +3274,10 @@
    "end": "31-12-2023",
    "rera_status": "New",
    "bhk": [
-    2
+    2,
+    3
    ],
-   "bhk_how": "estimated from average carpet 56 sq m",
+   "bhk_how": "estimated from RERA flat sizes (7 x 52 sq m, 7 x 55 sq m, 7 x 57 sq m, 7 x 59 sq m)",
    "inventory": [
     {
      "type": "Residential Flats",
@@ -2072,6 +3304,15 @@
      "carpet_sqm": 412.44
     }
    ],
+   "flat_sizes_sqm": {
+    "59": 7,
+    "57": 7,
+    "52": 7,
+    "55": 7
+   },
+   "flats_filed": 28,
+   "flats_booked": 22,
+   "bungalows": false,
    "carpet_sqm_min": 51.79,
    "carpet_sqm_max": 58.92,
    "units_total": 28,
@@ -2081,6 +3322,52 @@
    "brochure": "https://gujrera.gujarat.gov.in/vdms/download/LLDZ2J6WTQMFPUFQBWY9FHID6CW01R51W1L8062IX5A3XFTVXL",
    "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/0XCM5XRNAS92BJMGF57H5RPS7DA6W2LXRESJ0WSR6Y42I72EOI",
    "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/TOLM1SW42WFRSJUIXGE0V7GKEKMT08NP8HZYHFT9YS3DGBZL4E"
+  },
+  {
+   "rera_id": 7297,
+   "name": "Sky Diamond",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA04537/A1R/211021",
+   "lat": 22.264377,
+   "lon": 70.757195,
+   "near_km": 1.41,
+   "type": "Residential/Group Housing",
+   "description": "MAGNIFICENT 4 BHK APPARTMENTS",
+   "address": "2ND 150 FEET RING ROAD,MOTA MAVA, RAJKOT",
+   "start": "19-09-2018",
+   "end": "30-06-2023",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 88,
+     "booked": 16,
+     "carpet_sqm": 14257.7
+    }
+   ],
+   "flat_sizes_sqm": {
+    "175": 22,
+    "186": 18,
+    "187": 4,
+    "139": 22,
+    "148": 18,
+    "149": 4
+   },
+   "flats_filed": 88,
+   "flats_booked": 60,
+   "bungalows": false,
+   "carpet_sqm_min": 139.03,
+   "carpet_sqm_max": 186.94,
+   "units_total": 88,
+   "cost_min": 4500000.0,
+   "cost_max": 6500000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/XOJ042A5001QWJ9U6YNQ8CF6YT5EHZ6S95RTUPKSDDEXTH803D",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/7DPYMO2CJGUTYXP1374A0J6KTL0W7PQ7UBRN2TZNQVRISVO57F",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/4GTLXDX7FUX1APNATW4CR9D8TVUNY0SRNQW9I6SHT2XBQQGI25",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/50B6FMFICWI043XXDHKHBJBJSQCEB7ODV70JNBBOXS1JCSHM3B"
   },
   {
    "rera_id": 11955,
@@ -2107,6 +3394,22 @@
      "carpet_sqm": 5555.55
     }
    ],
+   "flat_sizes_sqm": {
+    "68": 5,
+    "78": 10,
+    "66": 5,
+    "64": 5,
+    "77": 10,
+    "69": 15,
+    "70": 10,
+    "67": 5,
+    "76": 5,
+    "48": 5,
+    "65": 5
+   },
+   "flats_filed": 80,
+   "flats_booked": 56,
+   "bungalows": false,
    "carpet_sqm_min": 47.54,
    "carpet_sqm_max": 78.5,
    "units_total": 80,
@@ -2142,6 +3445,17 @@
      "carpet_sqm": 12328.18
     }
    ],
+   "flat_sizes_sqm": {
+    "52": 23,
+    "51": 24,
+    "84": 24,
+    "82": 24,
+    "88": 24,
+    "87": 44
+   },
+   "flats_filed": 163,
+   "flats_booked": 100,
+   "bungalows": false,
    "carpet_sqm_min": 51.34,
    "carpet_sqm_max": 87.5,
    "units_total": 163,
@@ -2177,6 +3491,13 @@
      "carpet_sqm": 864.0
     }
    ],
+   "flat_sizes_sqm": {
+    "86": 5,
+    "87": 5
+   },
+   "flats_filed": 10,
+   "flats_booked": 10,
+   "bungalows": false,
    "carpet_sqm_min": 86.11,
    "carpet_sqm_max": 86.69,
    "units_total": 10,
@@ -2203,7 +3524,7 @@
    "bhk": [
     4
    ],
-   "bhk_how": "estimated from average carpet 189 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (6 x 182 sq m, 72 x 190 sq m)",
    "inventory": [
     {
      "type": "Flat",
@@ -2212,6 +3533,13 @@
      "carpet_sqm": 14750.34
     }
    ],
+   "flat_sizes_sqm": {
+    "190": 72,
+    "182": 6
+   },
+   "flats_filed": 78,
+   "flats_booked": 30,
+   "bungalows": false,
    "carpet_sqm_min": 181.63,
    "carpet_sqm_max": 189.73,
    "units_total": 78,
@@ -2221,6 +3549,50 @@
    "brochure": "https://gujrera.gujarat.gov.in/vdms/download/4QPPtgWgA6AGhL2a1uq0TPGXXZ9zNpkmMlQJhbWgZczth8q0He9W4yX6ZMgAd5liPABUickpAHg0a8601Y9WTgVXFXqg",
    "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/PQPPtFWpz6zihqraV8qV4PyAX2Lzldk8olBkhNugzczJI81fHzrbTHZ8YMwyd6kiBDBJiCYmLf0yhr3RC9o",
    "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/P5DPCgWg96hDhm2a1Yqb3PVzX39zNKkZLlADhEKgmdzJi8Y0HesWxHXDXMuLd1eipDBDgcppAHf00M6DDYp0TijXpMq4"
+  },
+  {
+   "rera_id": 8914,
+   "name": "Navtan",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA06019/110919",
+   "lat": 22.280784,
+   "lon": 70.753387,
+   "near_km": 1.44,
+   "type": "Residential/Group Housing",
+   "description": "LOW RISE RESIDENTIAL BUILDING",
+   "address": "Plot no 67, TP NO. 5 (NANAMAVA) , FP NO.166,OP NO.11REVENUE SURVEY NO.96, MOJE - NANAMAVA,TAL - RAJKOT,DIST - RAJKOT",
+   "start": "25-06-2019",
+   "end": "30-09-2022",
+   "rera_status": "New",
+   "bhk": [
+    1
+   ],
+   "bhk_how": "estimated from RERA flat sizes (10 x 25 sq m, 10 x 26 sq m, 5 x 27 sq m, 5 x 29 sq m)",
+   "inventory": [
+    {
+     "type": "RESIDENTIAL FALTS",
+     "count": 30,
+     "booked": null,
+     "carpet_sqm": 789.1
+    }
+   ],
+   "flat_sizes_sqm": {
+    "25": 10,
+    "26": 10,
+    "29": 5,
+    "27": 5
+   },
+   "flats_filed": 30,
+   "flats_booked": 21,
+   "bungalows": false,
+   "carpet_sqm_min": 24.91,
+   "carpet_sqm_max": 28.98,
+   "units_total": 30,
+   "cost_min": 500000.0,
+   "cost_max": 800000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/L0UGOGMOKP41J5YU4F0TOAUMVZRZTV8X2PTI6AL7PLRJFQ3NBV",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/XMXRSQT4QC892J61USBY0AB72WYYVOYDU7V0FGQPYCE5K3QQ92",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/G7DUDKMMZ71DG13SJD1C5AJIR82KG8AL618TV4QVKI0G0TQZCE",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/0HLCUCOX18ZKJU4Y4S5S9ZIIK5U7SA20EGPQ5AN0BU1ZFHXEFS"
   },
   {
    "rera_id": 4203,
@@ -2253,6 +3625,14 @@
      "carpet_sqm": 2301.8
     }
    ],
+   "flat_sizes_sqm": {
+    "47": 13,
+    "48": 24,
+    "49": 11
+   },
+   "flats_filed": 48,
+   "flats_booked": 39,
+   "bungalows": false,
    "carpet_sqm_min": 46.65,
    "carpet_sqm_max": 103.5,
    "units_total": 50,
@@ -2277,9 +3657,10 @@
    "end": "30-04-2028",
    "rera_status": "New",
    "bhk": [
+    3,
     4
    ],
-   "bhk_how": "estimated from average carpet 152 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (1 x 84 sq m, 1 x 87 sq m, 25 x 157 sq m)",
    "inventory": [
     {
      "type": "Shop",
@@ -2294,6 +3675,14 @@
      "carpet_sqm": 4097.23
     }
    ],
+   "flat_sizes_sqm": {
+    "84": 1,
+    "157": 25,
+    "87": 1
+   },
+   "flats_filed": 27,
+   "flats_booked": 8,
+   "bungalows": false,
    "carpet_sqm_min": 15.67,
    "carpet_sqm_max": 263.33,
    "units_total": 45,
@@ -2320,7 +3709,7 @@
    "bhk": [
     2
    ],
-   "bhk_how": "estimated from average carpet 38 sq m",
+   "bhk_how": "estimated from RERA flat sizes (112 x 38 sq m)",
    "inventory": [
     {
      "type": "Residential",
@@ -2329,6 +3718,12 @@
      "carpet_sqm": 4204.48
     }
    ],
+   "flat_sizes_sqm": {
+    "38": 112
+   },
+   "flats_filed": 112,
+   "flats_booked": 109,
+   "bungalows": false,
    "carpet_sqm_min": 37.54,
    "carpet_sqm_max": 37.54,
    "units_total": 112,
@@ -2355,7 +3750,7 @@
    "bhk": [
     2
    ],
-   "bhk_how": "estimated from average carpet 37 sq m",
+   "bhk_how": "estimated from RERA flat sizes (32 x 37 sq m)",
    "inventory": [
     {
      "type": "Residential",
@@ -2364,6 +3759,12 @@
      "carpet_sqm": 1198.72
     }
    ],
+   "flat_sizes_sqm": {
+    "37": 32
+   },
+   "flats_filed": 32,
+   "flats_booked": 32,
+   "bungalows": false,
    "carpet_sqm_min": 37.46,
    "carpet_sqm_max": 37.46,
    "units_total": 32,
@@ -2399,6 +3800,13 @@
      "carpet_sqm": 6391.26
     }
    ],
+   "flat_sizes_sqm": {
+    "323": 2,
+    "319": 18
+   },
+   "flats_filed": 20,
+   "flats_booked": 2,
+   "bungalows": false,
    "carpet_sqm_min": 319.15,
    "carpet_sqm_max": 323.28,
    "units_total": 20,
@@ -2434,6 +3842,15 @@
      "carpet_sqm": 1470.1
     }
    ],
+   "flat_sizes_sqm": {
+    "67": 5,
+    "80": 5,
+    "73": 5,
+    "74": 5
+   },
+   "flats_filed": 20,
+   "flats_booked": 17,
+   "bungalows": false,
    "carpet_sqm_min": 66.85,
    "carpet_sqm_max": 79.7,
    "units_total": 20,
@@ -2458,9 +3875,10 @@
    "end": "30-04-2029",
    "rera_status": "New",
    "bhk": [
+    3,
     4
    ],
-   "bhk_how": "estimated from average carpet 138 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (70 x 138 sq m, 4 x 139 sq m, 2 x 141 sq m)",
    "inventory": [
     {
      "type": "Flat",
@@ -2469,6 +3887,14 @@
      "carpet_sqm": 10503.52
     }
    ],
+   "flat_sizes_sqm": {
+    "139": 4,
+    "138": 70,
+    "141": 2
+   },
+   "flats_filed": 76,
+   "flats_booked": 17,
+   "bungalows": false,
    "carpet_sqm_min": 138.08,
    "carpet_sqm_max": 141.44,
    "units_total": 76,
@@ -2504,6 +3930,14 @@
      "carpet_sqm": 8933.36
     }
    ],
+   "flat_sizes_sqm": {
+    "142": 4,
+    "141": 4,
+    "139": 56
+   },
+   "flats_filed": 64,
+   "flats_booked": 38,
+   "bungalows": false,
    "carpet_sqm_min": 139.31,
    "carpet_sqm_max": 142.42,
    "units_total": 64,
@@ -2539,6 +3973,12 @@
      "carpet_sqm": 21012.16
     }
    ],
+   "flat_sizes_sqm": {
+    "101": 208
+   },
+   "flats_filed": 208,
+   "flats_booked": 179,
+   "bungalows": false,
    "carpet_sqm_min": 101.02,
    "carpet_sqm_max": 101.02,
    "units_total": 208,
@@ -2565,7 +4005,7 @@
    "bhk": [
     4
    ],
-   "bhk_how": "estimated from average carpet 200 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (6 x 160 sq m, 9 x 161 sq m, 7 x 164 sq m, 6 x 168 sq m, 4 x 326 sq m, 4 x 329 sq m)",
    "inventory": [
     {
      "type": "FLAT",
@@ -2574,6 +4014,17 @@
      "carpet_sqm": 7192.18
     }
    ],
+   "flat_sizes_sqm": {
+    "161": 9,
+    "164": 7,
+    "326": 4,
+    "168": 6,
+    "160": 6,
+    "329": 4
+   },
+   "flats_filed": 36,
+   "flats_booked": 34,
+   "bungalows": false,
    "carpet_sqm_min": 159.68,
    "carpet_sqm_max": 328.53,
    "units_total": 36,
@@ -2598,9 +4049,10 @@
    "end": "30-06-2021",
    "rera_status": "New",
    "bhk": [
+    3,
     4
    ],
-   "bhk_how": "estimated from average carpet 125 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (43 x 102 sq m, 4 x 106 sq m, 36 x 126 sq m, 4 x 129 sq m, 24 x 155 sq m, 2 x 159 sq m)",
    "inventory": [
     {
      "type": "Residential",
@@ -2609,6 +4061,18 @@
      "carpet_sqm": 14613.57
     }
    ],
+   "flat_sizes_sqm": {
+    "159": 2,
+    "155": 24,
+    "129": 4,
+    "126": 36,
+    "177": 4,
+    "106": 4,
+    "102": 43
+   },
+   "flats_filed": 117,
+   "flats_booked": 111,
+   "bungalows": false,
    "carpet_sqm_min": 102.49,
    "carpet_sqm_max": 177.34,
    "units_total": 117,
@@ -2635,7 +4099,7 @@
    "bhk": [
     3
    ],
-   "bhk_how": "estimated from average carpet 88 sq m",
+   "bhk_how": "estimated from RERA flat sizes (7 x 86 sq m, 7 x 91 sq m)",
    "inventory": [
     {
      "type": "SHOPS",
@@ -2650,6 +4114,13 @@
      "carpet_sqm": 1238.93
     }
    ],
+   "flat_sizes_sqm": {
+    "86": 7,
+    "91": 7
+   },
+   "flats_filed": 14,
+   "flats_booked": 0,
+   "bungalows": false,
    "carpet_sqm_min": 11.13,
    "carpet_sqm_max": 91.09,
    "units_total": 22,
@@ -2674,9 +4145,10 @@
    "end": "30-09-2022",
    "rera_status": "New",
    "bhk": [
-    2
+    2,
+    3
    ],
-   "bhk_how": "estimated from average carpet 57 sq m",
+   "bhk_how": "estimated from RERA flat sizes (5 x 50 sq m, 5 x 59 sq m, 5 x 61 sq m)",
    "inventory": [
     {
      "type": "Residential",
@@ -2685,6 +4157,14 @@
      "carpet_sqm": 848.2
     }
    ],
+   "flat_sizes_sqm": {
+    "61": 5,
+    "50": 5,
+    "59": 5
+   },
+   "flats_filed": 15,
+   "flats_booked": 2,
+   "bungalows": false,
    "carpet_sqm_min": 50.03,
    "carpet_sqm_max": 60.94,
    "units_total": 15,
@@ -2720,6 +4200,12 @@
      "carpet_sqm": 4147.0
     }
    ],
+   "flat_sizes_sqm": {
+    "173": 24
+   },
+   "flats_filed": 24,
+   "flats_booked": 23,
+   "bungalows": false,
    "carpet_sqm_min": 172.8,
    "carpet_sqm_max": 172.8,
    "units_total": 24,
@@ -2746,7 +4232,7 @@
    "bhk": [
     4
    ],
-   "bhk_how": "estimated from average carpet 264 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (58 x 249 sq m, 60 x 251 sq m, 4 x 253 sq m, 2 x 255 sq m, 2 x 265 sq m, 2 x 267 sq m)",
    "inventory": [
     {
      "type": "RESIDENTIAL FLATS",
@@ -2755,6 +4241,22 @@
      "carpet_sqm": 43809.82
     }
    ],
+   "flat_sizes_sqm": {
+    "255": 2,
+    "249": 58,
+    "464": 4,
+    "267": 2,
+    "265": 2,
+    "251": 60,
+    "253": 4,
+    "294": 1,
+    "299": 1,
+    "290": 30,
+    "291": 2
+   },
+   "flats_filed": 166,
+   "flats_booked": 76,
+   "bungalows": false,
    "carpet_sqm_min": 249.3,
    "carpet_sqm_max": 464.23,
    "units_total": 166,
@@ -2790,6 +4292,12 @@
      "carpet_sqm": 55.96
     }
    ],
+   "flat_sizes_sqm": {
+    "54": 10
+   },
+   "flats_filed": 10,
+   "flats_booked": 7,
+   "bungalows": false,
    "carpet_sqm_min": 54.04,
    "carpet_sqm_max": 54.04,
    "units_total": 10,
@@ -2816,7 +4324,7 @@
    "bhk": [
     4
    ],
-   "bhk_how": "estimated from average carpet 225 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (116 x 225 sq m, 1 x 226 sq m, 2 x 228 sq m, 1 x 229 sq m)",
    "inventory": [
     {
      "type": "Flat",
@@ -2825,6 +4333,15 @@
      "carpet_sqm": 27028.19
     }
    ],
+   "flat_sizes_sqm": {
+    "225": 116,
+    "229": 1,
+    "226": 1,
+    "228": 2
+   },
+   "flats_filed": 120,
+   "flats_booked": 68,
+   "bungalows": false,
    "carpet_sqm_min": 224.72,
    "carpet_sqm_max": 229.19,
    "units_total": 120,
@@ -2851,7 +4368,7 @@
    "bhk": [
     2
    ],
-   "bhk_how": "estimated from average carpet 53 sq m",
+   "bhk_how": "estimated from RERA flat sizes (2 x 44 sq m, 8 x 55 sq m)",
    "inventory": [
     {
      "type": "Residential",
@@ -2860,6 +4377,13 @@
      "carpet_sqm": 528.66
     }
    ],
+   "flat_sizes_sqm": {
+    "55": 8,
+    "44": 2
+   },
+   "flats_filed": 10,
+   "flats_booked": 0,
+   "bungalows": false,
    "carpet_sqm_min": 44.37,
    "carpet_sqm_max": 54.99,
    "units_total": 10,
@@ -2886,7 +4410,7 @@
    "bhk": [
     4
    ],
-   "bhk_how": "estimated from average carpet 155 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (10 x 155 sq m)",
    "inventory": [
     {
      "type": "RESIDENTIAL",
@@ -2895,6 +4419,12 @@
      "carpet_sqm": 1553.7
     }
    ],
+   "flat_sizes_sqm": {
+    "155": 10
+   },
+   "flats_filed": 10,
+   "flats_booked": 0,
+   "bungalows": false,
    "carpet_sqm_min": 155.37,
    "carpet_sqm_max": 155.37,
    "units_total": 10,
@@ -2936,6 +4466,13 @@
      "carpet_sqm": 313.8
     }
    ],
+   "flat_sizes_sqm": {
+    "70": 2,
+    "87": 2
+   },
+   "flats_filed": 4,
+   "flats_booked": 1,
+   "bungalows": false,
    "carpet_sqm_min": 13.83,
    "carpet_sqm_max": 86.86,
    "units_total": 14,
@@ -2945,6 +4482,47 @@
    "brochure": "https://gujrera.gujarat.gov.in/vdms/download/PSPPtDWn86gDhmraVYqb2PkzX3rzrdk80lPBhDjga4z1o87fHz0W3HXDYMxAd5eipiBP4cCnA600Q96CDYp0TiyXmYqI",
    "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/PmBPigWgz6zyhd7aC8qVJPjUXgHz7dk8plaJhOtgzuzE08DDHaqbSXZamMRZd5eiCdBD4CIoLcgyId3I29q",
    "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/PSBPiGWqy6yEhr2a17qURPpqXu8zMskWLlABhDIgk5zIS82fHzqWARXaYMxAd5giviBPAcZpAHh0kr6aDYpaThkXqgqG"
+  },
+  {
+   "rera_id": 8830,
+   "name": "Alaska",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA06143/051019",
+   "lat": 22.272169,
+   "lon": 70.761875,
+   "near_km": 1.73,
+   "type": "Residential/Group Housing",
+   "description": "Alaska Residential Flats",
+   "address": "Revenue Survey No 36, TP Schema No. 3(Nanamava) Plot no 4 to 17,O.P NO.2/P, F P NO 8/P, RAJKOT",
+   "start": "04-07-2019",
+   "end": "30-06-2024",
+   "rera_status": "New",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "estimated from RERA flat sizes (32 x 102 sq m)",
+   "inventory": [
+    {
+     "type": "Residential Flat",
+     "count": 32,
+     "booked": null,
+     "carpet_sqm": 3256.0
+    }
+   ],
+   "flat_sizes_sqm": {
+    "102": 32
+   },
+   "flats_filed": 32,
+   "flats_booked": 31,
+   "bungalows": false,
+   "carpet_sqm_min": 101.75,
+   "carpet_sqm_max": 101.75,
+   "units_total": 32,
+   "cost_min": 4200000.0,
+   "cost_max": 4850000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/6FYX8N3TFN6V6WR9MW1KAHDBVIN7XJH7GX3EU46HQ1JEFTD97G",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/VKH3BB4FJ45LJD4A0VCPSR4JJ0ASFJ6BKFFST9ED94AMTKD9KB",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/1WZ0Q2MA9YY9WCPK83UBDELGAMCR7TQYSS8U0RUS425WI8XI5Y",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/HJXD501UXXDS6J6V8Z4TJIP9F3IR7UU2CK7BIKYXHIGBZ78YDV"
   },
   {
    "rera_id": 8491,
@@ -2971,6 +4549,10 @@
      "carpet_sqm": 13184.0
     }
    ],
+   "flat_sizes_sqm": {},
+   "flats_filed": 0,
+   "flats_booked": 0,
+   "bungalows": false,
    "carpet_sqm_min": 41.2,
    "carpet_sqm_max": 41.2,
    "units_total": 320,
@@ -2995,9 +4577,10 @@
    "end": "31-07-2019",
    "rera_status": "Ongoing",
    "bhk": [
+    3,
     4
    ],
-   "bhk_how": "estimated from average carpet 142 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (2 x 101 sq m, 162 x 116 sq m, 1 x 180 sq m, 4 x 184 sq m, 14 x 187 sq m, 1 x 188 sq m)",
    "inventory": [
     {
      "type": "RESIDENTIAL FLAT",
@@ -3006,6 +4589,20 @@
      "carpet_sqm": 35544.06
     }
    ],
+   "flat_sizes_sqm": {
+    "193": 44,
+    "184": 4,
+    "116": 162,
+    "187": 14,
+    "101": 2,
+    "191": 11,
+    "198": 11,
+    "180": 1,
+    "188": 1
+   },
+   "flats_filed": 250,
+   "flats_booked": 117,
+   "bungalows": false,
    "carpet_sqm_min": 101.1,
    "carpet_sqm_max": 198.19,
    "units_total": 250,
@@ -3041,6 +4638,14 @@
      "carpet_sqm": 12710.7
     }
    ],
+   "flat_sizes_sqm": {
+    "165": 66,
+    "158": 6,
+    "141": 6
+   },
+   "flats_filed": 78,
+   "flats_booked": 26,
+   "bungalows": false,
    "carpet_sqm_min": 140.76,
    "carpet_sqm_max": 165.4,
    "units_total": 78,
@@ -3067,7 +4672,7 @@
    "bhk": [
     1
    ],
-   "bhk_how": "estimated from average carpet 27 sq m",
+   "bhk_how": "estimated from RERA flat sizes (180 x 27 sq m)",
    "inventory": [
     {
      "type": "Residential",
@@ -3076,6 +4681,12 @@
      "carpet_sqm": 4865.4
     }
    ],
+   "flat_sizes_sqm": {
+    "27": 180
+   },
+   "flats_filed": 180,
+   "flats_booked": 177,
+   "bungalows": false,
    "carpet_sqm_min": 27.03,
    "carpet_sqm_max": 27.03,
    "units_total": 180,
@@ -3117,6 +4728,15 @@
      "carpet_sqm": 24087.16
     }
    ],
+   "flat_sizes_sqm": {
+    "125": 64,
+    "145": 34,
+    "150": 34,
+    "96": 64
+   },
+   "flats_filed": 196,
+   "flats_booked": 121,
+   "bungalows": false,
    "carpet_sqm_min": 51.21,
    "carpet_sqm_max": 149.59,
    "units_total": 237,
@@ -3152,6 +4772,13 @@
      "carpet_sqm": 7904.68
     }
    ],
+   "flat_sizes_sqm": {
+    "131": 28,
+    "101": 42
+   },
+   "flats_filed": 70,
+   "flats_booked": 1,
+   "bungalows": false,
    "carpet_sqm_min": 100.96,
    "carpet_sqm_max": 130.87,
    "units_total": 70,
@@ -3176,9 +4803,10 @@
    "end": "30-03-2025",
    "rera_status": "New",
    "bhk": [
-    2
+    2,
+    3
    ],
-   "bhk_how": "estimated from average carpet 60 sq m",
+   "bhk_how": "estimated from RERA flat sizes (7 x 57 sq m, 28 x 60 sq m, 7 x 61 sq m, 14 x 62 sq m)",
    "inventory": [
     {
      "type": "RESIDENTIAL",
@@ -3187,6 +4815,15 @@
      "carpet_sqm": 3378.41
     }
    ],
+   "flat_sizes_sqm": {
+    "61": 7,
+    "57": 7,
+    "60": 28,
+    "62": 14
+   },
+   "flats_filed": 56,
+   "flats_booked": 28,
+   "bungalows": false,
    "carpet_sqm_min": 57.05,
    "carpet_sqm_max": 62.42,
    "units_total": 56,
@@ -3196,6 +4833,88 @@
    "brochure": "https://gujrera.gujarat.gov.in/vdms/download/RNVX5C75FFPAVPTUU6UR0FG5WN5UGUNP0N8ZCTUFDARDFG5ISK",
    "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/K0J82OBP8RP0TN1VJSVFY16O0PA5B3O5G3SER9P66F3LWWDUJS",
    "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/7ND91WDKEWFT9PLTFK3B8PSSX354GB2XARFOL8WOQJR1N671SG"
+  },
+  {
+   "rera_id": 10034,
+   "name": "Sentosa Hill",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA07256/210720",
+   "lat": 22.271295,
+   "lon": 70.762803,
+   "near_km": 1.82,
+   "type": "Residential/Group Housing",
+   "description": "3 BHK LUXURIOUS FLATS",
+   "address": "SENTOSA HILL, OPP. GANDHI SCHOOL STREET,NEAR SHIV GANGA, NANA MAVA MAIN ROAD, RAJKOT.",
+   "start": "22-01-2020",
+   "end": "31-12-2021",
+   "rera_status": "New",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "flat",
+     "count": 10,
+     "booked": null,
+     "carpet_sqm": 849.7
+    }
+   ],
+   "flat_sizes_sqm": {
+    "85": 10
+   },
+   "flats_filed": 10,
+   "flats_booked": 3,
+   "bungalows": false,
+   "carpet_sqm_min": 84.9,
+   "carpet_sqm_max": 85.04,
+   "units_total": 10,
+   "cost_min": 2300000.0,
+   "cost_max": 3000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/AA0IOP3BVNJ0WQ5MJFLKJEEN27ES0OGSOQ96J20D911KN3JW6Y",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/X638VPEW81BTKUOLCODDB02Q39VDUB8BEC8TCETTPVLX8ZCKED",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/XTBW4O27UWOJDUXKH3F0L5DMSR1GU0ZVKGYAGJQVG3N1UIN4J3",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/B5SS2BCIYIYQN10GV5FD21X6G68LF1GWNEWVYWHFWJUNN8WTKI"
+  },
+  {
+   "rera_id": 12297,
+   "name": "Sarvottam Villa",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA08718/030721",
+   "lat": 22.263453,
+   "lon": 70.761294,
+   "near_km": 1.83,
+   "type": "Residential/Group Housing",
+   "description": "2 BHK FLATS",
+   "address": "Nr. Ambe mata temple, opp. Tulshi Apartment,Jivraj park, Ambika Township, Rajkot",
+   "start": "23-01-2020",
+   "end": "31-03-2022",
+   "rera_status": "New",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "2 BHK FLATS",
+     "count": 20,
+     "booked": null,
+     "carpet_sqm": 774.2
+    }
+   ],
+   "flat_sizes_sqm": {
+    "39": 20
+   },
+   "flats_filed": 20,
+   "flats_booked": 17,
+   "bungalows": false,
+   "carpet_sqm_min": 38.65,
+   "carpet_sqm_max": 38.77,
+   "units_total": 20,
+   "cost_min": 950000.0,
+   "cost_max": 1100000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/I9ZCDAXQ7IQVZ6UCIRSETWB0ZAPE9RWHC65QX1HPQYOJTQNLQA",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/JGPI2G7L0QACNX00H9B9639NC3P7WK8N8QKC2EAR7DQ0O5O9AO",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/F8D1TP36BGJJFUB3BLMJRZ6BNMI4M7UPBBMZT0N0LQOL8AJE2Q",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/KGG2ABO9M2QF4O8GD0BWU91ZYTGAV3GVR29RUL2WUUZYPHWB14"
   },
   {
    "rera_id": 10565,
@@ -3213,7 +4932,7 @@
    "bhk": [
     1
    ],
-   "bhk_how": "estimated from average carpet 27 sq m",
+   "bhk_how": "estimated from RERA flat sizes (220 x 27 sq m)",
    "inventory": [
     {
      "type": "Residential",
@@ -3222,6 +4941,12 @@
      "carpet_sqm": 5946.6
     }
    ],
+   "flat_sizes_sqm": {
+    "27": 220
+   },
+   "flats_filed": 220,
+   "flats_booked": 218,
+   "bungalows": false,
    "carpet_sqm_min": 27.03,
    "carpet_sqm_max": 27.03,
    "units_total": 220,
@@ -3231,6 +4956,48 @@
    "brochure": "https://gujrera.gujarat.gov.in/vdms/download/LYL0QTE2T775MLKO848PYELLOZM4Y36BSLCIX2Z9VZW7T09R27",
    "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/NF4V5BXPQOO1XKDTR5XO9P0EJRO7LMT0HCK18XW8RFRJHNYID5",
    "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/JEHEDO2ALKY6O46ZDPAQ9FOI3RN3COQ1DQBA0ZH2LCN44Q3MTK"
+  },
+  {
+   "rera_id": 13197,
+   "name": "Alpha Manglam",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA09498/181221",
+   "lat": 22.273101,
+   "lon": 70.76279,
+   "near_km": 1.84,
+   "type": "Residential/Group Housing",
+   "description": "RESIDENTIAL FLATS",
+   "address": "DIPVAN PARK, BH MAHATMA GANDHI SCHOOL,NANA MAVA MAIN ROAD, RAJKOT",
+   "start": "15-09-2021",
+   "end": "31-12-2023",
+   "rera_status": "New",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "estimated from RERA flat sizes (5 x 72 sq m, 5 x 73 sq m)",
+   "inventory": [
+    {
+     "type": "RESIDENTIAL FLATS",
+     "count": 10,
+     "booked": null,
+     "carpet_sqm": 725.65
+    }
+   ],
+   "flat_sizes_sqm": {
+    "73": 5,
+    "72": 5
+   },
+   "flats_filed": 10,
+   "flats_booked": 2,
+   "bungalows": false,
+   "carpet_sqm_min": 71.65,
+   "carpet_sqm_max": 73.48,
+   "units_total": 10,
+   "cost_min": 2600000.0,
+   "cost_max": 2680000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/8ONK8QTBAT5ZCQZ0RZV83DBHZJU6GGKVLRL821UC26FKYQDIHL",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/3ROIXOIVESTP69Q3QP2X45YAH2XI3VHJ5BER8QHCBC99XWUF4R",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/CO3EWUDK3VEIHX7UHCQBSXUV35G3KSJCZP1IJ00GP0V9YHCOI1",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/F3HDGQYJLDRCLSTTPMCMOM5YRYH3NJ8OQXBM9OLYER6SFO87SZ"
   },
   {
    "rera_id": 21687,
@@ -3263,6 +5030,18 @@
      "carpet_sqm": 38931.4
     }
    ],
+   "flat_sizes_sqm": {
+    "79": 99,
+    "80": 49,
+    "82": 51,
+    "56": 168,
+    "60": 179,
+    "57": 23,
+    "61": 26
+   },
+   "flats_filed": 595,
+   "flats_booked": 161,
+   "bungalows": false,
    "carpet_sqm_min": 20.86,
    "carpet_sqm_max": 409.62,
    "units_total": 813,
@@ -3272,6 +5051,47 @@
    "brochure": "https://gujrera.gujarat.gov.in/vdms/download/PkzPgFWpM6f1h86aK7qUJPjXXZazdskWalDPhDjgaczj08XDHasbsUZXZMvyd6liMABkACWgLGzyRd3IV9Y",
    "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/3kBPigWgz6zEhr3a29qW3PVqXurzrbki0lwJhcWgZczjS82GHYab3GZQnMbzd3diFDBJtCtpLwyyb939G99",
    "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/3mwPzEWo96hHhM2a1yqDSPqUXgbziEkEPlQYhbugavyti9qD2aqbt"
+  },
+  {
+   "rera_id": 17801,
+   "name": "Vraj Corner",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/MAA10790/171022",
+   "lat": 22.26417,
+   "lon": 70.76199,
+   "near_km": 1.86,
+   "type": "Mixed Development",
+   "description": "Mixed Developement",
+   "address": "Opp. Siddhi Heritage, Modi School Road,Ambika Township, VYO Road,",
+   "start": "16-04-2022",
+   "end": "30-11-2024",
+   "rera_status": "New",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "estimated from RERA flat sizes (28 x 52 sq m)",
+   "inventory": [
+    {
+     "type": "Mix Developement",
+     "count": 34,
+     "booked": null,
+     "carpet_sqm": 1577.69
+    }
+   ],
+   "flat_sizes_sqm": {
+    "52": 28
+   },
+   "flats_filed": 28,
+   "flats_booked": 18,
+   "bungalows": false,
+   "carpet_sqm_min": 14.85,
+   "carpet_sqm_max": 52.07,
+   "units_total": 34,
+   "cost_min": 1500000.0,
+   "cost_max": 2700000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/TXBZGWDHQ0NNIYRI4BAB9ZLKFIGLUWLRSMG3IF4GOKUO18PF10",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/DFYPZS7H7P930D3WY6D94BTF3S30MENWODBBSWRN2IBL76QYBF",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/CNA7E1YLDJB51TKATQP34SU003K0KEDMJ9OTHGAHO1S1RX7XQF",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/O1ST3NW04XIO4TYDOI6XF10BZQEMQI2VX5GDHA9VMK1Z8S16DB"
   },
   {
    "rera_id": 9401,
@@ -3289,7 +5109,7 @@
    "bhk": [
     2
    ],
-   "bhk_how": "estimated from average carpet 37 sq m",
+   "bhk_how": "estimated from RERA flat sizes (210 x 37 sq m)",
    "inventory": [
     {
      "type": "Residential",
@@ -3298,6 +5118,12 @@
      "carpet_sqm": 7862.4
     }
    ],
+   "flat_sizes_sqm": {
+    "37": 210
+   },
+   "flats_filed": 210,
+   "flats_booked": 202,
+   "bungalows": false,
    "carpet_sqm_min": 37.44,
    "carpet_sqm_max": 37.44,
    "units_total": 210,
@@ -3307,6 +5133,49 @@
    "brochure": "https://gujrera.gujarat.gov.in/vdms/download/IQGFYXI4GLFCDKS7QRRE0YB4C2IX1W3CG1CF8GFR7Z5D2GT8RR",
    "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/9QS3PEQJRLY4ZV0F0TEDWXQVT95IMYLLZTKFHUNRJCDLM8EFP9",
    "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/W8SRGIBMDGFODZQM6JS3MAMPSDLGZCU3E8N23R6RM2EVMKBYVM"
+  },
+  {
+   "rera_id": 6152,
+   "name": "Silver Flats",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA04149/281118",
+   "lat": 22.273596,
+   "lon": 70.762873,
+   "near_km": 1.86,
+   "type": "Residential/Group Housing",
+   "description": "LOW RAISE RESIDENCE BUILDING WITH FULL AMINITIES AND GOOD VIEW",
+   "address": "SATYA SAI ROADB/H ATMIYA COLLEGE",
+   "start": "24-10-2017",
+   "end": "30-09-2020",
+   "rera_status": "Ongoing",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "estimated from RERA flat sizes (1 x 84 sq m, 8 x 98 sq m, 10 x 99 sq m)",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 19,
+     "booked": 0,
+     "carpet_sqm": 1858.66
+    }
+   ],
+   "flat_sizes_sqm": {
+    "98": 8,
+    "99": 10,
+    "84": 1
+   },
+   "flats_filed": 19,
+   "flats_booked": 5,
+   "bungalows": false,
+   "carpet_sqm_min": 84.16,
+   "carpet_sqm_max": 98.77,
+   "units_total": 19,
+   "cost_min": 3500000.0,
+   "cost_max": 4200000.0,
+   "photo": null,
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/ASP1RLIQQ3QSGNTQQ4MT2DGXGBXNZQRT39RWTGCS3D2K5WCV70",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/ONR7NG1N0IH6XORP0L4BRYM01E624LNA57HBCZAVLUWEGYGVLO",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/6RL49I6H4TREE9SG3U1N8PB74OY12K32BYL7OJE59Q3Z8VLYCQ"
   },
   {
    "rera_id": 9469,
@@ -3324,7 +5193,7 @@
    "bhk": [
     2
    ],
-   "bhk_how": "estimated from average carpet 37 sq m",
+   "bhk_how": "estimated from RERA flat sizes (104 x 37 sq m)",
    "inventory": [
     {
      "type": "Residential",
@@ -3333,6 +5202,12 @@
      "carpet_sqm": 3882.32
     }
    ],
+   "flat_sizes_sqm": {
+    "37": 104
+   },
+   "flats_filed": 104,
+   "flats_booked": 98,
+   "bungalows": false,
    "carpet_sqm_min": 37.33,
    "carpet_sqm_max": 37.33,
    "units_total": 104,
@@ -3342,6 +5217,96 @@
    "brochure": "https://gujrera.gujarat.gov.in/vdms/download/XINUIQIBBK0YX2W4T85B31TZ3GNMPVE01MU8E2CJXS89UKH3K0",
    "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/PJIJ86O0ED1MAV6GV6OHVMSO4U9MJFCD2NAN438CYPOC0110LM",
    "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/3ZFPMFJBR1PC0TJUFA7JAO1NV9XOGQH82J1SHJ5KQTFX3B8KII"
+  },
+  {
+   "rera_id": 9415,
+   "name": "Mahavir Platinum",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA06529/301219",
+   "lat": 22.266798,
+   "lon": 70.715514,
+   "near_km": 1.88,
+   "type": "Residential/Group Housing",
+   "description": "IT IS A LOW RISE PROJECT HAVING RESIDENTIAL FLATS",
+   "address": "159, S.R.NO.:-86-1,86-2,VIRDA VAJDI",
+   "start": "09-04-2019",
+   "end": "30-06-2025",
+   "rera_status": "New",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "estimated from RERA flat sizes (10 x 52 sq m, 5 x 54 sq m)",
+   "inventory": [
+    {
+     "type": "RESIDENTIAL",
+     "count": 15,
+     "booked": null,
+     "carpet_sqm": 788.8
+    }
+   ],
+   "flat_sizes_sqm": {
+    "52": 10,
+    "54": 5
+   },
+   "flats_filed": 15,
+   "flats_booked": 12,
+   "bungalows": false,
+   "carpet_sqm_min": 51.72,
+   "carpet_sqm_max": 53.64,
+   "units_total": 15,
+   "cost_min": 1000000.0,
+   "cost_max": 1400000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/IIZZNM9IRKHHUSS0A9FICZZZ4LP2AGK9S86SF5PQJBURA9SCBY",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/61G337GLBMIR1EZ7409HZBEPL5R8U70DLRZQAVQ29EOX1OHQHP",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/B8EYYV7G4H8S7D09OOZ062B9214OA3G082QCY56MYA9RYAHJ37",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/L4ZP1ED7O3H2C7DKL2E8MOOPX1K06O75U0LB35U5EYAIXNHOKP"
+  },
+  {
+   "rera_id": 10706,
+   "name": "Shubham Green",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA07581/211020",
+   "lat": 22.272908,
+   "lon": 70.7632,
+   "near_km": 1.88,
+   "type": "Residential/Group Housing",
+   "description": "2 Wings of 10 flats each Total 20 residential units",
+   "address": "Ambika Township, Opp Om Hospital , Jivraj Park Main RD, Nana Mava Road , Rajkot",
+   "start": "22-01-2020",
+   "end": "31-03-2022",
+   "rera_status": "New",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "estimated from RERA flat sizes (10 x 48 sq m, 10 x 50 sq m)",
+   "inventory": [
+    {
+     "type": "10 residential flats",
+     "count": 10,
+     "booked": null,
+     "carpet_sqm": 484.3
+    },
+    {
+     "type": "10 residential flats",
+     "count": 10,
+     "booked": null,
+     "carpet_sqm": 498.5
+    }
+   ],
+   "flat_sizes_sqm": {
+    "50": 10,
+    "48": 10
+   },
+   "flats_filed": 20,
+   "flats_booked": 8,
+   "bungalows": false,
+   "carpet_sqm_min": 48.43,
+   "carpet_sqm_max": 49.85,
+   "units_total": 20,
+   "cost_min": 1800000.0,
+   "cost_max": 2200000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/RR1QWO7QAN5IWNZW5YMDV68QXVNCNQ4C7IDLQYRZ7WXYTIFBH1",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/6XUVKUHPL6OT45T4D3VEW4GW1ZAN5ZTL6KUZ7GLLQYEYL6FP71",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/T0BF6EYNHRHYSGA41SJKGVF1RO7Y0V59OZH0RKDL5WP9T3CLQL",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/77COLPFNS9HIOIIVBPDJNB7S9QF68VETDJZ8CAB32KMN0O7E87"
   },
   {
    "rera_id": 7159,
@@ -3368,6 +5333,15 @@
      "carpet_sqm": 11776.59
     }
    ],
+   "flat_sizes_sqm": {
+    "86": 48,
+    "73": 4,
+    "94": 76,
+    "81": 2
+   },
+   "flats_filed": 130,
+   "flats_booked": 73,
+   "bungalows": false,
    "carpet_sqm_min": 72.78,
    "carpet_sqm_max": 94.5,
    "units_total": 130,
@@ -3377,6 +5351,47 @@
    "brochure": "https://gujrera.gujarat.gov.in/vdms/download/24EKOPINORYPHT5Y9ILTGS68994YWC9RHPVE57QIOTY22WROZ0",
    "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/W0QU1B8F0TZ8AT8DG3NNFZCZ60CKDC07HQRVKKUIYOTOSR4BC7",
    "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/T0J0B1BS0F8LLDNZN2LZ3N8X63C2RY54X8UGMNVA3Y82VBTJS0"
+  },
+  {
+   "rera_id": 12700,
+   "name": "Panchtatva-3",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA09595/281221",
+   "lat": 22.272958,
+   "lon": 70.763284,
+   "near_km": 1.89,
+   "type": "Residential/Group Housing",
+   "description": "3 BHK LUXURIOUS FLATS",
+   "address": "Panchtatva -3, Govind Park-2, Opp. Haridwar Hills, 40 Feet Main Road, Nanamava Road, Rajkot",
+   "start": "31-03-2021",
+   "end": "30-06-2025",
+   "rera_status": "New",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "3 BHK ",
+     "count": 14,
+     "booked": null,
+     "carpet_sqm": 1170.4
+    }
+   ],
+   "flat_sizes_sqm": {
+    "84": 14
+   },
+   "flats_filed": 14,
+   "flats_booked": 3,
+   "bungalows": false,
+   "carpet_sqm_min": 83.6,
+   "carpet_sqm_max": 83.6,
+   "units_total": 14,
+   "cost_min": 2800000.0,
+   "cost_max": 2800000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/KOW1ZC0RULY9QF5LIZ36RYM431L4QEI8UAO3DZL9YCL2SLBZ8U",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/VVAC0WF0A3LEAKSXQW3ZG1NZW5RQECTL84IPPI0DG5ADEAHKKC",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/U1K8TTGPJO5B9C3M881TV30FI3T7L9NPTUWKEY5NMZ37CSPLPA",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/LKDZWGOIVXR0T6CTMZL4ECN0J4OJM311QONCX84K4175TQG5C4"
   },
   {
    "rera_id": 9435,
@@ -3394,7 +5409,7 @@
    "bhk": [
     2
    ],
-   "bhk_how": "estimated from average carpet 38 sq m",
+   "bhk_how": "estimated from RERA flat sizes (84 x 38 sq m)",
    "inventory": [
     {
      "type": "Residential",
@@ -3403,6 +5418,12 @@
      "carpet_sqm": 3159.24
     }
    ],
+   "flat_sizes_sqm": {
+    "38": 84
+   },
+   "flats_filed": 84,
+   "flats_booked": 81,
+   "bungalows": false,
    "carpet_sqm_min": 37.57,
    "carpet_sqm_max": 37.63,
    "units_total": 84,
@@ -3429,7 +5450,7 @@
    "bhk": [
     2
    ],
-   "bhk_how": "estimated from average carpet 54 sq m",
+   "bhk_how": "estimated from RERA flat sizes (54 x 53 sq m, 52 x 55 sq m)",
    "inventory": [
     {
      "type": "Shop",
@@ -3450,6 +5471,13 @@
      "carpet_sqm": 5738.18
     }
    ],
+   "flat_sizes_sqm": {
+    "53": 54,
+    "55": 52
+   },
+   "flats_filed": 106,
+   "flats_booked": 31,
+   "bungalows": false,
    "carpet_sqm_min": 13.26,
    "carpet_sqm_max": 2808.9300000000003,
    "units_total": 173,
@@ -3474,9 +5502,10 @@
    "end": "30-04-2029",
    "rera_status": "New",
    "bhk": [
+    3,
     4
    ],
-   "bhk_how": "estimated from average carpet 175 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (54 x 137 sq m, 6 x 139 sq m, 72 x 177 sq m, 2 x 179 sq m, 6 x 180 sq m, 18 x 181 sq m)",
    "inventory": [
     {
      "type": "RESIDENTIAL FLATS",
@@ -3485,6 +5514,20 @@
      "carpet_sqm": 34962.41
     }
    ],
+   "flat_sizes_sqm": {
+    "179": 2,
+    "139": 6,
+    "177": 72,
+    "137": 54,
+    "224": 4,
+    "223": 36,
+    "182": 2,
+    "180": 6,
+    "181": 18
+   },
+   "flats_filed": 200,
+   "flats_booked": 40,
+   "bungalows": false,
    "carpet_sqm_min": 136.69,
    "carpet_sqm_max": 224.13,
    "units_total": 200,
@@ -3494,6 +5537,89 @@
    "brochure": "https://gujrera.gujarat.gov.in/vdms/download/XXB80TLSCPK23PHEXRUMHXI3MQKY8DYNCDCVQ07GTN1JYQ1P33",
    "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/3DZTRZ57S3TPL2JRMD52NA7ORI88J2BGYFPYRBUMHNX49B79L0",
    "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/G2F4M22VHASJWV872APDS0SSVL597D7T71M4QML6CGMW4W6S56"
+  },
+  {
+   "rera_id": 8487,
+   "name": "Snehdeep Pride",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA05704/EX1/161021",
+   "lat": 22.273694,
+   "lon": 70.763336,
+   "near_km": 1.91,
+   "type": "Residential/Group Housing",
+   "description": "RESIDENTIAL PROJECT FOR 14 FLATS",
+   "address": "GOVIND PARK, BESIDE MOKAJI CERCLE,OPP. BACKBONE HEIGHTS, NANA MAVA MAIN ROAD",
+   "start": "10-05-2019",
+   "end": "30-06-2022",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (7 x 182 sq m, 7 x 183 sq m)",
+   "inventory": [
+    {
+     "type": "RESIDENTIAL",
+     "count": 14,
+     "booked": null,
+     "carpet_sqm": 2552.41
+    }
+   ],
+   "flat_sizes_sqm": {
+    "182": 7,
+    "183": 7
+   },
+   "flats_filed": 14,
+   "flats_booked": 9,
+   "bungalows": false,
+   "carpet_sqm_min": 181.9,
+   "carpet_sqm_max": 182.73,
+   "units_total": 14,
+   "cost_min": 6000000.0,
+   "cost_max": 6000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/TUEDV2CQ8EXKT8BTOJGQITHAPGIY89BDHO8JMP1HBZLVIK5P6X",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/OTV0WSFWTHXDKFHZ101T5N2MOIGX4RRJBK768SIAK9L3VI59UN",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/12O3JLP7VC68MHYB9GUWJJKGPBRSW2VPQ8AAVMLKJ643RR95H5",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/SA7S3E0GHXY1PIU54V2WBB1V6HKCHTNCHUL1L1ZJXS86HNW27D"
+  },
+  {
+   "rera_id": 12306,
+   "name": "Sarvottam Green",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA08726/050721",
+   "lat": 22.261328,
+   "lon": 70.76113,
+   "near_km": 1.93,
+   "type": "Residential/Group Housing",
+   "description": "2BHK LUXURIOUS FLAT",
+   "address": "B/H. AMBA MATA MANDIR,NEAR DREAM VILLA,JIVRAJ PARK, AMBIKA TOWNSHIP",
+   "start": "18-02-2020",
+   "end": "31-03-2022",
+   "rera_status": "New",
+   "bhk": [
+    2
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "2BHK FLAT",
+     "count": 20,
+     "booked": null,
+     "carpet_sqm": 1038.7
+    }
+   ],
+   "flat_sizes_sqm": {
+    "52": 20
+   },
+   "flats_filed": 20,
+   "flats_booked": 20,
+   "bungalows": false,
+   "carpet_sqm_min": 51.77,
+   "carpet_sqm_max": 52.1,
+   "units_total": 20,
+   "cost_min": 1450000.0,
+   "cost_max": 1450000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/EOMVLDUH6WPJOE09QHN3NNEA3Q2VAXV0B5H1LM0P8L4M53ET9H",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/O3F5W1DF2NXQTLAFD1F8HP89L7AY1L6EUW90SP3PIVC9WKVQ1N",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/T3VDUC5RK7VFDKH7DRQZEOT4874MYLIGZOE8MS1B9SLABYJMDX",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/4B2Q4KUOFQ2H8SLZTP47W3E7TBDNRY1ILHJN9AXFJHL90JEYWZ"
   },
   {
    "rera_id": 9555,
@@ -3509,9 +5635,10 @@
    "end": "30-06-2023",
    "rera_status": "New",
    "bhk": [
-    2
+    2,
+    3
    ],
-   "bhk_how": "estimated from average carpet 59 sq m",
+   "bhk_how": "estimated from RERA flat sizes (10 x 57 sq m, 10 x 60 sq m)",
    "inventory": [
     {
      "type": "RESIDENTIAL FLATS",
@@ -3520,6 +5647,13 @@
      "carpet_sqm": 1170.1
     }
    ],
+   "flat_sizes_sqm": {
+    "57": 10,
+    "60": 10
+   },
+   "flats_filed": 20,
+   "flats_booked": 19,
+   "bungalows": false,
    "carpet_sqm_min": 57.49,
    "carpet_sqm_max": 59.52,
    "units_total": 20,
@@ -3546,7 +5680,7 @@
    "bhk": [
     2
    ],
-   "bhk_how": "estimated from average carpet 50 sq m",
+   "bhk_how": "estimated from RERA flat sizes (10 x 50 sq m)",
    "inventory": [
     {
      "type": "Residential",
@@ -3555,6 +5689,12 @@
      "carpet_sqm": 496.1
     }
    ],
+   "flat_sizes_sqm": {
+    "50": 10
+   },
+   "flats_filed": 10,
+   "flats_booked": 0,
+   "bungalows": false,
    "carpet_sqm_min": 49.61,
    "carpet_sqm_max": 49.61,
    "units_total": 10,
@@ -3596,6 +5736,14 @@
      "carpet_sqm": 3402.0
     }
    ],
+   "flat_sizes_sqm": {
+    "169": 112,
+    "105": 168,
+    "93": 112
+   },
+   "flats_filed": 392,
+   "flats_booked": 256,
+   "bungalows": false,
    "carpet_sqm_min": 11.43,
    "carpet_sqm_max": 169.45,
    "units_total": 554,
@@ -3620,9 +5768,10 @@
    "end": "30-06-2025",
    "rera_status": "New",
    "bhk": [
-    3
+    3,
+    4
    ],
-   "bhk_how": "estimated from average carpet 93 sq m",
+   "bhk_how": "4 = 4 BHK or larger; estimated from RERA flat sizes (52 x 72 sq m, 56 x 82 sq m, 56 x 96 sq m, 56 x 104 sq m, 1 x 168 sq m, 12 x 171 sq m)",
    "inventory": [
     {
      "type": "Flat",
@@ -3631,6 +5780,17 @@
      "carpet_sqm": 21732.34
     }
    ],
+   "flat_sizes_sqm": {
+    "104": 56,
+    "96": 56,
+    "82": 56,
+    "72": 52,
+    "171": 12,
+    "168": 1
+   },
+   "flats_filed": 233,
+   "flats_booked": 215,
+   "bungalows": false,
    "carpet_sqm_min": 72.06,
    "carpet_sqm_max": 170.66,
    "units_total": 233,
@@ -3657,7 +5817,7 @@
    "bhk": [
     3
    ],
-   "bhk_how": "estimated from average carpet 73 sq m",
+   "bhk_how": "estimated from RERA flat sizes (19 x 73 sq m, 12 x 74 sq m)",
    "inventory": [
     {
      "type": "Mini Bungalows  ",
@@ -3666,6 +5826,13 @@
      "carpet_sqm": 2276.65
     }
    ],
+   "flat_sizes_sqm": {
+    "73": 19,
+    "74": 12
+   },
+   "flats_filed": 31,
+   "flats_booked": 30,
+   "bungalows": true,
    "carpet_sqm_min": 73.39,
    "carpet_sqm_max": 73.52,
    "units_total": 31,
@@ -3692,7 +5859,7 @@
    "bhk": [
     3
    ],
-   "bhk_how": "estimated from average carpet 71 sq m",
+   "bhk_how": "estimated from RERA flat sizes (10 x 71 sq m)",
    "inventory": [
     {
      "type": "Residential Flats",
@@ -3701,6 +5868,12 @@
      "carpet_sqm": 706.6
     }
    ],
+   "flat_sizes_sqm": {
+    "71": 10
+   },
+   "flats_filed": 10,
+   "flats_booked": 0,
+   "bungalows": false,
    "carpet_sqm_min": 70.66,
    "carpet_sqm_max": 70.66,
    "units_total": 10,
@@ -3710,6 +5883,53 @@
    "brochure": "https://gujrera.gujarat.gov.in/vdms/download/UNYM9PUWW5PEQTLCWSN6YTAFVI3QNGKKN4L4EPVXL4ME52ME9C",
    "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/NC11BUTSX8B943A9O5H5MQUDL2G0VB9FWVSNI6OHT7N6YUIIBE",
    "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/5F8H10IUSVOC2B7TK4O9ADF0E0CAASC29NONOOBM69EFKVIF2B"
+  },
+  {
+   "rera_id": 10373,
+   "name": "Silicon Valley",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA07295/A1R/280423",
+   "lat": 22.267898,
+   "lon": 70.764194,
+   "near_km": 1.98,
+   "type": "Residential/Group Housing",
+   "description": "Project of 68 4BHK Luxurious Residential Flats located at Prime location of Rajkot",
+   "address": "Dhruv developers,16 Silver gold Residency Road Opp Narayani Hospital, University road, Rajkot - 360005",
+   "start": "04-06-2020",
+   "end": "31-12-2023",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 67,
+     "booked": 10,
+     "carpet_sqm": 9583.34
+    }
+   ],
+   "flat_sizes_sqm": {
+    "140": 31,
+    "143": 31,
+    "118": 1,
+    "147": 1,
+    "267": 1,
+    "122": 1,
+    "161": 1
+   },
+   "flats_filed": 67,
+   "flats_booked": 53,
+   "bungalows": false,
+   "carpet_sqm_min": 117.56,
+   "carpet_sqm_max": 266.88,
+   "units_total": 67,
+   "cost_min": 3000000.0,
+   "cost_max": 6000000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/QXFKPZIGCDJZ9TYBH3H6924LCCPXHNOGAH64QYWXFBOVBQFO96",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/SIINZUBUOSUDRJOK2GNWW2BR9WSF7JHI65YDFDCQ13ELK37JMZ",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/UMMTMXOLS5S8LOCSCX0Q5FMKG3QWZZYX5ROELJVEGJ5A1MCKTC",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/IHYC6LTV95SIWKKKQB3M0W9KW24HGMIL9DBLAAOOMO8I3GS2D9"
   },
   {
    "rera_id": 18272,
@@ -3736,6 +5956,12 @@
      "carpet_sqm": 31331.2
     }
    ],
+   "flat_sizes_sqm": {
+    "98": 320
+   },
+   "flats_filed": 320,
+   "flats_booked": 229,
+   "bungalows": false,
    "carpet_sqm_min": 97.91,
    "carpet_sqm_max": 97.91,
    "units_total": 320,
@@ -3745,6 +5971,95 @@
    "brochure": "https://gujrera.gujarat.gov.in/vdms/download/NC7GE1DJ3X509TKWLL2O8UOAO5YCGNJ5K2JPMKJARUVISQZF72",
    "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/Q7H9VU1S7OTMWWQVVTOCYWHBS1WW5N2G8SJDXCSRVSY97POSON",
    "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/RSUU4IKDT2UTNCW2PZPLX3NO6PZKPAIMRMT1T0IHA02IZ1WZ33"
+  },
+  {
+   "rera_id": 5208,
+   "name": "Smart Ghar 2",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/MAA03340/310818",
+   "lat": 22.260119,
+   "lon": 70.761087,
+   "near_km": 1.99,
+   "type": "Mixed Development",
+   "description": "Smart Ghar 2, 616  EWS Unit Building Under PRADHAN MANTRI AAVAS YOJNA Scheme",
+   "address": "Opp Speed Well Party PlotNear Ambika Towenship",
+   "start": "06-03-2018",
+   "end": "30-12-2021",
+   "rera_status": "New",
+   "bhk": [
+    1
+   ],
+   "bhk_how": "estimated from RERA flat sizes (616 x 28 sq m)",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 616,
+     "booked": 0,
+     "carpet_sqm": 17315.76
+    },
+    {
+     "type": "Shop",
+     "count": 48,
+     "booked": 0,
+     "carpet_sqm": 941.52
+    }
+   ],
+   "flat_sizes_sqm": {
+    "28": 616
+   },
+   "flats_filed": 616,
+   "flats_booked": 594,
+   "bungalows": false,
+   "carpet_sqm_min": 18.15,
+   "carpet_sqm_max": 28.11,
+   "units_total": 664,
+   "cost_min": 300000.0,
+   "cost_max": 3010000.0,
+   "photo": null,
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/A8P33KHIN7AU1EB7DAEWY4ZTWU62OCXYGBLML8MOJ3HWYZ80AI",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/7KUDC3L4B6DF55DLX5BZRB10O7JPEXWPLLQJUNCYZE1N29Z345",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/MIXTXIG8S7NI9J2K1HG1KYWHUS9P64745H0D5J6N708QB68AIM"
+  },
+  {
+   "rera_id": 6239,
+   "name": "The Grand Palace",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA03116/A1R/EX1/030424/290924",
+   "lat": 22.254993,
+   "lon": 70.755201,
+   "near_km": 1.99,
+   "type": "Residential/Group Housing",
+   "description": "4 BHK HOUSING FLAT",
+   "address": "THE GRAND PALACE, 2ND NEW 150 FT.  RING ROAD,NR. SPEEDWEL PARTY PLOT, RAJKOT",
+   "start": "03-05-2018",
+   "end": "29-09-2024",
+   "rera_status": "New",
+   "bhk": [
+    4
+   ],
+   "bhk_how": "RERA description",
+   "inventory": [
+    {
+     "type": "Residential",
+     "count": 124,
+     "booked": 90,
+     "carpet_sqm": 28030.72
+    }
+   ],
+   "flat_sizes_sqm": {
+    "247": 80,
+    "188": 44
+   },
+   "flats_filed": 124,
+   "flats_booked": 114,
+   "bungalows": false,
+   "carpet_sqm_min": 187.68,
+   "carpet_sqm_max": 247.16,
+   "units_total": 124,
+   "cost_min": 4800000.0,
+   "cost_max": 6300000.0,
+   "photo": "https://gujrera.gujarat.gov.in/vdms/download/2YL5S9TCK7EE3EKPK58H62BX43Z7LYTZW46MLI2J48ZI7GR7WW",
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/CLPWTN62HDW4QNHRD4AXA6UZDFU88UQ4RUADFJY3QVX6H2GJEW",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/JH9NYOHYH8S6JO1ARS3WW5L2F670VMPUSINDRJQIP2NU8PFD3T",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/1B3W5OIRIW014P5XIIOH8B5TZXEATB7PG2Y2FHHJ8MJFRCOZUV"
   },
   {
    "rera_id": 9795,
@@ -3778,6 +6093,14 @@
      "carpet_sqm": 379.95
     }
    ],
+   "flat_sizes_sqm": {
+    "76": 5,
+    "50": 5,
+    "53": 5
+   },
+   "flats_filed": 15,
+   "flats_booked": 13,
+   "bungalows": false,
    "carpet_sqm_min": 49.84,
    "carpet_sqm_max": 75.99,
    "units_total": 15,
@@ -3787,6 +6110,47 @@
    "brochure": "https://gujrera.gujarat.gov.in/vdms/download/XMUXOJIM9W8MW62NKKMDH2PT16DYQQ9IG62PCA2J5B7MJ2GME1",
    "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/E6CYCS159LXD7ND15IJZ1RM4YQZRNQVZD7AX7AHXXRJB32Q4L7",
    "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/4S8Y5FW3W9XF6Z9A30W9KFILQAP2B2PHEESIVXW2T5VFKC8BUK"
+  },
+  {
+   "rera_id": 767,
+   "name": "Gol Coin",
+   "rera": "PR/GJ/RAJKOT/RAJKOT/Others/RAA00355/061017",
+   "lat": 22.257361,
+   "lon": 70.758611,
+   "near_km": 2.0,
+   "type": "Residential/Group Housing",
+   "description": "Residential Apartment",
+   "address": "GOL COIN, Ambica Park, Plot No. 28Bh. Speedwell Party Plot, Nr. Arya Land,",
+   "start": "01-04-2017",
+   "end": "31-12-2019",
+   "rera_status": "Ongoing",
+   "bhk": [
+    3
+   ],
+   "bhk_how": "estimated from RERA flat sizes (48 x 87 sq m)",
+   "inventory": [
+    {
+     "type": "Residential Apartment",
+     "count": 36,
+     "booked": null,
+     "carpet_sqm": 3144.0
+    }
+   ],
+   "flat_sizes_sqm": {
+    "87": 48
+   },
+   "flats_filed": 48,
+   "flats_booked": 47,
+   "bungalows": false,
+   "carpet_sqm_min": 87.19,
+   "carpet_sqm_max": 87.47,
+   "units_total": 48,
+   "cost_min": 3200000.0,
+   "cost_max": 3200000.0,
+   "photo": null,
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/download/L0HQMSM5NGZG1GKIIBG0CRWKL69PPCPOEX0JIAR6B29KHAJ8AK",
+   "floor_plan": "https://gujrera.gujarat.gov.in/vdms/download/6DIU84XVBWHNUFFE4DVSLL7RM7XZIIP1PY2JTOQCR2ISMQH2LI",
+   "layout_plan": "https://gujrera.gujarat.gov.in/vdms/download/QCF8U0UPV6X90JXV4XCIMK1N31YU4ZB10HSMV3AMTB2NYDGI11"
   }
  ]
 }
