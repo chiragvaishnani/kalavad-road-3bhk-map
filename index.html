@@ -827,7 +827,7 @@ $("note").innerHTML = `Zone: Kalavad Road in Rajkot (not Kalavad town), dashed c
   <a href="https://gujrera.gujarat.gov.in" target="_blank" rel="noopener">gujrera.gujarat.gov.in</a>. Left out: ${esc(D.left_out)}
   Sources: <a href="${D.sources.SY}" target="_blank" rel="noopener">Square Yards</a>, <a href="${D.sources.REI}" target="_blank" rel="noopener">RealEstateIndia</a>,
   <a href="${D.sources.HO}" target="_blank" rel="noopener">HomeOnline</a>, <a href="${D.sources.HS}" target="_blank" rel="noopener">Houssed</a>.`;
-const all = [...D.projects.map(p => [p.lat, p.lon]), ...Object.values(D.refs)];
+const all = [...D.projects.map(p => [p.lat, p.lon]), ...D.zone.anchors.map(a => D.refs[a])];
 map.fitBounds(all, {padding:[30, 30]});
 </script>
 </body>
