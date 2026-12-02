@@ -1,5 +1,41 @@
 {
- "add": [],
+ "add": [
+  {
+   "name": "Altosa Impera",
+   "kind": "project",
+   "lat": 22.262,
+   "lon": 70.768,
+   "bhk": [
+    3
+   ],
+   "sqft": "1280 usable (builder); ~1180 by room sizes",
+   "status": "Under construction",
+   "floor_plans": [
+    "https://raw.githubusercontent.com/chiragvaishnani/kalavad-road-3bhk-map/main/assets/floor-plans/altosa-impera-3bhk-103-1403.jpg"
+   ],
+   "link": "https://altosagroup.in/",
+   "added": "2026-12-02",
+   "note": "Site visit 2 Dec 2026. 80 ft Mavdi-Kankot Road, near Altosa Olivia, Mavdi. 162 flats in 3 towers of 14 floors, 56 shops. RERA PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/MAA13257/050424/311228, completion 31 Dec 2028. Rooms: living 18x12, dining 9x14, kitchen 10x9, bedrooms 14x11, 14x11, 12x10 ft. Interior doors not included. Price: ask. Map pin is approximate."
+  },
+  {
+   "name": "Siddhi Space",
+   "kind": "project",
+   "lat": 22.266,
+   "lon": 70.772,
+   "bhk": [
+    3
+   ],
+   "sqft": "1354 (Wing B plan; RERA carpet likely ~1000)",
+   "price_lakh": 72,
+   "status": "Ready to move",
+   "floor_plans": [
+    "https://raw.githubusercontent.com/chiragvaishnani/kalavad-road-3bhk-map/main/assets/floor-plans/siddhi-space-wing-b-1354.jpg"
+   ],
+   "link": "https://www.squareyards.com/rajkot-residential-property/shivansh-siddhi-space/310753/project",
+   "added": "2026-12-02",
+   "note": "Site visit 2 Dec 2026; builder quote Rs 72 lakh. Near Siddhi Heights, opp. The Courtyard, Ambika Township, Mavdi. Builder says ready possession, but RERA PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/MN346AA10246/290423 still shows pending (completion 31 Mar 2028): ask for BU permission. Rooms: living 23x13, dining 9.5x14.75, kitchen 10.5x9, bedrooms 13x14, 12x13, 13x10 ft. Pool, theatre, gym. Map pin is approximate."
+  }
+ ],
  "update": {},
  "hide": []
 }
