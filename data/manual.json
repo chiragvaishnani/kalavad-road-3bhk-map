@@ -34,6 +34,29 @@
    "link": "https://www.squareyards.com/rajkot-residential-property/shivansh-siddhi-space/310753/project",
    "added": "2026-12-02",
    "note": "Site visit 2 Dec 2026; builder quote Rs 72 lakh. Near Siddhi Heights, opp. The Courtyard, Ambika Township, Mavdi. Builder says ready possession, but RERA PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/MN346AA10246/290423 still shows pending (completion 31 Mar 2028): ask for BU permission. Rooms: living 23x13, dining 9.5x14.75, kitchen 10.5x9, bedrooms 13x14, 12x13, 13x10 ft. Pool, theatre, gym. Map pin is approximate."
+  },
+  {
+   "name": "Silver Square",
+   "kind": "project",
+   "lat": 22.25504,
+   "lon": 70.75805,
+   "bhk": [
+    3
+   ],
+   "sqft": "1021 / 1173 carpet",
+   "price_lakh": [
+    60.23,
+    69.2
+   ],
+   "status": "New launch",
+   "floor_plans": [
+    "https://raw.githubusercontent.com/chiragvaishnani/kalavad-road-3bhk-map/main/assets/floor-plans/silver-square-wing-b-x02.jpg",
+    "https://raw.githubusercontent.com/chiragvaishnani/kalavad-road-3bhk-map/main/assets/floor-plans/silver-square-wing-c-x02.jpg"
+   ],
+   "brochure": "https://gujrera.gujarat.gov.in/vdms/view-doc/P5wPzCWmx60ihq1aH8qV3PVrXt8zMbkiBlzYhYJgauz1a8wGHYrbTHZ8FMuGdEfivlBUCC2mLfeyoL3aV9Y",
+   "link": "https://houssed.com/rajkot/blj-infra/blj-silver-square-160044",
+   "added": "2026-12-03",
+   "note": "BLJ Infra LLP. Beside Aqua Elegance, Coconut County Party Plot Rd, near New 150 Ft Ring Rd, Mavdi. 141 flats + 30 shops. RERA PR/GJ/RAJKOT/RAJKOT/Rajkot Municipal Corporation/MAA15663/110825/311229, completion 31 Dec 2029. Prices are listing-site figures. Large unit (1173 carpet): living 20x11, dining 9.5x13.75, kitchen 10.5x8.5, bedrooms 14x11, 14x11, 11x10 ft. Compact (1021): living 18x11, kitchen 9x8, bedrooms 14x11, 13x11, 11x10 ft. Internal doors not provided."
   }
  ],
  "update": {},
